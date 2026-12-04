@@ -174,26 +174,6 @@
   }
 
   // --------------------------------------------------------------------------
-  // Inject FLASH GREEN logo mark neatly beside the KRAKEN EV brand title
-  // --------------------------------------------------------------------------
-  function mountBrandMark() {
-    var brandLink = document.querySelector('#evnav a.evb');
-    if (!brandLink || brandLink.querySelector('.fg-nav-mark')) return;
-
-    var img = document.createElement('img');
-    img.className = 'fg-nav-mark';
-    img.src = loc.lang === 'th'
-      ? 'brand/flashgreen-mark-transparent.png'
-      : '../brand/flashgreen-mark-transparent.png';
-    img.alt = 'Flash Green';
-    img.width = 22;
-    img.height = 22;
-    img.decoding = 'async';
-
-    brandLink.insertBefore(img, brandLink.firstChild);
-  }
-
-  // --------------------------------------------------------------------------
   // Compact Dropdown Language Switcher (Globe + TH/EN/中文 + Caret)
   // --------------------------------------------------------------------------
   function mountSwitcher() {
@@ -454,7 +434,6 @@
   }
 
   function init() {
-    mountBrandMark();
     mountSwitcher();
     rewriteSheetLinks();
     scanShadowRoots();

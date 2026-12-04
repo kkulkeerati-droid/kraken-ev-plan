@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>404 — ไม่พบหน้านี้ | Flash Green · KRAKEN EV</title>
+  <link rel="stylesheet" href="assets/fg-brand.css" id="fg-404-css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background: var(--bg, #F4F7F3);
+      color: var(--ink, #0F1F12);
+      font-family: "IBM Plex Sans Thai Looped", "IBM Plex Sans Thai", "Noto Sans SC", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .fg-404-wrap {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .fg-404-bar {
+      background: var(--fg-dark, #0A170C);
+      border-bottom: 2px solid var(--fg-lime, #A2F605);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .fg-404-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.01em;
+    }
+    .fg-404-brand img {
+      height: 26px;
+      width: auto;
+      display: block;
+    }
+    .fg-404-brand span b {
+      color: var(--fg-lime, #A2F605);
+    }
+    .fg-404-badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--fg-lime, #A2F605);
+      background: rgba(162, 246, 5, 0.12);
+      border: 1px solid var(--fg-dark-border, #234227);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+    }
+    .fg-404-main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 20px;
+    }
+    .fg-404-card {
+      width: 100%;
+      max-width: 640px;
+      background: var(--surface, #FFFFFF);
+      border: 1px solid var(--line, #D4E2D1);
+      border-radius: 18px;
+      box-shadow: var(--shadow, 0 4px 16px rgba(10, 23, 12, 0.07));
+      overflow: hidden;
+    }
+    .fg-404-hero {
+      background: linear-gradient(135deg, var(--fg-dark, #0A170C) 0%, var(--fg-dark-2, #112414) 100%);
+      color: #FFFFFF;
+      padding: 32px 32px 28px;
+      border-bottom: 1px solid var(--fg-dark-border, #234227);
+    }
+    .fg-404-code {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--fg-on-lime, #062108);
+      background: var(--fg-lime, #A2F605);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 14px;
+    }
+    .fg-404-hero h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+      line-height: 1.25;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .fg-404-hero p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--herosub, #C2D8C4);
+    }
+    .fg-404-body {
+      padding: 28px 32px 32px;
+    }
+    .fg-404-label {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted, #465949);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .fg-404-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .fg-404-link {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 16px 14px;
+      border-radius: 12px;
+      text-decoration: none;
+      background: var(--surface-2, #EBF2E9);
+      border: 1px solid var(--line, #D4E2D1);
+      color: var(--ink, #0F1F12);
+      transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+    }
+    .fg-404-link:hover {
+      transform: translateY(-2px);
+      border-color: var(--fg-emerald, #088202);
+      background: var(--fg-soft, #E7F8E1);
+    }
+    .fg-404-link:focus-visible {
+      outline: 3px solid var(--fg-lime, #A2F605);
+      outline-offset: 2px;
+    }
+    .fg-404-link.primary {
+      background: var(--fg-lime, #A2F605);
+      border-color: var(--fg-lime, #A2F605);
+      color: var(--fg-on-lime, #062108);
+    }
+    .fg-404-link.primary:hover {
+      background: var(--fg-lime-hover, #B8FF33);
+      border-color: var(--fg-lime-hover, #B8FF33);
+    }
+    .fg-404-lang {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      opacity: 0.8;
+    }
+    .fg-404-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .fg-404-sub {
+      font-size: 12px;
+      opacity: 0.78;
+    }
+    .fg-404-foot {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line, #D4E2D1);
+      font-size: 12px;
+      color: var(--faint, #5D7160);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 600px) {
+      .fg-404-grid { grid-template-columns: 1fr; }
+      .fg-404-hero, .fg-404-body { padding: 24px 20px; }
+      .fg-404-hero h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="fg-404-wrap">
+    <header class="fg-404-bar">
+      <a class="fg-404-brand" href="index.html" data-fg-rel="index.html">
+        <img src="brand/flashgreen-mark-transparent.png" data-fg-src="brand/flashgreen-mark-transparent.png" alt="Flash Green">
+        <span>FLASH <b>GREEN</b> · KRAKEN EV</span>
+      </a>
+      <span class="fg-404-badge">HTTP 404</span>
+    </header>
+
+    <main class="fg-404-main">
+      <section class="fg-404-card" aria-labelledby="err-title">
+        <div class="fg-404-hero">
+          <div class="fg-404-code">404 · Not Found</div>
+          <h1 id="err-title">ไม่พบหน้าที่คุณต้องการ</h1>
+          <p>
+            ลิงก์นี้อาจถูกย้ายหรือไม่มีอยู่ในระบบ &middot;
+            Page not found or moved &middot;
+            未找到该页面或链接已更改
+          </p>
+        </div>
+
+        <div class="fg-404-body">
+          <p class="fg-404-label">เลือกหน้าหลักตามภาษา / Select Language Home / 选择语言主页</p>
+          <div class="fg-404-grid">
+            <a class="fg-404-link primary" href="index.html" data-fg-rel="index.html">
+              <span class="fg-404-lang">TH</span>
+              <span class="fg-404-title">ภาษาไทย</span>
+              <span class="fg-404-sub">หน้าหลักแผนตัวแทน EV</span>
+            </a>
+            <a class="fg-404-link" href="en/index.html" data-fg-rel="en/index.html">
+              <span class="fg-404-lang">EN</span>
+              <span class="fg-404-title">English</span>
+              <span class="fg-404-sub">EV Dealer Plan Home</span>
+            </a>
+            <a class="fg-404-link" href="zh/index.html" data-fg-rel="zh/index.html">
+              <span class="fg-404-lang">中文</span>
+              <span class="fg-404-title">简体中文</span>
+              <span class="fg-404-sub">电动摩托车代理计划主页</span>
+            </a>
+          </div>
+
+          <div class="fg-404-foot">
+            <span>Flash Green · KRAKEN EV Motorcycle Dealer Plan &mdash; Internal Document</span>
+            <span>noindex / nofollow</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script>
+    (function () {
+      var p = window.location.pathname || '/';
+      var m = p.match(/^(.*?)(?:\/(?:en|zh))?\/[^/]*$/);
+      var base = m ? m[1] : '';
+      if (base && !base.endsWith('/')) base += '/';
+      if (!base) base = '/';
+      var css = document.getElementById('fg-404-css');
+      if (css) css.href = base + 'assets/fg-brand.css';
+      document.querySelectorAll('[data-fg-rel]').forEach(function (a) {
+        a.setAttribute('href', base + a.getAttribute('data-fg-rel'));
+      });
+      document.querySelectorAll('[data-fg-src]').forEach(function (img) {
+        img.setAttribute('src', base + img.getAttribute('data-fg-src'));
+      });
+    })();
+  </script>
+</body>
+</html>

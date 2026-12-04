@@ -1,0 +1,1334 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>完整方案 · AI 电动摩托车经销商网络引擎</title><style id="evnav-css">
+#evnav{position:relative;z-index:50;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;max-width:100%}
+#evnav .evi{display:flex;align-items:center;gap:10px;max-width:1180px;margin:0 auto;padding:8px 16px;overflow-x:auto;scrollbar-width:none}
+#evnav .evi::-webkit-scrollbar{display:none}
+#evnav a{flex:none;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.2;padding:8px 12px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+#evnav a:hover{color:#fff;border-color:#2F8CFF}
+#evnav a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}
+#evnav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px}
+#evnav a.evb b{color:#B8F23A}
+#evnav a:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}
+</style><style id="cv6-css">
+details[data-cv6]{min-width:0}
+details[data-cv6]>summary.cv6-s{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;padding:6px 0;min-height:44px;-webkit-tap-highlight-color:transparent;border-radius:10px}
+details[data-cv6]>summary.cv6-s::-webkit-details-marker{display:none}
+details[data-cv6]>summary.cv6-s::marker{content:""}
+details[data-cv6]>summary.cv6-s>:first-child{flex:1 1 auto;min-width:0;margin:0!important}
+details[data-cv6]>summary.cv6-s>.cv6-t{font-weight:600;font-size:1.05em;line-height:1.35;color:var(--ink)}
+details[data-cv6]>summary.cv6-s .cv6-n{flex:none;font-size:13px;line-height:1;padding:6px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--panel,var(--surface,transparent));white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:500;letter-spacing:0;text-transform:none;transition:border-color .15s,color .15s}
+details[data-cv6]>summary.cv6-s::after{content:"";flex:none;width:8px;height:8px;margin:0 8px 4px 4px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s ease}
+details[data-cv6][open]>summary.cv6-s::after{transform:rotate(225deg);margin-bottom:-4px}
+details[data-cv6]>summary.cv6-s:hover .cv6-n{border-color:var(--muted);color:var(--ink)}
+details[data-cv6]>summary.cv6-s:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+details[data-cv6][open]>summary.cv6-s{margin-bottom:12px}
+details[data-cv6]:not([open])>summary.cv6-s>:first-child p:not(.eyebrow):not(.grp){display:none}
+details[data-cv6]>.cv6-b{min-width:0}
+details[data-cv6="card"]>summary.cv6-s{min-height:0;padding:2px 0}
+details[data-cv6="card"][open]>summary.cv6-s{margin-bottom:8px}
+details[data-cv6="card"]>.cv6-b{display:grid;gap:8px}
+details[data-cv6="sub"]{margin-top:18px}
+details[data-cv6="grp"]{margin:40px 0 0}
+details[data-cv6="grp"][open]>summary.cv6-s{margin-bottom:16px}
+details[data-cv6="list"]{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 0}
+details[data-cv6="list"][open]{padding-bottom:12px}
+.cv6-bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin:12px 0 0}
+.cv6-btn{font:inherit;font-size:14px;line-height:1.2;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel,var(--surface,transparent));color:var(--ink);cursor:pointer}
+.cv6-btn:hover{border-color:var(--muted)}
+.cv6-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){details[data-cv6]>summary.cv6-s::after{transition:none}}
+
+.ask>details[data-cv6]>summary>div,.ask>details[data-cv6]>.cv6-b>div{background:var(--surface);border-radius:var(--r);padding:18px 20px;min-width:0;box-shadow:var(--shadow)}
+.side>details[data-cv6]>summary>div,.side>details[data-cv6]>.cv6-b>div{background:var(--surface);border-radius:14px;padding:14px 16px}
+.side>details[data-cv6]>summary>.risk,.side>details[data-cv6]>.cv6-b>.risk{background:var(--warn-soft);font-size:.9rem}
+</style><!--ux6--><style id="ux6-head">#evnav.ux6nav{position:relative;z-index:1000;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;max-width:100%}#evnav.ux6nav .ux6-in{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;max-width:1180px;margin:0 auto;padding:6px 16px;overflow:visible}#evnav.ux6nav a{flex:none;display:flex;align-items:center;min-height:40px;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.25;padding:8px 12px;border-radius:10px;white-space:nowrap;border:1px solid transparent;background:none}#evnav.ux6nav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px;gap:6px}#evnav.ux6nav a.evb b{color:#B8F23A}#evnav.ux6nav .ux6-gs{display:flex;flex-wrap:wrap;gap:6px}#evnav.ux6nav details{position:relative}#evnav.ux6nav summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid #24303C;color:#C9D4DF;font-size:14px;line-height:1.25;white-space:nowrap;user-select:none}#evnav.ux6nav summary::-webkit-details-marker{display:none}#evnav.ux6nav summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}#evnav.ux6nav details[open]>summary::after{transform:translateY(2px) rotate(-135deg)}#evnav.ux6nav summary:hover,#evnav.ux6nav details[open]>summary{color:#fff;border-color:#2F8CFF}#evnav.ux6nav .cur>summary{background:#B8F23A;border-color:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav a:focus-visible,#evnav.ux6nav summary:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}#evnav.ux6nav .ux6-p{position:absolute;top:calc(100% + 6px);left:0;min-width:230px;display:grid;gap:2px;padding:6px;background:#141B23;border:1px solid #2F8CFF;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.38);z-index:1001}#evnav.ux6nav .ux6-g:last-child .ux6-p{left:auto;right:0}#evnav.ux6nav .ux6-p a{border-radius:8px;padding:10px 12px}#evnav.ux6nav .ux6-p a:hover{background:#1F2A36;color:#fff}#evnav.ux6nav .ux6-p a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav .ux6-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}@media (max-width:640px){#evnav.ux6nav .ux6-in{padding:6px 12px;gap:4px}#evnav.ux6nav .ux6-gs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:4px;padding-bottom:4px}#evnav.ux6nav details{position:static;min-width:0}#evnav.ux6nav summary{justify-content:center;text-align:center;white-space:normal;border-radius:10px;font-size:12.5px;line-height:1.2;padding:6px 4px;min-height:44px;height:100%}#evnav.ux6nav summary::after{display:none}#evnav.ux6nav .ux6-p,#evnav.ux6nav .ux6-g:last-child .ux6-p{top:auto;left:12px;right:12px;min-width:0;margin-top:6px}}</style><!--/ux6--><!--v8:css--><style id="v8-css">
+.v8c{--c1:#1F6FE0;--c2:#3F7A00;--c3:#C2410C;--c4:#6D28D9;--neg:#B42318;--tx:#0B0F14;--mu:#4B5866;--ln:#D3DBE3;--bgc:#FFFFFF;--soft:#EEF3F8;
+ font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;display:block}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}}
+:root[data-theme="dark"] .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}
+.v8c .t{fill:var(--tx)} .v8c .m{fill:var(--mu)} .v8c .g{stroke:var(--ln);stroke-width:1}
+.v8c .b1{fill:var(--c1)} .v8c .b2{fill:var(--c2)} .v8c .b3{fill:var(--c3)} .v8c .b4{fill:var(--c4)} .v8c .bn{fill:var(--neg)}
+.v8c .s1{stroke:var(--c1)} .v8c .s2{stroke:var(--c2)} .v8c .s3{stroke:var(--c3)}
+.v8c .bg{fill:var(--bgc)} .v8c .sf{fill:var(--soft)}
+.v8c text{font-size:13px} .v8c .sm{font-size:12px} .v8c .lg{font-size:16px;font-weight:600} .v8c .xl{font-size:20px;font-weight:600}
+.v8fig{min-width:0;max-width:100%;box-sizing:border-box;margin:20px 0;padding:16px;border:1px solid var(--v8ln,#D3DBE3);border-radius:14px;background:var(--v8bg,#fff);color:var(--v8tx,#0B0F14)}
+.v8dark .v8fig{--v8ln:#D3DBE3;--v8bg:#fff;--v8tx:#0B0F14}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}}
+:root[data-theme="dark"] .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}
+.v8fig h3{font-family:Mitr,sans-serif;font-weight:500;font-size:18px;line-height:1.35;margin:0 0 4px}
+.v8fig .v8sub{margin:0 0 10px;font-size:14px;opacity:.85}
+.v8fig figcaption{font-size:13px;line-height:1.55;margin-top:8px;opacity:.85}
+.v8fig .v8tag{display:inline-block;font-size:12px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-right:6px}
+.v8scroll{max-width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.v8scroll svg{width:100%;height:auto}
+
+.v8bar{background:#FFF4D6;color:#3D2E00;border-bottom:1px solid #E7C66B;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;font-size:13px;line-height:1.4}
+.v8bar .v8bi{max-width:1180px;margin:0 auto;padding:2px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px}
+.v8bar b{font-weight:600;color:#7A1F00}
+.v8bar i{font-style:normal;background:#fff;border:1px dashed #C9A24A;border-radius:6px;padding:0 6px}
+.v8bar a{color:#3D2E00;display:inline-flex;align-items:center;min-height:30px;text-decoration:underline}
+.v8priv{max-width:1180px;margin:14px auto 0;padding:12px 16px;border-radius:12px;border:1px solid #E7A23B;background:#FFF8EC;color:#4A2C00;font-size:14px;line-height:1.6}
+.v8priv b{color:#8A3B00}
+.v8ai{position:absolute;right:10px;bottom:10px;line-height:1.3;font-size:12px;background:rgba(6,9,12,.72);color:#fff;border-radius:999px;padding:3px 10px;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif}
+figure[data-img6]{position:relative}
+.v8wrap{max-width:1180px;min-width:0;width:100%;box-sizing:border-box;margin:0 auto;padding:0 16px}
+@media screen{p a:not([class]),li a:not([class]),td a:not([class]),dd a:not([class]),span a:not([class]),small a:not([class]),figcaption a,.source a,.src a,label a:not([class]),h3 a:not([class]),h4 a:not([class]),div.note a:not([class]){padding-block:4px}
+ a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:28px}
+ .vdots button{position:relative;width:22px;height:28px;min-height:28px;background:none!important;outline:0!important;border:0!important}
+ .vdots button::before{content:"";position:absolute;left:5px;top:8px;width:12px;height:12px;border-radius:50%;background:#9FB0C0}
+ .vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}
+@page{size:A4;margin:12mm 12mm 16mm}
+@media print{
+ #evnav,.ux6nav,.vbar,.vdots,.vhint,.vnote,#prev,#next,.v8noprint,.cs-tools,.filters{display:none!important}
+ html,body{background:#fff!important;color:#111!important}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none!important;animation:none!important;transition:none!important}
+ .v8bar{position:fixed;left:0;right:0;bottom:0;background:#fff!important;border:0;border-top:1px solid #999;color:#333;font-size:8.5pt}
+ .v8bar a{min-height:0}
+ body{padding-bottom:8mm}
+ details::details-content{content-visibility:visible!important;display:block!important;height:auto!important}
+ main > section + section,.wrap > section + section,body > section + section,main > .sec + .sec{break-before:page}
+ h1,h2,h3{break-after:avoid}
+ tr,figure,.v8fig,.card,.box,.st,.kp{break-inside:avoid}
+ .v8scroll{overflow:visible!important}.v8scroll svg{min-width:0!important;max-width:100%!important;width:100%!important}
+ table{font-size:9.5pt}
+ .tw,.tablewrap,div.tbl{overflow:visible!important}
+ a{color:inherit!important}
+ img{max-width:100%!important}
+ .v8sum .v8grid{grid-template-columns:1fr!important}
+}
+</style><!--/v8:css--><!--v8:ixcss--><style id="v8-ix">
+:root{--ixh:#E3ECF6;--ixz:#F6F9FC;--ixbar:rgba(47,140,255,.16);--ixneg:#B3261E;--ixpos:#2E6B00;--ixhl:#FFF6D6;--ixhlb:#E0A800;
+--ixA:#DDF5C4;--ixAt:#1F4D00;--ixB:#FFEFC2;--ixBt:#6B4A00;--ixC:#FFE0DC;--ixCt:#8A1C12;--ixN:#E8EDF2;--ixNt:#26323D}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}}
+:root[data-theme="dark"]{--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}
+body:not(.deckpg) table.ixt{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums}
+body:not(.deckpg) table.ixt thead th,body:not(.deckpg) table.ixt tr.ixhead>*{background:var(--ixh)!important;color:var(--ink,#0B0F14);font-weight:600;position:sticky;top:0;z-index:2;text-align:left;padding:10px 12px;border-bottom:2px solid var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt td{padding:10px 12px;border-bottom:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);vertical-align:top}
+body:not(.deckpg) table.ixt tbody tr:nth-child(even) td{background:var(--ixz)}
+body:not(.deckpg) table.ixt td.ixn,body:not(.deckpg) table.ixt th.ixn{text-align:right;white-space:nowrap}
+body:not(.deckpg) table.ixt td.ixneg{color:var(--ixneg);font-weight:600}
+body:not(.deckpg) table.ixt td.ixpos{color:var(--ixpos);font-weight:600}
+body:not(.deckpg) table.ixt td.ixbarc{background-image:linear-gradient(90deg,var(--ixbar) var(--w),transparent var(--w))!important;background-repeat:no-repeat}
+body:not(.deckpg) table.ixt tr.ixhl td{background:var(--ixhl)!important;font-weight:600}
+body:not(.deckpg) table.ixt tr.ixhl td:first-child{box-shadow:inset 4px 0 0 var(--ixhlb)}
+body:not(.deckpg) table.ixt tbody tr:hover td{filter:brightness(.97)}
+@media (max-width:760px){body:not(.deckpg) table.ixt.ixwide td:first-child,body:not(.deckpg) table.ixt.ixwide th:first-child{position:sticky;left:0;z-index:1;box-shadow:2px 0 0 var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt.ixwide thead th:first-child{z-index:3}}
+.ixchip{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;line-height:1.5;white-space:nowrap}
+.ixchip.A{background:var(--ixA);color:var(--ixAt)}.ixchip.B{background:var(--ixB);color:var(--ixBt)}.ixchip.C{background:var(--ixC);color:var(--ixCt)}.ixchip.N{background:var(--ixN);color:var(--ixNt)}
+.ixchip.A::before{content:"●"}.ixchip.B::before{content:"◐"}.ixchip.C::before{content:"○"}
+.ixleg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 8px;font-size:13px;color:var(--muted,#4B5866)}
+.ixflt{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.ixflt button{min-height:36px;padding:4px 14px;border-radius:999px;border:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);color:var(--ink,#0B0F14);font:inherit;font-size:14px;cursor:pointer}
+.ixflt button[aria-pressed=true]{background:#0B0F14;color:#B8F23A;border-color:#0B0F14}
+.card,.box,.v8fig,.st,.kpi,.cardx{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:hover,.box:hover,.v8fig:hover,.st:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(11,15,20,.12)}
+.card:active,.box:active{transform:translateY(-1px)}
+main>*,main section,main details,main .pbb{min-width:0}
+.tw{overflow-x:auto;max-width:100%}
+#ixsec{contain:inline-size;min-width:0;max-width:100%;position:sticky;top:0;z-index:900;background:color-mix(in srgb,var(--bg,#F2F5F8) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line,#D3DBE3)}
+#ixsec .ixi{display:flex;gap:6px;overflow-x:auto;max-width:1180px;margin:0 auto;padding:6px 16px;scrollbar-width:none}
+#ixsec .ixi::-webkit-scrollbar{display:none}
+@media (min-width:900px){#ixsec .ixi{flex-wrap:wrap;overflow:visible}}
+@media (min-width:900px){#ixsec .ixi.ixsc{flex-wrap:nowrap;overflow-x:auto;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}}
+@media (max-width:899px){#ixsec .ixi{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+#ixsec a{flex:none;display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border-radius:999px;color:var(--muted,#4B5866);text-decoration:none;font-size:14px;white-space:nowrap;border:1px solid transparent}
+#ixsec a.on{background:#0B0F14;color:#B8F23A}
+#ixsec a:focus-visible{outline:3px solid #2F8CFF;outline-offset:2px}
+#ixprog{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,#2F8CFF,#B8F23A)}
+.ixgrow rect[data-o]{transform-box:fill-box;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.ixgrow rect[data-o=v]{transform-origin:50% 100%}.ixgrow rect[data-o=h]{transform-origin:0 50%}
+.ixpre rect[data-o=v]{transform:scaleY(0)}.ixpre rect[data-o=h]{transform:scaleX(0)}
+.ixpre polyline,.ixpre path.v8l{stroke-dasharray:1600;stroke-dashoffset:1600}
+.ixgo polyline,.ixgo path.v8l{stroke-dashoffset:0;transition:stroke-dashoffset 1.4s ease}
+.ixpreW{width:0!important}
+.ixgoW{transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.ixlead{margin:0 0 18px;border-radius:16px;overflow:hidden;position:relative;background:#0B0F14}
+.ixlead img{display:block;width:100%;height:auto;aspect-ratio:21/8;object-fit:cover}
+@media (max-width:640px){.ixlead img{aspect-ratio:16/10}}
+@media (prefers-reduced-motion:reduce){.card,.box,.v8fig,.st{transition:none}.ixpre rect[data-o]{transform:none}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0}.ixpreW{width:auto!important}}
+@media print{#ixsec,#ixprog,.ixflt{display:none!important}.ixpre rect[data-o]{transform:none!important}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0!important}
+body:not(.deckpg) table.ixt thead th{position:static}tr[hidden]{display:table-row!important}}
+</style><!--/v8:ixcss--><!--uxt--><style>
+body:not(.deckpg) table.ixt td.ixbarc,table td.ixbarc{background-size:100% 6px!important;background-position:0 calc(100% - 3px)!important;background-repeat:no-repeat!important}
+table.rcard-all{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-all thead{display:none}
+table.rcard-all tbody{display:grid;gap:10px}
+table.rcard-all tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px 16px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-all td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-all td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-all td:first-child{grid-column:1/-1;font-size:16px}
+table.rcard-all td:first-child::before{display:none}
+table.rcard-all td:empty,table.rcard-all td[data-e]{display:none}
+.tw:has(>table.rcard-all),.tw:has(>table.rcard-m){overflow:visible!important;border:0!important;background:none!important}
+@media (max-width:760px){
+table.rcard-m{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-m thead{display:none}
+table.rcard-m tbody{display:grid;gap:10px}
+table.rcard-m tr{display:grid;grid-template-columns:1fr;gap:6px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-m td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-m td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-m td:first-child{font-size:16px}
+table.rcard-m td:first-child::before{display:none}
+table.rcard-m td:empty,table.rcard-m td[data-e]{display:none}
+.uxhint{display:block!important}
+}
+table.rdense{font-size:13.5px}
+table.rdense th,table.rdense td{padding:8px 7px!important}
+@media (min-width:761px){table.rdense{min-width:0!important;width:100%!important}}
+.mini svg,.mini svg.v8c{min-width:0!important;max-width:100%!important}.mini a,.mini>*{min-width:0}
+.uxhint{display:none;font-size:12.5px;color:var(--muted,#4B5866);margin:4px 0}
+</style><!--/uxt--><!--ux7:start--><link rel="stylesheet" href="../ux7.css" id="ux7-css"><script src="../ux7.js" defer data-page="plan" id="ux7-js"></script><!--ux7:end-->
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: Executive shareholder document — rounded cards, group color coding A–F, hero EV motorcycle banner, two-column system cards (left = how it works, right = value/KPI/risk) */
+:root{
+  --bg:#F5F7FB; --surface:#FFFFFF; --sunk:#F0F3F8;
+  --ink:#1C2536; --muted:#5D6880; --line:#E3E8F0;
+  --accent:#0E8A8F; --accent-soft:#DDF3F2;
+  --volt:#B76E00; --volt-soft:#FFF1D6;
+  --warn:#C2453B; --warn-soft:#FDE8E5;
+  --good:#23824A; --good-soft:#E1F4E8;
+  --ga:#2F6FD6; --ga-s:#E4EEFD;
+  --gb:#1F8E58; --gb-s:#E0F5EA;
+  --gc:#D2691E; --gc-s:#FDEBDD;
+  --gd:#7A4FC9; --gd-s:#EFE7FC;
+  --ge:#D2417A; --ge-s:#FCE6EF;
+  --gf:#0E8A8F; --gf-s:#DDF3F2;
+  --shadow:0 1px 2px rgba(28,37,54,.05),0 6px 20px rgba(28,37,54,.06);
+  --f-display:"Mitr","IBM Plex Sans Thai Looped",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans Thai Looped","IBM Plex Sans Thai",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --r:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D131C; --surface:#151D29; --sunk:#111823;
+    --ink:#E8EDF4; --muted:#9AA6BA; --line:#243043;
+    --accent:#4CCFD2; --accent-soft:#143537;
+    --volt:#F5BF4F; --volt-soft:#3A2E12;
+    --warn:#F2948A; --warn-soft:#3A1E1C;
+    --good:#74D497; --good-soft:#163122;
+    --ga:#7DA8F2; --ga-s:#18263F;
+    --gb:#6DD29C; --gb-s:#15301F;
+    --gc:#F2A266; --gc-s:#37241A;
+    --gd:#B396EE; --gd-s:#261D3B;
+    --ge:#F08AB2; --ge-s:#3A1C29;
+    --gf:#4CCFD2; --gf-s:#143537;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D131C; --surface:#151D29; --sunk:#111823;
+  --ink:#E8EDF4; --muted:#9AA6BA; --line:#243043;
+  --accent:#4CCFD2; --accent-soft:#143537;
+  --volt:#F5BF4F; --volt-soft:#3A2E12;
+  --warn:#F2948A; --warn-soft:#3A1E1C;
+  --good:#74D497; --good-soft:#163122;
+  --ga:#7DA8F2; --ga-s:#18263F;
+  --gb:#6DD29C; --gb-s:#15301F;
+  --gc:#F2A266; --gc-s:#37241A;
+  --gd:#B396EE; --gd-s:#261D3B;
+  --ge:#F08AB2; --ge-s:#3A1C29;
+  --gf:#4CCFD2; --gf-s:#143537;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15.5px;line-height:1.7;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1120px;margin:0 auto;padding-block:20px 72px}
+h1,h2,h3,h4{font-family:var(--f-display);font-weight:500;line-height:1.35;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.35rem,2.6vw,1.75rem)}
+h3{font-size:1.12rem}
+h4{font-family:var(--f-body);font-size:.8rem;font-weight:600;color:var(--muted);letter-spacing:.02em;margin-bottom:8px}
+p{margin:0}
+ul,ol{margin:0;padding-left:1.15em}
+li+li{margin-top:4px}
+a{color:var(--accent)}
+.eyebrow{display:inline-flex;align-self:flex-start;font-size:.78rem;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:3px 12px;border-radius:999px}
+.muted{color:var(--muted)}
+.block{margin-top:64px}
+.sec-head{display:flex;flex-direction:column;gap:8px;margin-bottom:22px;max-width:72ch}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* sticky nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:10px max(16px,env(safe-area-inset-left,0px))}
+.nav-in{max-width:1120px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav a{flex:none;font-size:.86rem;text-decoration:none;color:var(--ink);padding:6px 14px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow);white-space:nowrap}
+.nav a:hover,.nav a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.nav a b{font-weight:600;color:var(--accent);margin-right:4px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center;padding-top:30px}
+.hero-text{display:flex;flex-direction:column;gap:12px}
+.hero h1{font-size:clamp(2.1rem,5vw,3.3rem);font-weight:600;letter-spacing:-.005em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lede{font-size:1.05rem;color:var(--muted);max-width:58ch}
+.art{background:linear-gradient(160deg,var(--accent-soft),var(--ga-s));border-radius:28px;padding:18px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.art svg{display:block;width:100%;height:auto;max-width:100%}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+.stat{background:var(--surface);border-radius:var(--r);padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--f-display);font-weight:500;font-size:1.6rem;font-variant-numeric:tabular-nums;line-height:1.2;color:var(--accent)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* exec summary */
+.thesis{background:var(--surface);border-radius:22px;padding:22px 24px;font-family:var(--f-display);font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.6;box-shadow:var(--shadow);border-left:6px solid var(--accent)}
+.thesis span{background:var(--volt-soft);padding:0 6px;border-radius:6px}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}
+.pillar{background:var(--surface);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0;box-shadow:var(--shadow)}
+.pillar .k{align-self:flex-start;font-size:.78rem;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:999px}
+.pillar p{font-size:.93rem;color:var(--muted)}
+.pillar .codes{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.fear{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}
+.fear div{background:var(--surface);border-radius:var(--r);padding:16px 18px;min-width:0;box-shadow:var(--shadow);border-top:4px solid var(--warn)}
+.fear b{display:block;font-family:var(--f-display);font-weight:500;font-size:1.02rem;margin-bottom:2px}
+.fear span{font-size:.9rem;color:var(--muted)}
+.ask{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ask > div{background:var(--surface);border-radius:var(--r);padding:18px 20px;min-width:0;box-shadow:var(--shadow)}
+.ask ol li::marker{color:var(--accent);font-weight:600}
+
+/* funnel */
+.charge{background:var(--surface);border-radius:22px;padding:18px;box-shadow:var(--shadow)}
+.cells{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.cell{border-radius:14px;padding:14px 12px;min-height:122px;display:flex;flex-direction:column;gap:6px;position:relative;background:var(--sunk)}
+.cell:nth-child(1){background:var(--ga-s)}.cell:nth-child(2){background:var(--ge-s)}.cell:nth-child(3){background:var(--gf-s)}
+.cell:nth-child(4){background:var(--gb-s)}.cell:nth-child(5){background:var(--gc-s)}.cell:nth-child(6){background:var(--gd-s)}
+.cell .n{font-size:.75rem;font-weight:600;color:var(--muted)}
+.cell .t{font-family:var(--f-display);font-weight:500;font-size:1rem}
+.cell .codes{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto}
+.tag{font-family:var(--f-mono);font-size:.72rem;padding:2px 9px;border-radius:999px;background:var(--surface);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+a.tag:hover,a.tag:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+
+/* stack */
+.stack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.layer{background:var(--surface);border-radius:var(--r);padding:16px 18px;min-width:0;box-shadow:var(--shadow)}
+.layer .num{display:inline-flex;width:32px;height:32px;border-radius:10px;align-items:center;justify-content:center;font-family:var(--f-display);font-weight:500;background:var(--accent-soft);color:var(--accent);margin-bottom:8px}
+.layer p{font-size:.9rem;color:var(--muted)}
+.layer .tools{margin-top:8px;font-size:.84rem;color:var(--ink);background:var(--sunk);border-radius:8px;padding:4px 10px}
+.note{margin-top:14px;background:var(--volt-soft);border-radius:var(--r);padding:14px 18px;font-size:.95rem}
+.note b{color:var(--volt)}
+
+/* toc */
+.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.toc a{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);background:var(--surface);border-radius:14px;padding:11px 14px;min-width:0;box-shadow:var(--shadow);transition:transform .15s}
+.toc a:hover,.toc a:focus-visible{transform:translateY(-2px);outline:2px solid var(--accent);outline-offset:1px}
+@media (prefers-reduced-motion:reduce){.toc a{transition:none}.toc a:hover{transform:none}}
+.toc .code{margin:0}
+.toc span.t{font-size:.92rem;min-width:0}
+
+/* group colors */
+#group-a,[id^="a"].sys,.toc a[href^="#a"]{--g:var(--ga);--gs:var(--ga-s)}
+#group-b,[id^="b"].sys,.toc a[href^="#b"]{--g:var(--gb);--gs:var(--gb-s)}
+#group-c,[id^="c"].sys,.toc a[href^="#c"]{--g:var(--gc);--gs:var(--gc-s)}
+#group-d,[id^="d"].sys,.toc a[href^="#d"]{--g:var(--gd);--gs:var(--gd-s)}
+#group-e,[id^="e"].sys,.toc a[href^="#e"]{--g:var(--ge);--gs:var(--ge-s)}
+#group-f,[id^="f"].sys,.toc a[href^="#f"]{--g:var(--gf);--gs:var(--gf-s)}
+
+.group-label{display:flex;align-items:center;gap:14px;margin:52px 0 16px;padding:16px 20px;border-radius:20px;background:var(--gs,var(--sunk))}
+.group-label .L{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-display);font-weight:600;font-size:1.3rem;color:var(--surface);background:var(--g,var(--accent));padding:8px 14px;border-radius:14px;line-height:1;flex:none}
+.group-label .L .ic{stroke:var(--surface)}
+.group-label p{font-size:.92rem;color:var(--muted)}
+
+/* system sections */
+.sys{background:var(--surface);border-radius:22px;margin-bottom:18px;overflow:hidden;box-shadow:var(--shadow)}
+.sys-head{display:flex;align-items:center;gap:14px;padding:18px 22px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.code{font-family:var(--f-mono);font-size:.82rem;background:var(--g,var(--accent));color:var(--surface);padding:5px 10px;border-radius:10px;flex:none}
+.sys-title{flex:1;min-width:200px}
+.sys-title .grp{font-size:.78rem;color:var(--g,var(--muted));font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.meta span{font-size:.78rem;padding:3px 10px;border-radius:999px;background:var(--sunk);white-space:nowrap}
+.dots i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--line);margin-left:2px;vertical-align:middle}
+.dots i.on{background:var(--volt)}
+.sys-body{display:grid;grid-template-columns:1.35fr 1fr}
+.sys-body .col{padding:20px 22px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.sys-body .side{background:var(--gs,var(--sunk));gap:12px}
+.problem{font-size:.97rem;background:var(--sunk);border-radius:12px;padding:10px 14px}
+.flowlist{list-style:none;padding:0;counter-reset:f;display:flex;flex-direction:column;gap:0;position:relative}
+.flowlist li{counter-increment:f;display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:start;font-size:.94rem;margin:0;padding-bottom:12px;position:relative}
+.flowlist li:not(:last-child)::after{content:"";position:absolute;left:14px;top:28px;bottom:2px;width:2px;background:var(--gs,var(--line));border-radius:2px}
+.flowlist li::before{content:counter(f);font-size:.78rem;font-weight:600;width:28px;height:28px;border-radius:50%;background:var(--gs,var(--accent-soft));color:var(--g,var(--accent));display:flex;align-items:center;justify-content:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:.8rem;padding:3px 10px;border-radius:999px;background:var(--sunk)}
+.side > div{background:var(--surface);border-radius:14px;padding:14px 16px}
+.value{border-left:0}
+.value h4{color:var(--good)}
+.value p{font-size:.94rem}
+.kpis ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:8px}
+.kpis li{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.9rem;margin:0}
+.kpis li b{font-family:var(--f-display);font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--g,var(--accent));background:var(--gs,var(--accent-soft));padding:2px 10px;border-radius:999px;font-size:.88rem}
+.side > .risk{background:var(--warn-soft);font-size:.9rem}
+.risk h4{color:var(--warn)}
+
+/* channels */
+.mix{display:flex;height:46px;border-radius:999px;overflow:hidden;box-shadow:var(--shadow)}
+.mix div{display:flex;align-items:center;justify-content:center;font-family:var(--f-display);font-size:.92rem;color:#fff;white-space:nowrap;padding:0 6px}
+.mix .fb{background:#3567C4;flex:45}.mix .tt{background:#22232A;flex:35}.mix .yt{background:#D2463E;flex:20}
+.chan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.chan article{background:var(--surface);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0;box-shadow:var(--shadow)}
+.chan .pct{font-family:var(--f-display);font-size:1.6rem;font-variant-numeric:tabular-nums}
+.chan ul{font-size:.92rem}
+.chan .ai{font-size:.88rem;background:var(--accent-soft);border-radius:10px;padding:8px 12px;margin-top:auto}
+
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.road article{background:var(--surface);border-radius:var(--r);padding:18px;position:relative;min-width:0;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.road .m{align-self:flex-start;font-size:.78rem;font-weight:600;color:var(--surface);background:var(--accent);padding:2px 10px;border-radius:999px}
+.road h3{margin:8px 0 8px;font-size:1.05rem}
+.road ul{font-size:.92rem}
+.road .gate{margin-top:auto;padding-top:12px}
+.road .gate span{display:block;font-size:.84rem;background:var(--good-soft);border-radius:10px;padding:8px 12px}
+
+/* table */
+.tbl{overflow-x:auto;border-radius:var(--r);background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.78rem;color:var(--muted);font-weight:600;background:var(--sunk)}
+tr:last-child td{border-bottom:0}
+
+/* guardrails */
+.guards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.guard{background:var(--surface);border-radius:var(--r);padding:16px 18px;box-shadow:var(--shadow)}
+.guard .gi{display:inline-flex;width:34px;height:34px;border-radius:10px;align-items:center;justify-content:center;background:var(--warn-soft);color:var(--warn);margin-bottom:8px}
+.guard h3{font-size:1rem;margin-bottom:4px}
+.guard p{font-size:.9rem;color:var(--muted)}
+
+/* prompts */
+.prompt{background:var(--surface);border-radius:var(--r);overflow:hidden;margin-bottom:14px;box-shadow:var(--shadow)}
+.prompt-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;flex-wrap:wrap}
+.prompt-head h3{font-size:1rem}
+.copy{font:inherit;font-size:.85rem;padding:6px 16px;border-radius:999px;border:0;background:var(--accent);color:var(--surface);cursor:pointer}
+.copy:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+pre{margin:0;padding:16px 18px;overflow-x:auto;font-family:var(--f-mono);font-size:.82rem;line-height:1.75;white-space:pre-wrap;word-break:break-word;background:var(--sunk)}
+footer{margin-top:64px;padding:18px 20px;border-radius:var(--r);background:var(--sunk);font-size:.85rem;color:var(--muted)}
+.foot-note{font-size:.82rem;color:var(--muted);margin-top:10px}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .art{max-width:520px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cells{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pillars,.fear,.chan{grid-template-columns:1fr}
+  .stack,.road{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ask{grid-template-columns:1fr}
+  .sys-body{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .cells{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stack,.road{grid-template-columns:1fr}
+  .sys-head,.sys-body .col{padding-left:16px;padding-right:16px}
+  .group-label{padding:14px 16px;gap:10px}
+  .mix div{font-size:.74rem}
+}
+
+/* research */
+.rs-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:6px 0 22px}
+.rs-kpi div{background:var(--surface);box-shadow:var(--shadow);border-radius:var(--r);padding:16px}
+.rs-kpi b{display:block;font-family:var(--f-display);font-size:1.7rem;line-height:1.1;color:var(--accent)}
+.rs-kpi span{display:block;font-size:.86rem;color:var(--muted);margin-top:6px}
+.rs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.rs-card{background:var(--surface);box-shadow:var(--shadow);border-radius:var(--r);padding:18px 18px 14px;border-top:4px solid var(--rc,var(--accent))}
+.rs-card h3{margin:0 0 10px}
+.rs-card ul{margin:0;padding-left:1.1em;display:grid;gap:8px;font-size:.94rem}
+.rs-card li small{color:var(--muted)}
+.g{display:inline-block;font-size:.72rem;font-weight:600;border-radius:999px;padding:1px 8px;margin-left:4px;vertical-align:1px;white-space:nowrap}
+.g1{background:var(--good-soft);color:var(--good)} .g2{background:var(--volt-soft);color:var(--volt)} .g3{background:var(--warn-soft);color:var(--warn)}
+.rs-warn{margin-top:20px;background:var(--warn-soft);border-radius:var(--r);padding:16px 18px}
+.rs-warn h3{color:var(--warn);margin:0 0 8px}
+.rs-warn ol{margin:0;padding-left:1.2em;display:grid;gap:8px}
+.rs-src{font-size:.86rem}
+.rs-src td:first-child{white-space:nowrap}
+.rs-src a{color:var(--accent);word-break:break-word}
+.rs-miss{margin-top:16px;background:var(--sunk);border-radius:var(--r);padding:14px 18px;font-size:.92rem}
+.rs-miss ul{margin:6px 0 0;padding-left:1.1em}
+</style><!--ux6--><style id="ux6-css">@media (max-width:640px){a:not([class]),a.go{padding-block:10px}button,summary,select,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]){min-height:40px}a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:40px}.vdots button{position:relative;width:26px;height:40px;min-height:40px;background:none!important;outline:0!important}.vdots button::before{content:"";position:absolute;left:7px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--vline)}.vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}:root{--bg:#F2F5F8;--surface:#FFFFFF;--panel:#FFFFFF;--surface-2:#E8EDF2;--sunk:#EEF2F6;--chip:#E8EDF2;--chipbg:#E8EDF2;--ink:#0B0F14;--muted:#4B5866;--line:#D3DBE3;--lime:#4a7000;--fd:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fb:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fn:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-display:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-body:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-num:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-mono:"IBM Plex Sans Thai Looped",system-ui,sans-serif;}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}}:root[data-theme="dark"]{--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif}h1,h2,h3{font-family:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif}.n,td.n,.num,.kpi b{font-variant-numeric:tabular-nums}thead th:not(#_){font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);background:var(--bg);white-space:nowrap}th,td{overflow-wrap:normal;word-break:normal;min-width:60px}table p,table li{overflow-wrap:normal}.n span[title]{white-space:nowrap}span.dt:not(#_),span.tagm:not(#_){display:inline-block;max-width:100%}.tw,.tablewrap,div.tbl{overflow-x:auto;max-width:100%}.tag{font-size:12px}@media (max-width:480px){.mix div{font-size:12px}}.g{font-size:12px}</style><!--/ux6--><link rel="stylesheet" href="../assets/fg-brand.css"><script src="../assets/lang-switch.js" defer></script></head><body class="v8dark"><!--ux6--><style id="r22-nw">#evnav i.nw{font-style:normal;font-size:10px;font-weight:700;background:#B8F23A;color:#0B0F14;border-radius:999px;padding:1px 6px;margin-left:4px;vertical-align:1px}.r22note{box-sizing:border-box;max-width:100%;background:#FFF4D6;color:#3B2A00;border-bottom:1px solid #E2C877;font:500 13.5px/1.55 "IBM Plex Sans Thai Looped",system-ui,sans-serif;padding:8px 16px}.r22note>div{max-width:1148px;margin:0 auto}.r22note a{color:#0B4FB3;font-weight:600}.r22note b{font-weight:700}</style><nav id="evnav" class="ux6nav" aria-label="主导航"><div class="ux6-in"><a class="evb" href="index.html"><b>⚡</b> 电动摩托车经销商网络计划</a><div class="ux6-gs"><details class="ux6-g cur"><summary>总览<span class="ux6-sr">（当前页面所属分组）</span></summary><div class="ux6-p"><a href="index.html">首页</a><a href="proposal.html">致公司提案 <i class="nw">新</i></a><!--v8:navsum--><a href="summary.html">一页速览（先读此页）</a><!--/v8:navsum--><!--v8:navceo--><a href="ceo.html">CEO 核查清单</a><!--/v8:navceo--><a href="deck.html">演示文稿</a><a href="plan.html" aria-current="page">完整方案</a><!--v8:navsrc--><a href="sources.html">全部资料来源</a><!--/v8:navsrc--></div></details><details class="ux6-g"><summary>战略与市场</summary><div class="ux6-p"><a href="survey-ev.html">EV 市场调研 · KRAKEN <i class="nw">新</i></a><a href="marketing.html">营销漏斗 + 市场计划</a><a href="agency.html">合作代理商</a><a href="kol.html">KOL 20</a><a href="product.html">我方车型</a><a href="win2027.html">2027 市场攻坚计划</a></div></details><details class="ux6-g"><summary>经销商网络</summary><div class="ux6-p"><a href="dealers.html">200 家目标经销商</a><a href="terms.html">经销商合作条款</a><a href="competitors.html">竞争对手</a><a href="playbook.html">竞品打法手册</a></div></details><details class="ux6-g"><summary>商业与财务</summary><div class="ux6-p"><a href="business.html">骑手租赁 + 商业模式</a><a href="finance.html">3 年财务预测</a><a href="risk.html">风险登记表</a><a href="ask.html">审批申请</a></div></details></div><!--v8:navreq--><style id="ux6-req-css">#evnav.ux6nav a.ux6-req{box-sizing:border-box;max-width:100%;background:#2F8CFF;color:#fff;font-weight:600;border:2px solid #B8F23A;border-radius:999px;padding:8px 16px;gap:6px;min-height:40px;box-shadow:0 0 0 3px rgba(184,242,58,.30)}#evnav.ux6nav a.ux6-req:hover{background:#1F6FE0;color:#fff}#evnav.ux6nav a.ux6-req[aria-current=page]{background:#B8F23A;color:#0B0F14;border-color:#2F8CFF;box-shadow:0 0 0 3px rgba(47,140,255,.40)}@media (max-width:640px){#evnav.ux6nav a.ux6-req{width:100%;justify-content:center;white-space:normal;text-align:center;min-height:44px;margin:2px 0 4px}}</style><a class="ux6-req" href="data-request.html">向公司申请资料</a><!--/v8:navreq--></div></nav><script id="ux6-navjs">(function(){var n=document.getElementById("evnav");if(!n)return;var ds=[].slice.call(n.querySelectorAll("details"));function shut(x){ds.forEach(function(d){if(d!==x)d.open=false})}ds.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)shut(d)})});document.addEventListener("click",function(e){if(!n.contains(e.target))shut(null)});document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;ds.forEach(function(d){if(d.open){d.open=false;d.querySelector("summary").focus()}})});n.addEventListener("focusout",function(e){var t=e.relatedTarget;if(t&&!n.contains(t))shut(null)});})();</script><!--/ux6--><!--v8:bar--><!--/v8:bar--><div style="max-width:1180px;margin:16px auto 0;padding:0 16px"><!--v8:ixlead--><figure class="ixlead"><img src="../img/plan.jpg" alt="管理层在大屏幕前审阅泰国经销商网络布局地图" width="1600" height="610" decoding="async"></figure><!--/v8:ixlead--></div>
+
+<nav class="nav" aria-label="章节跳转">
+  <div class="nav-in">
+    <a href="#summary">高管摘要</a>
+    <a href="#research">真实市场</a>
+    <a href="#funnel">全链路架构</a>
+    <a href="#group-a"><b>A</b>开拓经销商</a>
+    <a href="#group-b"><b>B</b>赋能销售</a>
+    <a href="#group-c"><b>C</b>售后服务</a>
+    <a href="#group-d"><b>D</b>网络运维</a>
+    <a href="#group-e"><b>E</b>KOL 营销</a>
+    <a href="#group-f"><b>F</b>中国工厂</a>
+    <a href="#channels">投放渠道</a>
+    <a href="#roadmap">路线图</a>
+    <a href="#budget">预算</a>
+    <a href="#guardrails">风控红线</a>
+    <a href="#prompts">附录指令</a>
+  </div>
+</nav>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-a" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+<symbol id="i-b" viewBox="0 0 24 24"><path d="M4 10l1.5-5h13L20 10"/><path d="M4 10h16v9H4z"/><path d="M9 19v-5h6v5"/></symbol>
+<symbol id="i-c" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.3L4 17l3 3 5.2-5.2a4 4 0 0 0 5.3-5.3l-2.4 2.4-2.6-.4-.4-2.6z"/></symbol>
+<symbol id="i-d" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21 19"/></symbol>
+<symbol id="i-e" viewBox="0 0 24 24"><path d="M4 10v4h3l6 4V6L7 10z"/><path d="M16.5 9a4 4 0 0 1 0 6"/><path d="M19 6.5a7.5 7.5 0 0 1 0 11"/></symbol>
+<symbol id="i-f" viewBox="0 0 24 24"><path d="M4 5h11v8H9l-4 3v-3H4z"/><path d="M15 9h5v8h-1v3l-4-3h-4v-2"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+</svg>
+<div class="wrap">
+
+<header class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">股东文件 · 供应商 × 中国电动摩托车泰国进口商</p>
+    <h1>行动方案：<em>以精干团队</em>打造泰国经销商网络</h1>
+    <p class="lede">以 AI 驱动泰国电动摩托车经销商网络建设全链路：覆盖找店、助销、售后保障与 KOL 品牌破圈。全案拆解为 14 套系统，每套均明确所解痛点、运行机制、商业价值与量化考核 KPI。</p>
+  </div>
+  <!--img6--><style>.pimg{margin:22px 0 6px;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(10,30,40,.14);background:#1a2a33;line-height:0}.pimg img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.art.pimg{padding:0;max-width:none;background:#1a2a33}@media (max-width:560px){.pimg{border-radius:12px;margin:16px 0 4px}}</style><figure class="pimg" data-img6="plan"><img src="../img/plan.jpg" alt="团队在 AI 仪表盘前查看泰国全国经销商分布，窗边停放着电动摩托车" width="1600" height="900" loading="eager" decoding="async"></figure><!--/img6-->
+</header><!--v8:mkt--><div class="v8wrap"><figure class="v8fig" id="v8-market"><h3>2025年电动摩托车新上牌约 23,971–24,163 辆，2026年1–10月已同比增长 29.8%（24,251 辆）</h3><p class="v8sub">市场体量尚小（占新摩托车 1.3%），胜出者是赢得门店与消费者信任的品牌，而非最低价者</p><div class="v8scroll"><svg class="v8c " viewBox="0 0 620 300" style="min-width:620px;max-width:992px" role="img" aria-labelledby="v8t2 v8d2" xmlns="http://www.w3.org/2000/svg"><title id="v8t2">2022–2025年泰国电动摩托车新上牌量</title><desc id="v8d2">2023年：21,904 辆 · 2024年：25,020 辆 · 2025年：23,971 辆（占新摩托车 1.3%）· 口径说明：2024年来自 Krungsri Industry Outlook（2025年4月）· 2025年来自 DLT 转引自 Krungsri · FTI 口径 25,119 → 24,163（−3.8%）· 2026年1–10月 = 24,251 辆，同比 +29.8% · 2022年各来源口径冲突 7,302–9,916</desc><line class="g" x1="56" x2="614" y1="254.0" y2="254.0"/><text class="m sm" x="48" y="258.0" text-anchor="end">0</text><line class="g" x1="56" x2="614" y1="179.3" y2="179.3"/><text class="m sm" x="48" y="183.3" text-anchor="end">10,000</text><line class="g" x1="56" x2="614" y1="104.7" y2="104.7"/><text class="m sm" x="48" y="108.7" text-anchor="end">20,000</text><line class="g" x1="56" x2="614" y1="30.0" y2="30.0"/><text class="m sm" x="48" y="34.0" text-anchor="end">30,000</text><rect class="sf" x="80.9" y="180.0" width="88.6" height="74.0" rx="3" style="stroke:var(--c1);stroke-dasharray:4 3"/><text class="t lg" x="125.2" y="172.0" text-anchor="middle">9,916</text><text class="t" x="125.2" y="274" text-anchor="middle">2022</text><text class="m sm" x="125.2" y="292" text-anchor="middle">口径差异 7,302–9,916</text><rect class="b1" x="219.4" y="90.5" width="88.6" height="163.5" rx="3"/><text class="t lg" x="263.8" y="82.5" text-anchor="middle">21,904</text><text class="t" x="263.8" y="274" text-anchor="middle">2023</text><text class="m sm" x="263.8" y="292" text-anchor="middle">占市场 1.1%</text><rect class="b1" x="357.9" y="67.2" width="88.6" height="186.8" rx="3"/><text class="t lg" x="402.2" y="59.2" text-anchor="middle">25,020</text><text class="t" x="402.2" y="274" text-anchor="middle">2024</text><text class="m sm" x="402.2" y="292" text-anchor="middle">1.3%</text><rect class="b1" x="496.4" y="75.0" width="88.6" height="179.0" rx="3"/><text class="t lg" x="540.8" y="67.0" text-anchor="middle">23,971</text><text class="t" x="540.8" y="274" text-anchor="middle">2025</text><text class="m sm" x="540.8" y="292" text-anchor="middle">1.3%</text></svg></div><figcaption>来源：<a href="https://www.krungsri.com/en/research/research-intelligence/electric-motorcycle-2026">Krungsri Research 2026年</a>（2023–2025年）· <a href="https://marqstats.com/reports/thailand-electric-two-wheeler-market/">Marqstats</a> / Marketeer（2022年数据口径不一，以虚线柱示意）· 全国摩托车年销约 170 万辆（2025年超 173 万辆）· 曼谷及周边占 2025年 EV 销量 46.5%（Krungsri Research EV 2026 · 2025年数据）· FTI 口径 25,119 → 24,163（−3.8%）· 2026年1–10月 = 24,251 辆，同比 +29.8%（FTI 转引自 M Report 2026年11月24日）</figcaption></figure></div><!--/v8:mkt-->
+<div class="stats" aria-label="方案总览">
+    <div class="stat"><b>14</b><span>套 AI 系统，覆盖 6 大业务模块</span></div>
+    <div class="stat"><b>6 个月</b><span>分阶上线，每阶段设决策关卡</span></div>
+    <div class="stat"><b>30–50</b><span>家门店，由 2–3 名渠道经理 + 3 名总部成员管理（目标）</span></div>
+    <div class="stat"><b>3 个月</b><span>试点期：第 90 天签约 6 店（实售 1–3 店）后再扩张</span></div>
+  </div><div class="cv6-bar" data-cv6="bar" role="group" aria-label="展开或收起全部章节"><button type="button" class="cv6-btn" data-cv6-act="open">全部展开</button><button type="button" class="cv6-btn" data-cv6-act="close">全部收起</button></div>
+
+
+<!-- EXEC SUMMARY -->
+<section class="block" id="summary">
+  <div class="sec-head">
+    <p class="eyebrow">高管摘要</p>
+    <h2>为何引入 AI，以及它能创造什么价值</h2>
+  </div>
+  <p class="thesis">借力 AI 让精干团队<span>高效构建经销商网络</span>，向门店持续输送真实成交客户，并<span>彻底补齐售后服务短板</span>——直击门店不敢代理中国品牌的最大顾虑。</p>
+
+  <h3 style="margin-top:22px;margin-bottom:10px">门店代理中国车的 3 大顾虑与对应解决系统</h3>
+  <div class="fear">
+    <div><b>“配件等待太久”</b><span>C3 配件需求预测 · C2 索赔分析</span></div>
+    <div><b>“技师不会维修”</b><span>C1 技师诊断助手 · B3 销售培训</span></div>
+    <div><b>“缺乏品牌知名度”</b><span>E1 达人营销 · B1 客户导流 · B2 门店内容</span></div>
+  </div>
+
+  <h3 style="margin-top:22px;margin-bottom:10px">三大核心商业价值</h3>
+  <div class="pillars">
+    <div class="pillar"><span class="k">价值 1 · 高效拓店</span><h3>数倍提速经销商挖掘与邀约</h3><p>2 周内产出附评分的目标门店库；单名拓店人员即可日触达多家门店，且每条邀约皆因店制宜。</p><div class="codes"><a class="tag" href="#a1">A1</a><a class="tag" href="#a2">A2</a><a class="tag" href="#a3">A3</a><a class="tag" href="#a4">A4</a></div></div>
+    <div class="pillar"><span class="k">价值 2 · 门店动销</span><h3>精准派送高意向买家，全程可追踪</h3><p>卖得动车，门店才会长期留存；可验证的导流转化数据本身就是招募新经销商的最佳背书。</p><div class="codes"><a class="tag" href="#b1">B1</a><a class="tag" href="#b2">B2</a><a class="tag" href="#b3">B3</a><a class="tag" href="#e1">E1</a></div></div>
+    <div class="pillar"><span class="k">价值 3 · 风险可控</span><h3>售后稳健，杜绝索赔反噬口碑</h3><p>门店技师自主排障率提升、配件前置备货、批次隐患早于舆情暴露，并提前预警退网风险门店。</p><div class="codes"><a class="tag" href="#c1">C1</a><a class="tag" href="#c2">C2</a><a class="tag" href="#c3">C3</a><a class="tag" href="#d1">D1</a></div></div>
+  </div>
+
+  <div class="ask">
+    <div>
+      <h4>申请审批事项</h4>
+      <ol>
+        <li>3 个月试点预算：AI 与自动化工具费 + 1 名系统管理员 — 已包含在首期 3,698,200 泰铢（估算假设）总预算中，非单独申请（详见 <a href="#budget">预算与团队</a> 及 <a href="ask.html">审批申请</a>）</li>
+        <li>确定试点范围：第 90 天在 1–2 个府签约 6 家门店（首批实售 1–3 家）</li>
+        <li>进口商交付基础资料：维修手册 · 质保条款 · 配件清单 · 经销商合作政策</li>
+      </ol>
+    </div>
+    <div>
+      <h4>3 个月试点后的决策机制</h4>
+      <ol>
+        <li>试点门店单店月销达标 → 推进扩张至 12 店（第 180 天）及 24 店（第 12 个月）</li>
+        <li>任何系统运行 2 个月指标无改善 → 立即停用或重构，绝不盲目追投</li>
+        <li>所有核心指标按月向股东透明汇报</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+<!-- RESEARCH -->
+<section class="block" id="research">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">权威调研实证 · 检索于 2026年11月30日</p>
+    <h2>真实市场现状如何，对本方案有何影响</h2>
+    <p class="muted">全部数据均在文末附来源并标注可信度：🟢 官方/一手来源 · 🟡 权威媒体或银行研报 · 🔴 尚未独立证实。若多源数据冲突则并列呈现，绝不强行取平均。</p>
+  </div><span class="cv6-n">5 大维度</span></summary><div class="cv6-b">
+
+  <div class="rs-kpi">
+    <div><b>23,971</b><span>2025年电动摩托车新上牌量（DLT 引自 Krungsri · FTI 口径 24,163）· 2026年1–10月 = 24,251，同比 +29.8% <span class="g g2">🟡 媒体/研报</span></span></div>
+    <div><b>1.3%</b><span>占全国约 170 万辆新摩托车总盘（2025年超 173 万辆）<span class="g g2">🟡 媒体/研报</span></span></div>
+    <div><b>46.5%</b><span>集中在曼谷及周边大都市区 <span class="g g2">🟡 媒体/研报</span></span></div>
+    <div><b>92 → 47</b><span>2019–2025年入局品牌中，目前仅剩 47 家在售 <span class="g g2">🟡 媒体/研报</span></span></div>
+  </div>
+
+  <div class="rs-grid">
+    <div class="rs-card" style="--rc:var(--ga)">
+      <h3>市场与竞争格局</h3>
+      <ul>
+        <li>市场尚处早期：2025年微降（FTI 25,119 → 24,163，−3.8%），但 2026年1–10月已同比劲增 29.8%（24,251 辆，超越 2025年全年）<span class="g g2">🟡 媒体/研报</span><br><small>来源：M Report 2026年11月24日（引自 FTI）</small></li>
+        <li>市场定价（2026年12月3日复核）：Yadea 39,900–107,000 · EM 39,000–87,200 · NIU 2022年旧价已失效 · Deco 多源报价不一 <span class="g g2">🟡 媒体/研报</span></li>
+        <li>竞品渠道：EM 120+ 网点 · DECO 100+ 网点 · Yadea 于 2024年开设首批 3 家旗舰店 <span class="g g2">🟡 媒体/研报</span></li>
+        <li>骑手属重度高频群体，日行 150–250 公里 · Grab 平台 EV 司机超 30,000 人（含各车型）<span class="g g1">🟢 官方</span></li>
+        <li>全国换电站 555 座 · PTT 宣布关停 Swap &amp; Go，预计 2026年底退出 <span class="g g2">🟡 媒体/研报</span></li>
+      </ul>
+    </div>
+    <div class="rs-card" style="--rc:var(--gc)">
+      <h3>消费者核心顾虑</h3>
+      <ul>
+        <li>更换电池成本高达车价 30–50% <span class="g g2">🟡 媒体/研报</span></li>
+        <li>二手电动车仅占二手摩托车市场 0.1%，转手极难，分期放贷偏紧 <span class="g g2">🟡 媒体/研报</span></li>
+        <li>售后网点与技师稀缺，担心品牌撤出 · 曾发生中国配件无交期的案例 <span class="g g2">🟡 媒体/研报</span></li>
+        <li>充电需 2–7 小时 · 担忧积水、暴雨与高温工况 <span class="g g2">🟡 媒体/研报</span></li>
+      </ul>
+    </div>
+    <div class="rs-card" style="--rc:var(--gd)">
+      <h3>法规与政策红利</h3>
+      <ul>
+        <li>EV 3.5（2024–2027年）：补贴 10,000 泰铢/辆 + 1% 消费税，<b>仅限泰国本土生产车型</b>，建议零售价 ≤150,000 泰铢、电池 ≥3 kWh <span class="g g2">🟡 媒体/研报</span><br><small>消费税厅公告明确为 10,000 泰铢/辆定额 · 个别研报所写区间偏低，与公告不符</small></li>
+        <li>两轮车 EV 3.5 资格仅限本地生产，整车进口无权享有，且无“先进口后本地补产”机制（该条款仅适用于汽车）· 须于 2027年12月31日前销售、2028年1月31日前上牌（国家电动车委员会 2025年7月30日）<span class="g g1">🟢 官方</span></li>
+        <li>新补贴方案（11月媒体称 MTC EV++）：2026年12月1–2日消息：最高 17,000 泰铢/辆 · 预算约 6,000–7,000 百万泰铢 · 200,000–400,000 辆 · 仅限 EV 3.0/3.5 项下本土车型 · 待内阁审议 · <a href="https://www.thansettakij.com/economy/675181" target="_blank" rel="noopener">Thansettakij</a>（12月3日）称贷款审查委员会已批准 · 总理拟 12月4日发布 · 财政部拟 12月8日提交内阁 · 若通过则 2027年1月1日实施 · 12月5日早间核查（<a href="https://www.thansettakij.com/economy/675016" target="_blank" rel="noopener">Thansettakij 2026年12月1日</a> · <a href="https://www.dailynews.co.th/news/6406511/" target="_blank" rel="noopener">Daily News 2026年12月2日</a>）<span class="g g2">🟡 媒体/研报</span></li>
+        <li>泰国工业标准 TIS 2952-2561（2018年，参照 UN R136）电摩电池拟列为强制管制商品，预计 2027年5月实施 <span class="g g2">🟡 媒体/研报</span></li>
+        <li>合法上牌门槛：电机功率 ≥250 W 且极速 ≥45 km/h（不同来源对“不少于”与“大于”250 W 表述略有差异）<span class="g g2">🟡 媒体/研报</span></li>
+        <li>税号 8711.60.93 进口关税：普通税率 60% · 凭东盟-中国自贸协定 (Form E) 为 50%（泰国海关税则系统 2026年12月3日查询）· 实际税率须以公司真实报关单为准 <span class="g g2">🟡 媒体/研报</span></li>
+        <li>2026年进口车消费税：1% 或 10%〔待确认〕· 凭 Form E 综合税负约占 CIF 62%（1%）或 80%（10%）（含可抵扣的 7% 增值税；不含 VAT 约 52% / 69%）<span class="g g3">🔴 待核实</span></li>
+      </ul>
+    </div>
+    <div class="rs-card" style="--rc:var(--ge)">
+      <h3>投放渠道与 KOL 生态</h3>
+      <ul>
+        <li>泰国广告触达规模：Facebook 5,150 万 · YouTube 4,720 万 · Instagram 2,060 万 <span class="g g1">🟢 官方</span></li>
+        <li>TikTok 达 5,660 万（18岁及以上 · 较 2024年末增 300 万，同比 +5.6%，DataReportal）· TikTok 广告后台仅统计 18+，不可与 Facebook 全年龄段直接对比 <span class="g g2">🟡 媒体/研报</span></li>
+        <li>35.4% 的购车者用短视频初选，28% 会看长评测对比（四轮汽车买家样本，非摩托车）<span class="g g2">🟡 媒体/研报</span></li>
+        <li>KOL 单条参考价：微达人 5,000–10,000 泰铢 · 中腰部 10,000–30,000 泰铢（2024年基准，部分来源报价更高）<span class="g g2">🟡 媒体/研报</span></li>
+        <li>《消费者保护法》修订草案拟强制达人标明广告合作，目前尚在立法审议阶段 <span class="g g2">🟡 媒体/研报</span></li>
+      </ul>
+    </div>
+    <div class="rs-card" style="--rc:var(--gb)">
+      <h3>车企 AI 赋能经销商网络先例</h3>
+      <ul>
+        <li>美国 3,290 家经销商神秘访客实测：15 分钟内完整回复线索的比例升至 51%（5 年翻倍），但<b>AI 转接人工环节评分骤降 9 分</b> <span class="g g2">🟡 媒体/研报</span></li>
+        <li>Mahindra：线索响应时长由 30 分钟缩至 15 分钟（系统供应商披露）<span class="g g2">🟡 媒体/研报</span></li>
+        <li>Hero MotoCorp（两轮车）：WhatsApp 机器人导流至最近门店预约试驾，供应商称转化率提升 33% <span class="g g3">🔴 待核实</span></li>
+        <li>IBM 与匿名车企合作：AI 索赔分析使返修率降 50%、质保成本降 5% <span class="g g2">🟡 媒体/研报</span></li>
+        <li>Tata Motors 部署 AI 技师手册检索系统（与我方 C1 同构），未披露量化数据 <span class="g g2">🟡 媒体/研报</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="rs-warn">
+    <h3>股东必读：调研结论对本方案的 5 项直接影响</h3>
+    <ol>
+      <li><b>按“无补贴”基准定价：</b>EV 3.5 绑定本土制造，整车进口不享资格（获批车型须于 2027年12月31日前售出）。严禁宣传“享政府补贴”；若要申领须评估本地组装或合作代工（并由消费税厅或专业顾问提前确认）。</li>
+      <li><b>对经销商的核心卖点是“售后保障”而非低价：</b>市场刚在 2026年恢复增长，半数品牌已退出，买家忌惮电池与残值。C 组（技师 · 索赔 · 配件）才是打动门店签单的王牌。</li>
+      <li><b>首战锁定曼谷及周边 + 骑手群体：</b>全国近半数销量集中于此，骑手高频用车对就近维保需求最迫切。</li>
+      <li><b>前置筹备 TIS 2952-2561 电池认证：</b>立即通过 F1 向中国工厂索取 UN R136 测试报告，抢在预计 2027年5月强制生效前完成合规。</li>
+      <li><b>严防 AI 转人工断层：</b>B1 机器人必须将门店响应时长设为硬性 KPI，并确保专人承接跟进。</li>
+    </ol>
+  </div>
+
+  <div class="rs-miss">
+    <details class="cv6" data-cv6="sub"><summary class="cv6-s"><b>仍待补充核查的 4 项缺口（须向进口商询问或继续调研）</b><span class="cv6-n">4 项</span></summary><div class="cv6-b">
+    <ul>
+      <li>泰国摩托车经销商真实毛利率无公开数据，须直接向进口商及门店核实</li>
+      <li>2024–2025年各品牌精细市占率及中国品牌在泰实际展厅数量</li>
+      <li>2026年修订并正式生效的 EV 3.5 最新官方公告全文</li>
+      <li>泰国本土经销商部署 LINE OA 机器人的可审计量化案例</li>
+    </ul>
+  </div></details></div>
+
+  <details class="cv6" data-cv6="sub"><summary class="cv6-s"><h3 style="margin-top:22px;margin-bottom:10px">权威参考资料来源</h3><span class="cv6-n">22 项来源</span></summary><div class="cv6-b">
+  <div class="tbl">
+    <table class="rs-src rcard-m">
+      <thead><tr><th>评级</th><th>资料来源</th><th>佐证内容</th></tr></thead>
+      <tbody>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.krungsri.com/en/research/research-intelligence/electric-motorcycle-2026" target="_blank" rel="noopener">Krungsri Research · Electric Motorcycle 2026</a>（2026年5月）</td><td data-l="佐证内容">上牌量 · 占比 · 均价 · 换电站数</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.krungsri.com/en/research/industry/industry-outlook/hi-tech-industries/motorcycles/io/motorcycles-2025-2027" target="_blank" rel="noopener">Krungsri Research · Motorcycles 2025–2027</a></td><td data-l="佐证内容">2024年销量 · 泰国摩托车总市场</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://tdri.or.th/en/2025/12/why-e-bikes-still-wont-move/" target="_blank" rel="noopener">TDRI · Why e-bikes still won't move</a>（2025年12月）</td><td data-l="佐证内容">品牌存活数 · 电池痛点 · 骑手工况</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://policywatch.thaipbs.or.th/article/investment-125" target="_blank" rel="noopener">Thai PBS Policy Watch</a>（2026年3月）</td><td data-l="佐证内容">政策背景（46.5% 占比引自 Krungsri 2026年报告中之 2025年数据）</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://autospinn.com/2025/08/ev-bike-in-thailand-144834" target="_blank" rel="noopener">Autospinn · EV bike in Thailand</a></td><td data-l="佐证内容">竞品售价区间 · 网点规模</td></tr>
+        <tr><td data-l="评级">🟢</td><td data-l="资料来源"><a href="https://www.prnewswire.com/apac/news-releases/yadea-enters-thai-market-with-grand-opening-of-three-new-stores-302235495.html" target="_blank" rel="noopener">Yadea 官方新闻稿</a>（2024年9月）</td><td data-l="佐证内容">Yadea 泰国首批 3 店开业</td></tr>
+        <tr><td data-l="评级">🟢</td><td data-l="资料来源"><a href="https://www.grab.com/th/en/press/others/grabev2026/" target="_blank" rel="noopener">Grab Thailand · GrabEV 2026</a></td><td data-l="佐证内容">平台 EV 司机超 30,000 人</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.nationthailand.com/business/corporate/40057636" target="_blank" rel="noopener">The Nation · PTT Swap &amp; Go</a></td><td data-l="佐证内容">PTT 终止 Swap &amp; Go 业务</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.thansettakij.com/business/economy/599867" target="_blank" rel="noopener">Thansettakij · EV 3.5 细则</a></td><td data-l="佐证内容">10,000 泰铢补贴 · 1% 消费税 · 仅限本土车</td></tr>
+        <tr><td data-l="评级">🟢</td><td data-l="资料来源"><a href="https://www.thailand.go.th/issue-focus-detail/ev-board-approves-adjustments-to-ev3ev35-measures-to-boost-thailand-as-regional-hub?hl=en" target="_blank" rel="noopener">thailand.go.th · 国家电动车委员会政策调整</a>（2025年12月）</td><td data-l="佐证内容">EV 3 / 3.5 条款修订</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.nationthailand.com/business/automobile/40073239" target="_blank" rel="noopener">The Nation · 60 亿直补提案</a>（2026年11月）</td><td data-l="佐证内容">新补贴早期报道（最新进展见下方 12月1–2日报道）</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.thansettakij.com/economy/675016" target="_blank" rel="noopener">Thansettakij · 电摩补贴 17,000 泰铢/辆 预算 60–70 亿</a>（2026年12月1日）</td><td data-l="佐证内容">截至12月3日仍处提案阶段 · 仅限 EV 3.0/3.5 本土车 · 预计 12月4日公布</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.dailynews.co.th/news/6406511/" target="_blank" rel="noopener">Daily News · 最高 17,000 泰铢/辆 · 20–40 万辆</a>（2026年12月2日）</td><td data-l="佐证内容">按电机功率与车价分档 · 预计 2027年1月1日生效</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.naewna.com/n/?p=134110" target="_blank" rel="noopener">Naewna · 电摩电池 TISI 强制标准</a>（2026年10月）</td><td data-l="佐证内容">TIS 2952-2561 管制计划</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.thansettakij.com/motor/664711" target="_blank" rel="noopener">Thansettakij · 电动摩托车上牌标准</a></td><td data-l="佐证内容">250 W · 45 km/h 门槛</td></tr>
+        <tr><td data-l="评级">🟢</td><td data-l="资料来源"><a href="https://datareportal.com/reports/digital-2026-thailand" target="_blank" rel="noopener">DataReportal · Digital 2026 Thailand</a></td><td data-l="佐证内容">各社交平台广告触达受众</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.autospinn.com/2026/04/krungsri-auto-148916" target="_blank" rel="noopener">KA the Poll（转引自 Autospinn）</a>（2026年4月）</td><td data-l="佐证内容">购车信息检索行为</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.nationthailand.com/news/general/40041471" target="_blank" rel="noopener">Nation Thailand · Tellscore 刊例价</a>（2024年）</td><td data-l="佐证内容">KOL 合作参考报价</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.tilleke.com/insights/thai-consumer-protection-overhaul-to-address-digital-commerce-and-influencer-marketing" target="_blank" rel="noopener">Tilleke &amp; Gibbins · 消保法修订草案解读</a>（2026年9月）</td><td data-l="佐证内容">达人广告披露义务</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.autoremarketing.com/ar/analysis/study-finds-ai-raises-dealerships-internet-lead-responsiveness-but-creates-added-risks" target="_blank" rel="noopener">Auto Remarketing · Pied Piper 调研</a>（2026年2月）</td><td data-l="佐证内容">经销商 AI 线索响应实测</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.salesforce.com/in/customer-stories/mahindra-and-mahindra/" target="_blank" rel="noopener">Salesforce · Mahindra 案例</a></td><td data-l="佐证内容">线索响应 30→15 分钟</td></tr>
+        <tr><td data-l="评级">🔴</td><td data-l="资料来源"><a href="https://yellow.ai/case-study/hero-motocorp/" target="_blank" rel="noopener">Yellow.ai · Hero MotoCorp 案例</a></td><td data-l="佐证内容">两轮车机器人导流（供应商自述）</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://www.ibm.com/thought-leadership/institute-business-value/report/data-powered-warranty" target="_blank" rel="noopener">IBM IBV · Data-powered warranty</a></td><td data-l="佐证内容">AI 索赔分析降本增效</td></tr>
+        <tr><td data-l="评级">🟡</td><td data-l="资料来源"><a href="https://nl.mathworks.com/company/user_stories/enhancing-vehicle-troubleshooting-with-ai-at-tata-motors.html" target="_blank" rel="noopener">MathWorks · Tata Motors ServiceSage</a></td><td data-l="佐证内容">AI 维修手册检索助手</td></tr>
+      </tbody>
+    </table>
+  </div></div></details>
+</div></details></section>
+<!-- FUNNEL + STACK -->
+<section class="block" id="funnel">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">系统全景</p>
+    <h2>经销商全链路：AI 嵌入在哪些关键环节</h2>
+    <p class="muted">点击编号即可快速跳转至对应系统详情</p>
+  </div><span class="cv6-n">14 套系统</span></summary><div class="cv6-b">
+  <div class="charge">
+    <div class="cells">
+      <div class="cell"><span class="n">01</span><span class="t">找店</span><span class="codes"><a class="tag" href="#a1">A1</a><a class="tag" href="#a2">A2</a></span></div>
+      <div class="cell"><span class="n">02</span><span class="t">触达 · 邀约</span><span class="codes"><a class="tag" href="#a3">A3</a><a class="tag" href="#a4">A4</a><a class="tag" href="#e1">E1</a></span></div>
+      <div class="cell"><span class="n">03</span><span class="t">签约落地</span><span class="codes"><a class="tag" href="#a4">A4</a><a class="tag" href="#f1">F1</a></span></div>
+      <div class="cell"><span class="n">04</span><span class="t">门店动销</span><span class="codes"><a class="tag" href="#b1">B1</a><a class="tag" href="#b2">B2</a><a class="tag" href="#b3">B3</a></span></div>
+      <div class="cell"><span class="n">05</span><span class="t">售后服务</span><span class="codes"><a class="tag" href="#c1">C1</a><a class="tag" href="#c2">C2</a><a class="tag" href="#c3">C3</a></span></div>
+      <div class="cell"><span class="n">06</span><span class="t">留存续约</span><span class="codes"><a class="tag" href="#d1">D1</a><a class="tag" href="#d2">D2</a></span></div>
+    </div>
+  </div>
+
+  <h3 style="margin:28px 0 12px">全系统共享的 4 层底层架构</h3>
+  <div class="stack">
+    <div class="layer"><span class="num">1</span><h3>数据层</h3><p>中央数据库：门店、客户、库存、索赔</p><p class="tools">Google Sheets → CRM (HubSpot / Zoho)</p></div>
+    <div class="layer"><span class="num">2</span><h3>智能层</h3><p>负责阅读、撰写与分析的 AI 大脑</p><p class="tools">ChatGPT · Claude · Gemini</p></div>
+    <div class="layer"><span class="num">3</span><h3>自动化层</h3><p>串联各工具，让业务流自动运转</p><p class="tools">Make · n8n · Zapier</p></div>
+    <div class="layer"><span class="num">4</span><h3>触达层</h3><p>门店与消费者日常使用的前端界面</p><p class="tools">LINE OA · Messenger · 在线表单</p></div>
+  </div>
+  <p class="note"><b>核心原则：</b>若缺失第 1 层数据底座，AI 便只能停留在写文案阶段；因此第 1 个月永远从搭建中央数据表起步。</p>
+
+  <h3 style="margin:28px 0 12px">14 套系统目录</h3>
+  <div class="toc">
+    <a href="#a1"><span class="code">A1</span><span class="t">门店挖掘与潜力评分</span></a>
+    <a href="#a2"><span class="code">A2</span><span class="t">市场与竞品情报监测</span></a>
+    <a href="#a3"><span class="code">A3</span><span class="t">拓店外联与拜访助手</span></a>
+    <a href="#a4"><span class="code">A4</span><span class="t">潜在经销商 LINE OA 机器人</span></a>
+    <a href="#b1"><span class="code">B1</span><span class="t">客户线索承接与门店派单机器人</span></a>
+    <a href="#b2"><span class="code">B2</span><span class="t">门店专属营销内容工厂</span></a>
+    <a href="#b3"><span class="code">B3</span><span class="t">门店销售实战培训助手</span></a>
+    <a href="#c1"><span class="code">C1</span><span class="t">技师诊断维修助手</span></a>
+    <a href="#c2"><span class="code">C2</span><span class="t">索赔聚类与异常分析</span></a>
+    <a href="#c3"><span class="code">C3</span><span class="t">配件需求预测与补货预警</span></a>
+    <a href="#d1"><span class="code">D1</span><span class="t">经销商健康度与退网预警</span></a>
+    <a href="#d2"><span class="code">D2</span><span class="t">会议与巡店纪要助手</span></a>
+    <a href="#e1"><span class="code">E1</span><span class="t">KOL 达人全流程系统</span></a>
+    <a href="#f1"><span class="code">F1</span><span class="t">中国工厂双语与合同协同</span></a>
+  </div>
+  <p class="foot-note">* 各系统 KPI 均为初始基准假设，用于校准执行方向，将依据试点门店实战数据进行动态调整。</p>
+</div></details></section>
+
+<!-- ============ GROUP A ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-a"><span class="L"><svg class="ic"><use href="#i-a"/></svg>A</span><div><h2>经销商开拓系统</h2><p>目标：用最少人力，快速签下高匹配度的优质门店</p></div></div><span class="cv6-n">4 套系统</span></summary><div class="cv6-b">
+
+<section class="sys" id="a1">
+  <div class="sys-head"><span class="code">A1</span><div class="sys-title"><p class="grp">A 组 · 经销商开拓</p><h3>门店挖掘与潜力评分</h3></div>
+    <div class="meta"><span>第 1 个月启动</span><span>开发 1–2 周</span><span class="dots">难度 <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">人工扫街效率低、凭感觉选店极易误入无技师或无意接新品牌的门店，白白消耗拓店精力。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>按府抓取 Google Maps 摩托车店名录：店名、电话、坐标、评分、评价数与营业时间</li>
+        <li>通读各店用户评论，自动提取关键特征：是否配有技师、是否接电动车维修、是否兼营二手车及服务口碑</li>
+        <li>按百分制打分：技师能力 25 · 商圈位置 20 · 评价质量 15 · 电动/中国车经验 15 · 非单一巨头排他店 15 · 展陈空间 10</li>
+        <li>自动划定 A / B / C 三级，并附上评论原文依据及首次登门破冰话术</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>Google Maps</span><span>门店 FB 主页</span><span>Apify / Outscraper</span><span>ChatGPT / Claude</span><span>Google Sheets</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>销售团队将全部精力聚焦在最具签约潜力的门店，大幅压缩无效地推与差旅成本。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>附评分目标门店库</span><b>300–500 家</b></li>
+        <li><span>建库周期</span><b>≤ 2 周</b></li>
+        <li><span>A 级门店实际签约率</span><b>≥ 15%</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>评论过少易导致评分失真 → 信息缺失项一律标注“无数据”并在登门时核实；按月复盘 A 级与 C 级签约率差异，若无显著区分即调优权重。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="a2">
+  <div class="sys-head"><span class="code">A2</span><div class="sys-title"><p class="grp">A 组 · 经销商开拓</p><h3>市场与竞品情报监测</h3></div>
+    <div class="meta"><span>第 1 个月启动</span><span>开发 1 周</span><span class="dots">难度 <i class="on"></i><i></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">店主开口就会追问“你们比别的牌子强在哪”；若拿不出硬核数据对比，门店绝不会轻易签单。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>持续抓取竞品官网、社交主页与 Meta Ad Library 投放素材</li>
+        <li>生成标准化对比矩阵：建议零售价 · 续航 · 电池配置 · 质保政策 · 经销商规模</li>
+        <li>提炼竞品主推广告卖点，并挖掘竞品评测视频评论区的高频吐槽点</li>
+        <li>每月输出 1 页高管情报简报：明确我方优势项、短板项及应对动作</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>竞品官网/主页</span><span>Meta Ad Library</span><span>评测视频评论</span><span>EV 政策动态</span><span>ChatGPT / Claude</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>为招商手册 (Dealer Kit)、KOL 创意 Brief 与门店销售话术提供可验证的差异化卖点，并在竞品调价时第一时间预警。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>竞品情报月报</span><b>1 份/月</b></li>
+        <li><span>写入招商手册的核心胜出点</span><b>≥ 5 项</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>竞品数据陈旧或失准 → 所有数字强制附来源链接与核查日期，按月滚动更新。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="a3">
+  <div class="sys-head"><span class="code">A3</span><div class="sys-title"><p class="grp">A 组 · 经销商开拓</p><h3>拓店外联与拜访助手</h3></div>
+    <div class="meta"><span>第 1 个月启动</span><span>开发 1 周</span><span class="dots">难度 <i class="on"></i><i></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">拓店团队人手少，每日仅能触达寥寥数店，且常因疏于回访导致高意向店主流失。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>结合每家门店的真实评论细节，定制“一店一策”首条破冰消息</li>
+        <li>备齐电话邀约脚本及异议应对话术：中国车易坏 · 缺配件 · 毛利薄</li>
+        <li>自动起草第 3 / 7 / 14 天跟进消息，并在到期日自动提醒业务员</li>
+        <li>拜访结束后业务员语音录入笔记，AI 自动提炼并归档至 CRM：意向度、核心卡点与下次跟进时间</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>A1 门店清单</span><span>A2 差异化卖点</span><span>ChatGPT / Claude</span><span>CRM</span><span>语音转文字</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>极小团队即可保持高密度外联，杜绝因忘跟进造成的商机流失，管理层在 CRM 内实时掌握全盘进展。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>首条外联消息回复率</span><b>≥ 25%</b></li>
+        <li><span>人均每周上门拜访数</span><b>≥ 10 家</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>批量群发易遭平台封号 → 坚持每条消息发送前经人工复核，严禁使用机器人暴力群发。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="a4">
+  <div class="sys-head"><span class="code">A4</span><div class="sys-title"><p class="grp">A 组 · 经销商开拓</p><h3>潜在经销商 LINE OA 机器人</h3></div>
+    <div class="meta"><span>第 2 个月启动</span><span>开发 2–3 周</span><span class="dots">难度 <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">意向店主常在非工作时间咨询却无人应答，而销售团队又耗费大量时间应付尚不具备资质的泛泛咨询。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>7×24 小时自动解答招商核心问题：加盟政策 · 首批铺货门槛 · 质保条款 · 配件发货时效</li>
+        <li>内置聊天利润计算器：店主输入预估月销量，即刻算出月均毛利与回本周期</li>
+        <li>通过询问商圈位置、技师配置与备货资金完成资质初筛</li>
+        <li>自动将达标门店连同结构化摘要推送至渠道经理跟进</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>LINE OA</span><span>Make / n8n</span><span>ChatGPT / Claude</span><span>Botcake / Pancake</span><span>CRM</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>零遗漏承接每一条招商咨询，销售仅对接高匹配门店，且店主在面谈前就能直观算清盈利账。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>首次响应时长</span><b>&lt; 1 分钟</b></li>
+        <li><span>每月筛选出达标意向门店</span><b>≥ 20 家</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>机器人错答招商条款 → 严格限定仅依据已审批政策库作答，库外问题一律转人工。</p></div>
+    </div>
+  </div>
+</section></div></details>
+
+<!-- ============ GROUP B ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-b"><span class="L"><svg class="ic"><use href="#i-b"/></svg>B</span><div><h2>赋能门店销售系统</h2><p>目标：帮门店卖得动车 = 门店长期留存 = 网络稳步壮大</p></div></div><span class="cv6-n">3 套系统</span></summary><div class="cv6-b">
+
+<section class="sys" id="b1">
+  <div class="sys-head"><span class="code">B1</span><div class="sys-title"><p class="grp">B 组 · 赋能销售</p><h3>客户线索承接与门店派单机器人</h3></div>
+    <div class="meta"><span>第 2 个月启动</span><span>开发 2–3 周</span><span class="dots">难度 <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">广告与评测视频引来的高意向买家常在半路流失，根源在于未能第一时间精准派单给就近门店。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>承接来自广告及 KOL 视频的全部终端买家咨询</li>
+        <li>逐项轻量化提问：购车预算 · 分期或全款 · 外卖配送或日常通勤 · 所在区域</li>
+        <li>精准推荐不超过 2 款适配车型并解答基础疑问</li>
+        <li>附 3 行核心摘要一键派单至距买家最近的门店 LINE 群</li>
+        <li>若门店 24 小时内未联系买家，系统自动向总部预警</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>Messenger / LINE</span><span>Make</span><span>ChatGPT / Claude</span><span>Sheets / CRM</span><span>门店坐标库</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>精确量化品牌每月为每家门店输送多少线索、促成多少成交——这既是拓展新店的铁证，也是股东月报的核心指标。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>门店 24 小时内回访率</span><b>≥ 90%</b></li>
+        <li><span>派单线索最终成交率</span><b>≥ 10%</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>涉及个人隐私采集 → 严格遵循泰国 PDPA，采集前须获明确同意；严禁机器人擅自报底价或承诺额外折扣。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="b2">
+  <div class="sys-head"><span class="code">B2</span><div class="sys-title"><p class="grp">B 组 · 赋能销售</p><h3>门店专属营销内容工厂</h3></div>
+    <div class="meta"><span>第 4 个月启动</span><span>开发 2 周</span><span class="dots">难度 <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">多数传统车行缺乏人手运营社媒，主页长期停更，周边消费者根本不知道门店在售我方车型。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>按月批量生成门店社媒贴文与本地促销文案包</li>
+        <li>将总部 KOL 评测剪辑为高频短视频、配齐字幕，并在片尾定制“欢迎到 XX 府 XX 门店免费试驾”</li>
+        <li>为每家门店生成独立定制版本，分发供门店一键发布</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>E1 达人素材</span><span>ChatGPT / Claude</span><span>CapCut</span><span>ElevenLabs</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>每家门店无需自聘代运营即可持续本地发声，让品牌在每一个布局府份都形成高频存在感。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>单店月均素材供应量</span><b>≥ 8 条</b></li>
+        <li><span>门店内容带来的私信咨询</span><b>按月追踪</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>门店擅自篡改参数或承诺 → 锁定车型参数与质保信息图层，仅开放通用促销文案可编辑。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="b3">
+  <div class="sys-head"><span class="code">B3</span><div class="sys-title"><p class="grp">B 组 · 赋能销售</p><h3>门店销售实战培训助手</h3></div>
+    <div class="meta"><span>第 3 个月启动</span><span>开发 1 周</span><span class="dots">难度 <i class="on"></i><i></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">门店导购不熟悉电动车参数，面对质疑中国车的顾客无言以对，转头便推销更熟悉的日系燃油车。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>AI 扮演“对中国车存疑的挑剔买家”，供导购反复对练直至应对自如</li>
+        <li>手机端随查式问答销售手册：涵盖参数、分期、质保与充电常识</li>
+        <li>自动汇总导购高频提问，反向迭代下一轮培训课件</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>产品手册</span><span>A2 差异化卖点</span><span>ChatGPT / Claude</span><span>LINE</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>门店导购首周即能自信主推我方车型，新店开业无需总部每次派讲师实地驻点。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>培训前后门店成交转化率</span><b>显著提升</b></li>
+        <li><span>新店导购通关率</span><b>100% 覆盖</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>AI 误报技术参数 → 严格限定读取已审批知识库，并由总部按月抽检问答准确率。</p></div>
+    </div>
+  </div>
+</section></div></details>
+
+<!-- ============ GROUP C ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-c"><span class="L"><svg class="ic"><use href="#i-c"/></svg>C</span><div><h2>售后服务保障系统</h2><p>目标：彻底化解门店对中国品牌最深的售后顾虑</p></div></div><span class="cv6-n">3 套系统</span></summary><div class="cv6-b">
+
+<section class="sys" id="c1">
+  <div class="sys-head"><span class="code">C1</span><div class="sys-title"><p class="grp">C 组 · 售后服务</p><h3>技师诊断维修助手</h3></div>
+    <div class="meta"><span>第 3 个月启动</span><span>开发 4–6 周</span><span class="dots">难度 <i class="on"></i><i class="on"></i><i class="on"></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">原厂维修手册多为中文，本地技师不熟悉电控故障；小毛病也只能返厂索赔，车主久等后极易在社媒差评扩散。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>用 AI 将中文维修手册与故障码表译为泰文，再交由泰国资深技师校对专业术语</li>
+        <li>连同历史索赔维修案例一并导入可检索知识库 (RAG)</li>
+        <li>技师直接在 LINE 提问（如“故障码 E05 怎么查”），或拍照上传仪表盘指示灯/线束接口</li>
+        <li>机器人分步骤输出排查指引，并标注对应手册页码</li>
+        <li>凡遇低置信度问题或涉及动力电池/高压电路，立即强制升级转接总部工程师</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>原厂维修手册</span><span>故障码表</span><span>历史索赔库</span><span>Claude / ChatGPT + RAG</span><span>LINE OA</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>大幅削减不必要返厂索赔、显著缩短车主等车时长，让门店因“拥有 24 小时技术后盾”而放心代理——这是绝大多数竞品尚未具备的壁垒。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>门店技师自主修复率</span><b>≥ 60%</b></li>
+        <li><span>平均维修耗时</span><b>缩短 30%</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>误导维修引发安全事故 → 动力电池与高压作业严禁 AI 指导自修，一律强制转工程师；知识库上线前须经专业技师逐项审校。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="c2">
+  <div class="sys-head"><span class="code">C2</span><div class="sys-title"><p class="grp">C 组 · 售后服务</p><h3>索赔聚类与异常分析</h3></div>
+    <div class="meta"><span>第 4 个月启动</span><span>开发 2 周</span><span class="dots">难度 <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">批次质量隐患往往发现过晚，等到车主在网上曝光时已难以挽回，且缺乏结构化证据向工厂追责。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>自动解析全量索赔工单并归类故障部件：电池 · 电机 · 控制器 · 线束</li>
+        <li>自动捕捉异常聚集信号（如“X 月生产批次控制器故障率异常偏高”）</li>
+        <li>一键生成附数据图表的中文质量报告发往中国工厂</li>
+        <li>识别异常索赔模式（如单一门店索赔频次显著偏离均值）</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>索赔工单</span><span>批次号 / VIN</span><span>Sheets / CRM</span><span>ChatGPT / Claude</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>把质量危机扼杀在萌芽期，凭翔实证据向工厂争取质保赔付，并有效防范虚假索赔漏洞。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>发现异常后通知工厂时效</span><b>≤ 7 天</b></li>
+        <li><span>分批次索赔率追踪</span><b>按月出报</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>工单填写缺项 → 首日起即在索赔表单中强制锁定必填字段。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="c3">
+  <div class="sys-head"><span class="code">C3</span><div class="sys-title"><p class="grp">C 组 · 售后服务</p><h3>配件需求预测与补货预警</h3></div>
+    <div class="meta"><span>第 4–6 个月启动</span><span>开发 3–4 周</span><span class="dots">难度 <i class="on"></i><i class="on"></i><i class="on"></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">配件从中国海运/清关动辄数周：订晚了车主苦等差评，订多了又大量占压流动资金。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>整合分车型销量、保有车龄结构与历史索赔消耗数据</li>
+        <li>按月预测各区域核心易损件与关键件需求量</li>
+        <li>库存跌破安全水位即刻触发补货预警</li>
+        <li>将海运、清关与国内调拨提前期一并纳入下单节点测算</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>整车销量</span><span>C2 索赔数据</span><span>仓库库存</span><span>Sheets / AI 数据分析</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>车主无需漫长等件、门店口碑稳固，同时避免流动资金沉淀在滞销呆滞配件上。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>泰国本地现货可发索赔占比</span><b>≥ 90%</b></li>
+        <li><span>平均等件时长</span><b>≤ 3 天</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>初期样本少致预测偏差 → 前 3 个月严格遵循工厂推荐安全库存清单，积累数据后再交由 AI 动态调优。</p></div>
+    </div>
+  </div>
+</section></div></details>
+<!-- ============ GROUP D ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-d"><span class="L"><svg class="ic"><use href="#i-d"/></svg>D</span><div><h2>经销商网络运维系统</h2><p>目标：精干团队高效管好大批门店，杜绝门店静默流失</p></div></div><span class="cv6-n">2 套系统</span></summary><div class="cv6-b">
+
+<section class="sys" id="d1">
+  <div class="sys-head"><span class="code">D1</span><div class="sys-title"><p class="grp">D 组 · 网络运维</p><h3>经销商健康度与退网预警</h3></div>
+    <div class="meta"><span>第 3 个月启动</span><span>开发 2 周</span><span class="dots">难度 <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">门店往往悄无声息地停止主推甚至退网，等总部察觉时已积压呆滞库存，当地车主也陷入无处维保的困境。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>每周自动汇总单店五维体检：销量 · 获客与成交比 · 线索响应时长 · 索赔记录 · 库龄</li>
+        <li>自动标定 绿 / 黄 / 红 三色健康灯</li>
+        <li>红灯触发规则：销量连降 2 周 · 总部派单无人跟进 · 库存积压超 60 天</li>
+        <li>自动生成红灯店帮扶方案：调拨试驾车 · 定向增投本地广告 · 安排二次复训</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>B1 派单数据</span><span>门店销量</span><span>索赔记录</span><span>Sheets / Looker Studio</span><span>ChatGPT / Claude</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>支撑 2–3 名渠道经理 + 3 名总部人员稳健管护 30–50 家门店，把流失门店拉回正轨，让管理层一屏洞察全网健康度。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>年度经销商退网率</span><b>&lt; 10%</b></li>
+        <li><span>红灯预警店转绿回升率</span><b>≥ 50%</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>门店怠于上报销量 → 将数据报送与阶梯返利挂钩，并以总部 B1 系统自动留存的数据为主基准。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="d2">
+  <div class="sys-head"><span class="code">D2</span><div class="sys-title"><p class="grp">D 组 · 网络运维</p><h3>会议与巡店纪要助手</h3></div>
+    <div class="meta"><span>第 4–6 个月启动</span><span>开发 2–3 天</span><span class="dots">难度 <i class="on"></i><i></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">巡店沟通停留在口头约定、无人落笔留痕，事后双方均未兑现承诺。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>对线上例会或门店巡访全程录音</li>
+        <li>AI 自动提炼共识事项、责任人与明确截止日期</li>
+        <li>会后即时推送纪要至门店对接群，并同步归档至该店 CRM 档案</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>录音应用</span><span>语音转文字</span><span>ChatGPT / Claude</span><span>LINE · CRM</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>每次沟通均有可追踪的闭环结果，大幅减少漏项，且即使人员更替，完整的客情脉络依然沉淀在公司资产中。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>约定事项按期完成率</span><b>≥ 80%</b></li>
+        <li><span>会后纪要生成耗时</span><b>≤ 5 分钟</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>未经告知擅自录音 → 每次录音前必须明确告知并征得对方同意。</p></div>
+    </div>
+  </div>
+</section></div></details>
+
+<!-- ============ GROUP E ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-e"><span class="L"><svg class="ic"><use href="#i-e"/></svg>E</span><div><h2>KOL 达人与内容营销系统</h2><p>目标：打响品牌知名度，并把高意向买家精准导入线下门店</p></div></div><span class="cv6-n">1 套系统</span></summary><div class="cv6-b">
+
+<section class="sys" id="e1">
+  <div class="sys-head"><span class="code">E1</span><div class="sys-title"><p class="grp">E 组 · KOL 营销</p><h3>达人筛选 · Brief · 审核 · 舆情 · 归因</h3></div>
+    <div class="meta"><span>第 2 个月启动</span><span>开发 2 周</span><span class="dots">难度 <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">凭感觉选达人往往只买到空洞播放量、无法追踪进店转化；部分评测口误夸大参数还会埋下售后纠纷隐患。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>智能筛号：识别播放/粉丝比异常偏低或水军重复评论（刷量特征）· 核验泰国本土受众占比 · 排查竞品商单史与争议黑历史</li>
+        <li>抓取其他中国电摩评测评论区，提炼消费者最真实的顾虑：真实续航、涉水暴雨表现、配件供应</li>
+        <li>契合每位达人风格生成定制 Brief，直击痛点并安排到真实合作经销商门店取景拍摄</li>
+        <li>发布前合规预审：语音转文字逐句核对官方参数表，拦截错误数字与夸大承诺</li>
+        <li>发布后舆情聚合：将评论归类为“好评 / 咨询 / 吐槽”，并基于爆款素材衍生多版本信息流广告文案做 A/B 测试</li>
+        <li>闭环归因：按周打通每位达人专属码、私信咨询量与各门店成交数，产出投放 ROI 周报</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>频道数据</span><span>Whisper（语音转写）</span><span>ChatGPT / Claude</span><span>达人专属追踪码</span><span>B1 线索数据</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>每一分达人预算都流向真正能带来进店客流的创作者；零虚假宣传风险；单条优质评测还可二次裂变为广告素材与门店内容。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>发布前参数合规预审率</span><b>100%</b></li>
+        <li><span>单条线索达人获客成本</span><b>逐季下降</b></li>
+        <li><span>达人专属码进线量</span><b>按周追踪</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>伪造评测或 AI 换脸假评测 → 严禁触碰，既违法又毁信任；全部商单依法标明广告合作，并在合同中锁定 3–6 个月广告投流授权。</p></div>
+    </div>
+  </div>
+</section></div></details>
+
+<!-- ============ GROUP F ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-f"><span class="L"><svg class="ic"><use href="#i-f"/></svg>F</span><div><h2>中国工厂协同系统</h2><p>目标：消除跨语沟通瓶颈，严防合同与认证文件遗漏</p></div></div><span class="cv6-n">1 套系统</span></summary><div class="cv6-b">
+
+<section class="sys" id="f1">
+  <div class="sys-head"><span class="code">F1</span><div class="sys-title"><p class="grp">F 组 · 中国工厂</p><h3>双语翻译与合同初审助手</h3></div>
+    <div class="meta"><span>第 4–6 个月启动</span><span>即开即用</span><span class="dots">难度 <i class="on"></i><i></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>解决痛点</h4><p class="problem">跨语沟通拖慢决策节奏，且中文合同与报价单中的关键质保或违约条款极易被疏漏。</p></div>
+      <div><h4>AI 运行机制</h4><ol class="flowlist">
+        <li>中泰精准互译：邮件、微信沟通记录与工程技术规格书</li>
+        <li>自动提炼中文合同与报价单核心条款，高亮标示风险点：质保边界、违约罚则与交期条款</li>
+        <li>将 C2 产出的索赔聚类报告直译为专业中文发送给中国工厂</li>
+      </ol></div>
+      <div><h4>数据源与工具</h4><div class="chips"><span>ChatGPT / Claude / Gemini</span><span>工厂往来文档</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>商业价值</h4><p>实现中泰当日高效响应、签约前前置排雷，并用量化数据在工厂质保索赔谈判中占据主动。</p></div>
+      <div class="kpis"><h4>目标 KPI*</h4><ul>
+        <li><span>中泰双方沟通响应时效</span><b>&lt; 24 小时</b></li>
+        <li><span>签约前识别的风险条款</span><b>逐份留档</b></li>
+      </ul></div>
+      <div class="risk"><h4>风险 · 缓释措施</h4><p>工程术语或法律条文误译 → 所有关键文件必须经人工复核，正式合同须交由执业律师最终审定。</p></div>
+    </div>
+  </div>
+</section></div></details>
+
+<!-- CHANNELS -->
+<section class="block" id="channels">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">投放渠道</p>
+    <h2>FB + TikTok 担当获客主力，YouTube 承接深度评测转化</h2>
+    <p class="muted">上市初期媒体预算配比建议（初始估算，将依据投放实效动态调整）</p>
+  </div><span class="cv6-n">3 大渠道</span></summary><div class="cv6-b">
+  <div class="mix" role="img" aria-label="FB 与 IG 占 45%，TikTok 占 35%，YouTube 占 20%">
+    <div class="fb">FB + IG 45%</div><div class="tt">TikTok 35%</div><div class="yt">YT 20%</div>
+  </div>
+  <div class="chan">
+    <article><span class="pct">45%</span><h3>FB + IG (Meta)</h3><ul><li>围绕合作经销商门店划定地理半径精准投流</li><li>引导私信咨询分期，无缝接入 B1 派单机器人</li><li>对看过评测视频的人群定向再营销 (Retargeting)</li></ul><p class="ai"><b>AI 赋能：</b>批量生成多版广告文案 · 私信自动筛选 · 按店汇总 ROI</p></article>
+    <article><span class="pct">35%</span><h3>TikTok</h3><ul><li>聚焦高频骑手与真实日常车主用车实拍</li><li>联动已开店府份的本地创作者</li><li>高频赛马测试新素材，放大爆款转化</li></ul><p class="ai"><b>AI 赋能：</b>构思黄金前 3 秒钩子 · 长视频智能拆条 · 评论区痛点挖掘</p></article>
+    <article><span class="pct">20%</span><h3>YouTube</h3><ul><li>打造 1–2 支标杆深度评测，截流购前主动搜索人群</li><li>用作招商拜访时向店主展示品牌实力的权威背书</li><li>同步切片分发至 YouTube Shorts</li></ul><p class="ai"><b>AI 赋能：</b>发布前参数预审 · 搜索标题与简介 SEO 优化</p></article>
+  </div>
+</div></details></section>
+
+<!-- ROADMAP -->
+<section class="block" id="roadmap">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">实施节奏</p>
+    <h2>6 个月分阶段建设，每阶段均设决策关卡</h2>
+  </div><span class="cv6-n">4 个阶段</span></summary><div class="cv6-b">
+  <div class="road">
+    <article><span class="m">第 1 个月</span><h3>建立可谈门店池</h3><ul><li>搭建中央数据表</li><li>上线 A1 · A2 · A3</li></ul><div class="gate"><span>通关标准：建库 300+ 家门店，按节奏约访确保第 90 天签约 6 家</span></div></article>
+    <article><span class="m">第 2 个月</span><h3>启动向门店导流</h3><ul><li>上线 A4 · B1 · E1</li><li>发布标杆评测视频</li></ul><div class="gate"><span>通关标准：签下首批试点门店并跑通线索派发闭环</span></div></article>
+    <article><span class="m">第 3 个月</span><h3>筑牢售后防线</h3><ul><li>上线 C1 · D1 · B3</li></ul><div class="gate"><span>通关标准：试点门店单店销量达标 → 批准进入扩张阶段</span></div></article>
+    <article><span class="m">第 4–6 个月</span><h3>规模扩张与提效</h3><ul><li>上线 C2 · C3 · B2</li><li>上线 D2 · F1</li><li>扩张至 12 家门店（第 180 天）</li></ul><div class="gate"><span>通关标准：门店低退网率且配件等件时长达标</span></div></article>
+  </div>
+</div></details></section>
+
+<!-- BUDGET -->
+<section class="block" id="budget">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">预算与团队</p>
+    <h2>轻量化起步，跑通流程后再全面自动化</h2>
+    <p class="muted">价格采自各工具官方公开页面（2026年11月30日核查），美元按 33.7 泰铢、欧元按约 39 泰铢折算；实际采购前须再次核价。</p>
+  </div><span class="cv6-n">9 项明细</span></summary><div class="cv6-b">
+  <div class="tbl">
+    <table class="rcard-m">
+      <thead><tr><th>费用项</th><th>试点期投入</th><th>备注</th></tr></thead>
+      <tbody>
+        <tr><td data-l="费用项">LINE OA（总部 1 个主账号）</td><td data-l="试点期投入">Basic 1,280 泰铢（15,000 条）· Pro 1,780 泰铢（35,000 条）+ VAT</td><td data-l="备注">有消息称自 2027年2月1日起免费自动回复上限为 25,000 条/月，采购前须复核 LINE 官方公告</td></tr>
+        <tr><td data-l="费用项">付费 AI 订阅（1–2 账号）</td><td data-l="试点期投入">Claude Pro ~674 泰铢 · ChatGPT Business ~674–843 泰铢 · Google AI Pro 750 泰铢 / 人</td><td data-l="备注">2026年11月30日官方价 · 按 33.7 泰铢/美元折算</td></tr>
+        <tr><td data-l="费用项">自动化编排工具</td><td data-l="试点期投入">n8n Starter ~780 泰铢 · Zapier Pro ~674 泰铢 · Make ~300–360 泰铢</td><td data-l="备注">Make 价格采自二手来源，未能直接与官网交叉核验</td></tr>
+        <tr><td data-l="费用项">门店数据采集（A1）</td><td data-l="试点期投入">Outscraper 前 500 家免费，超出 ~100 泰铢/千家 · Apify Starter ~640 泰铢</td><td data-l="备注">建库一次性支出，非月度经常性费用</td></tr>
+        <tr><td data-l="费用项">经销商管理 CRM</td><td data-l="试点期投入">HubSpot / Zoho 免费版（2–3 人）· Zoho Standard ~472 泰铢/人</td><td data-l="备注">前期采用免费版起步</td></tr>
+        <tr><td data-l="费用项"><b>工具费用合计</b></td><td data-l="试点期投入"><b>精简版 ~2,500–4,000 泰铢/月 · 完整版 ~8,000–12,000 泰铢/月</b></td><td data-l="备注">不含 AI API 调用费、广告投放费及 KOL 合作费</td></tr>
+        <tr><td data-l="费用项">人力：系统与数据管理员</td><td data-l="试点期投入">1 名专职</td><td data-l="备注">熟练使用 Make/n8n 即可，无需专职程序员</td></tr>
+        <tr><td data-l="费用项">人力：C1 维修知识库审校技师</td><td data-l="试点期投入">兼职顾问</td><td data-l="备注">须精通电动摩托车三电系统</td></tr>
+        <tr><td data-l="费用项">KOL 达人预算（独立于工具费）</td><td data-l="试点期投入">微达人 5,000–10,000 · 中腰部 10,000–30,000 泰铢/条</td><td data-l="备注">2024年参考刊例，当前实价可能略有上浮</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note"><b>敏捷捷径：</b>启动初期先用 Google Sheets + ChatGPT/Claude 半人工跑通，待业务流定型后再接入自动化编排，避免在验证效果前过度投入 IT 建设。</p>
+</div></details></section>
+
+<!-- GUARDRAILS -->
+<section class="block" id="guardrails">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">治理与风控红线</p>
+    <h2>从首日即强制执行的 5 条底线原则</h2>
+  </div><span class="cv6-n">5 条红线</span></summary><div class="cv6-b">
+  <div class="guards">
+    <div class="guard"><span class="gi"><svg class="ic"><use href="#i-shield"/></svg></span><h3>个人数据合规 (PDPA)</h3><p>采集客户信息前必须获得明示同意，严禁将客户隐私输入会用于模型训练的免费 AI 工具。</p></div>
+    <div class="guard"><span class="gi"><svg class="ic"><use href="#i-shield"/></svg></span><h3>严防 AI 幻觉编造</h3><p>机器人仅依据公司核准知识库作答；遇未知问题统一回复“正在为您转接人工团队”，严禁猜测参数、报价与质保。</p></div>
+    <div class="guard"><span class="gi"><svg class="ic"><use href="#i-shield"/></svg></span><h3>高压与电池安全</h3><p>凡涉及动力电池拆检与高压电气故障，一律强制升级交由专业工程师处置。</p></div>
+    <div class="guard"><span class="gi"><svg class="ic"><use href="#i-shield"/></svg></span><h3>对外信息人工把关</h3><p>发往经销商、终端买家及 KOL 的对外文案与消息，至少在初期阶段须 100% 经人工复核后发出。</p></div>
+    <div class="guard"><span class="gi"><svg class="ic"><use href="#i-shield"/></svg></span><h3>以终为始量化考核</h3><p>每套系统均绑定专属 KPI；连续运行 2 个月若核心指标无实质改善，果断叫停或重构。</p></div>
+  </div>
+</div></details></section>
+
+<!-- APPENDIX PROMPTS -->
+<section class="block" id="prompts">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">附录 · 一线执行团队工具箱</p>
+    <h2>即拿即用的标准化 AI 提示词 (Prompts)</h2>
+  </div><span class="cv6-n">3 套指令</span></summary><div class="cv6-b">
+
+  <div class="prompt">
+    <div class="prompt-head"><h3>A1 · 基于 Google Maps 数据的门店潜力评分指令</h3><button type="button" class="copy" id="copy-a1" data-target="p-a1">复制</button></div>
+<pre id="p-a1">你是一名泰国电动摩托车经销商网络开发经理。
+以下门店资料采自 Google Maps（店名、评分、评论数及 10 条用户评论原文）。
+请按以下百分制权重打分：配有技师/维修能力 25 · 商圈位置 20 · 评分与评论量 15 · 曾售电动/中国车 15 · 非单一巨头排他店 15 · 展厅面积 10。
+请输出 Markdown 表格：店名 | 各分项得分 | 总分 | 等级(A/B/C) | 评论依据（摘录短句）| 首次登门拜访切入话术。
+若某项缺乏信息，请直接填写“无数据”，严禁猜测。
+[在此粘贴门店资料]</pre>
+  </div>
+
+  <div class="prompt">
+    <div class="prompt-head"><h3>B1 · 客户线索承接与门店派单机器人系统指令</h3><button type="button" class="copy" id="copy-b1" data-target="p-b1">复制</button></div>
+<pre id="p-b1">你是电动摩托车品牌 [品牌名称] 的官方客服助手。
+仅依据随附的公司核准知识库作答（车型参数、建议零售价、分期条件、质保政策与合作门店名录）。
+对话流程：
+1) 简短礼貌问候，并逐项轻量化询问：购车预算 · 分期或全款 · 外卖配送或城市通勤 · 所在县/府。
+2) 精准推荐不超过 2 款最适配车型，并各附 1 句核心理由。
+3) 邀约至最近合作门店免费试驾，收集姓名与联系电话（明确告知将转交门店联系并征求 PDPA 同意）。
+4) 向门店生成 3 行派单摘要：姓名/电话 · 意向车型 + 预算 · 方便接听/试驾时段。
+严禁：猜测库外价格或参数 · 擅自承诺折扣 · 指导维修动力电池。
+遇不确定问题：统一回复“正在为您转接专属顾问跟进”，并立即通知人工团队。</pre>
+  </div>
+
+  <div class="prompt">
+    <div class="prompt-head"><h3>E1 · KOL 评测视频发布前参数合规核查指令</h3><button type="button" class="copy" id="copy-e1" data-target="p-e1">复制</button></div>
+<pre id="p-e1">以下为 [车型名称] 评测视频的语音转写文稿，以及官方核准参数表。
+请逐句核查文稿中提及的每一项数字与功能宣称，并以表格形式输出：
+时间戳 | 视频原话 | 官方参数值 | 一致 / 偏差 / 夸大 | 建议修改话术。
+重点核验：单次充电续航 · 最高车速 · 充电时长 · 电池质保条款 · 防水等级 · 售价与分期方案。
+若某句宣称在官方参数表中无对应依据，请标注“无法核验”，严禁自行推断。
+[在此粘贴语音转写文稿]
+[在此粘贴官方参数表]</pre>
+  </div>
+</div></details></section>
+
+<footer>
+  * 所有 KPI 均为初始基准目标（假设值），用于引导执行方向，将在完成 6 家试点门店（第 90 天签约）验证后动态校准 · 预算、渠道配比与评分权重均为初始建议基准 · 泰国工业标准 (TISI) 与 EV 补贴政策须以当年主管部门正式公告为准。
+</footer>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var el=document.getElementById(btn.getAttribute('data-target'));
+      var text=el.textContent;
+      var done=function(){btn.textContent='已复制';setTimeout(function(){btn.textContent='复制';},1600);};
+      var fallback=function(){
+        var r=document.createRange();r.selectNodeContents(el);
+        var s=window.getSelection();s.removeAllRanges();s.addRange(r);
+        btn.textContent='已选中文本，请按 Ctrl/Cmd+C 复制';
+      };
+      try{
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,fallback);}
+        else{fallback();}
+      }catch(e){fallback();}
+    });
+  });
+})();
+</script>
+<script id="cv6-js">
+(function(){
+var D='details[data-cv6]';
+function idOf(h){if(!h||h.length<2)return null;try{return decodeURIComponent(h.slice(1))}catch(e){return h.slice(1)}}
+function reveal(t){if(!t)return false;var hit=false,d=t.parentElement;
+ for(;d;d=d.parentElement){if(d.tagName==='DETAILS'&&d.hasAttribute('data-cv6')&&!d.open){d.open=true;hit=true}}
+ var own=null;try{own=t.querySelector(':scope>'+D)}catch(e){}
+ if(own&&!own.open){own.open=true;hit=true}
+ if(t.matches&&t.matches(D)&&!t.open){t.open=true;hit=true}
+ return hit}
+function go(h,scroll){var id=idOf(h);if(!id)return;var t=document.getElementById(id);if(!t)return;
+ if(reveal(t)||scroll){requestAnimationFrame(function(){t.scrollIntoView({block:'start'})})}}
+if(location.hash){var id0=idOf(location.hash),t0=id0&&document.getElementById(id0);
+ if(t0&&reveal(t0)){window.addEventListener('load',function(){var r=t0.getBoundingClientRect();if(r.top<-4||r.top>innerHeight*0.6)t0.scrollIntoView({block:'start',behavior:'instant'})})}}
+window.addEventListener('hashchange',function(){go(location.hash,false)});
+document.addEventListener('click',function(e){
+ var b=e.target.closest&&e.target.closest('[data-cv6-act]');
+ if(b){var o=b.getAttribute('data-cv6-act')==='open';[].forEach.call(document.querySelectorAll(D),function(d){d.open=o});return}
+ var a=e.target.closest&&e.target.closest('a[href*="#"]');if(!a)return;
+ var u;try{u=new URL(a.getAttribute('href'),location.href)}catch(x){return}
+ if(u.origin!==location.origin||u.pathname!==location.pathname||!u.hash)return;
+ var id=idOf(u.hash),t=id&&document.getElementById(id);if(t)reveal(t)},true);
+window.addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll(D),function(d){d.open=true})});
+})();
+</script><!--v8:pjs--><script id="v8-print">(function(){addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll('details:not([open])'),function(d){if(!d.closest('#evnav')){d.setAttribute('open','');d.setAttribute('data-v8p','1')}})});addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details[data-v8p]'),function(d){d.removeAttribute('open');d.removeAttribute('data-v8p')})});function tap(){[].forEach.call(document.querySelectorAll('a,button'),function(a){if(a.closest('#evnav,#frame,.v8bar'))return;var r=a.getBoundingClientRect();if(!r.width||r.height>=30)return;var cs=getComputedStyle(a);if(cs.display==='inline'){a.style.paddingBlock='6px';}else{a.style.minHeight='32px';if(cs.display==='block'||cs.display==='inline-block'){a.style.display=cs.display==='block'?'flex':'inline-flex';a.style.alignItems='center';}}})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',tap);else tap();})();</script><!--/v8:pjs--><!--v8:ix--><script id="v8-ixjs">
+(function(){
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches, D=document;
+function sk(el){return el.closest('#evnav,.v8bar,#frame,script,style,svg,table,#ixsec,noscript')}
+/* ---------- tables ---------- */
+var NUM=/^[−\-+]?\s?[\u0E3F$]?\s?\d[\d,]*(\.\d+)?\s?(%|\u0E3F|泰铢|K|M|百万|百万泰铢|辆|家|倍)?$/;
+function num(t){t=t.replace(/[\s,\u0E3F$%]|泰铢|百万|辆|家|倍|K|M/g,'').replace('−','-');var v=parseFloat(t);return isNaN(v)?null:v}
+var CH={'A':'A','B':'B','C':'C','高':'C','中':'B','低':'A','优':'A','差':'C','通过':'A','观察':'B','未通过':'C'};
+var used={};
+[].forEach.call(D.querySelectorAll('table'),function(t){
+ if(t.closest('#frame,.sl'))return; t.classList.add('ixt');
+ var rows=[].slice.call(t.rows); if(!rows.length)return;
+ if(!t.tHead&&rows[0].querySelector('th'))rows[0].classList.add('ixhead');
+ var head=t.tHead?t.tHead.rows[0]:(rows[0].querySelector('th')?rows[0]:null);
+ var body=rows.filter(function(r){return r!==head&&!(t.tHead&&t.tHead.contains(r))});
+ var ncol=Math.max.apply(null,rows.map(function(r){return r.cells.length}));
+ if(ncol>=4)t.classList.add('ixwide');
+ for(var c=0;c<ncol;c++){
+  var cells=body.map(function(r){return r.cells[c]}).filter(Boolean);
+  var nums=cells.filter(function(td){return NUM.test(td.textContent.trim())});
+  if(cells.length&&nums.length>=Math.max(2,cells.length*0.6)){
+   var vals=nums.map(function(td){return num(td.textContent.trim())});
+   var hasNeg=vals.some(function(v){return v<0}), mx=Math.max.apply(null,vals.map(Math.abs));
+   var h=head&&head.cells[c]?head.cells[c].textContent:'';
+   if(head&&head.cells[c])head.cells[c].classList.add('ixn');
+   nums.forEach(function(td,i){td.classList.add('ixn');var v=vals[i];
+    if(v<0)td.classList.add('ixneg');else if(hasNeg&&/利润|净|现金/.test(h)&&v>0)td.classList.add('ixpos');
+    if(!hasNeg&&mx>0&&nums.length>=3&&!/年|季度|序号|#|排名/.test(h)){td.classList.add('ixbarc');td.style.setProperty('--w',Math.max(4,Math.round(Math.abs(v)/mx*100))+'%')}
+   });
+  } else if(cells.length>=3){
+   var map=cells.map(function(td){var x=td.textContent.trim();return CH[x]?x:null});
+   if(map.filter(Boolean).length>=cells.length*0.6){
+    cells.forEach(function(td,i){var x=map[i];if(!x||td.querySelector('.ixchip'))return;td.innerHTML='<span class="ixchip '+CH[x]+'">'+td.innerHTML+'</span>'});
+    var keys={};map.forEach(function(x){if(x)keys[x]=CH[x]});
+    var leg=D.createElement('div');leg.className='ixleg';leg.setAttribute('aria-hidden','true');
+    leg.innerHTML='颜色 = 级别：'+Object.keys(keys).map(function(k){return '<span class="ixchip '+keys[k]+'">'+k+'</span>'}).join('');
+    var host=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t; if(!host.previousElementSibling||!host.previousElementSibling.classList.contains('ixleg'))host.parentNode.insertBefore(leg,host);
+   }
+  }
+ }
+ body.forEach(function(r){var f=(r.cells[0]&&r.cells[0].textContent||'').trim();if(/^(合计|总计|Total|中性|基准|我方|推荐)/.test(f)||/推荐|★/.test(f))r.classList.add('ixhl')});
+ /* filter chips: first categorical text column with 2–6 values, table ≥8 rows, page has no own filter */
+ if(body.length>=8&&!D.querySelector('main select,main input[type=search],[data-f]')){
+  for(var c2=0;c2<ncol;c2++){var hh=head&&head.cells[c2]?head.cells[c2].textContent.trim():'';
+   if(!/等级|级别|区域|国家|群体|类别|类型|状态|策略|品牌来源/.test(hh))continue;
+   var vs={};body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();if(x&&x.length<=24)vs[x]=(vs[x]||0)+1});
+   var ks=Object.keys(vs);if(ks.length<2||ks.length>6)continue;
+   var bar=D.createElement('div');bar.className='ixflt';bar.setAttribute('role','group');bar.setAttribute('aria-label','按'+hh+'筛选');
+   ['全部'].concat(ks).forEach(function(k,i){var b=D.createElement('button');b.type='button';b.textContent=k+(i?' · '+vs[k]:'');b.setAttribute('aria-pressed',i?'false':'true');
+    b.onclick=function(){[].forEach.call(bar.children,function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+     body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();r.hidden=!(i===0||x===k)})};bar.appendChild(b)});
+   var hst=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t;hst.parentNode.insertBefore(bar,hst);break;}
+ }
+});
+/* ---------- counters ---------- */
+var TOK=/\d[\d,]*(\.\d+)?/g, cs=[];
+var SC=D.querySelector('main')?'main *, header *, .hero *':'body *';[].forEach.call(D.querySelectorAll(SC),function(el){
+ if(el.children.length||sk(el)||/^H[1-4]$/.test(el.tagName)||el.closest('h1,h2,h3,h4,a,button,summary'))return; var t=el.textContent.trim(); var kp=el.closest('.stats,.st,.kpi,.kpis,.kp,.stat,.rs-kpi,.score,.rk,.big,.num'); var fs=parseFloat(getComputedStyle(el).fontSize); if(!t||t.length>26||!(kp?/\d/:/\d\d|\d,\d/).test(t))return;
+ if(kp?fs<16:fs<22)return; if(/\d{1,2}\s?(月|日)/.test(t))return;
+ if(/^(25|20)\d\d$/.test(t)||/[A-Za-z]\d/.test(t)||/^0\d+$/.test(t))return;
+ el.setAttribute('data-ixfinal',el.textContent);cs.push(el)});
+function fmt(s,p){var dec=(s.split('.')[1]||'').length,v=parseFloat(s.replace(/,/g,''))*p;var o=v.toFixed(dec);if(s.indexOf(',')>-1){var a=o.split('.');a[0]=a[0].replace(/\B(?=(\d{3})+(?!\d))/g,',');o=a.join('.')}return o}
+function run(el){var fin=el.getAttribute('data-ixfinal');if(RM){el.textContent=fin;return}var t0=null,dur=1100;
+ function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=p<1?fin.replace(TOK,function(m){return fmt(m,e)}):fin;if(p<1)requestAnimationFrame(f);else el.setAttribute('data-ixdone','1')}
+ requestAnimationFrame(f)}
+/* ---------- charts & bars ---------- */
+var figs=[].slice.call(D.querySelectorAll('.v8c, .v8fig svg')).filter(function(x){return !x.closest('#frame')});
+var bars=[].slice.call(D.querySelectorAll('[class*=bar][style*="width"]')).filter(function(x){return !x.closest('#frame,#evnav,#ixsec')&&/width:\s*\d/.test(x.getAttribute('style'))});
+if(!RM){figs.forEach(function(f){f.classList.add('ixgrow','ixpre');[].forEach.call(f.querySelectorAll('rect'),function(r){var w=+r.getAttribute('width'),h=+r.getAttribute('height');if(Math.max(w,h)>20&&!r.classList.contains('sf'))r.setAttribute('data-o',w>h?'h':'v')})});bars.forEach(function(b){b.classList.add('ixgoW');b.classList.add('ixpreW')})}
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var x=e.target;io.unobserve(x);
+ if(x.hasAttribute('data-ixfinal'))run(x);else if(x.classList.contains('ixpre')){x.classList.remove('ixpre');x.classList.add('ixgo')}else if(x.classList.contains('ixpreW'))x.classList.remove('ixpreW')})},{threshold:.2}):null;
+cs.concat(figs,bars).forEach(function(x){io?io.observe(x):(x.classList&&x.classList.remove('ixpre','ixpreW'))});
+function finish(){cs.forEach(function(el){el.textContent=el.getAttribute('data-ixfinal')});figs.forEach(function(f){f.classList.remove('ixpre')});bars.forEach(function(b){b.classList.remove('ixpreW')})}
+addEventListener('beforeprint',finish); window.ixFinish=finish;
+/* ---------- section nav + progress ---------- */
+var MS=D.querySelectorAll('main').length===1?D.querySelector('main'):D.body;var hs=[].slice.call(MS.querySelectorAll('h2')).filter(function(h){return !sk(h)&&h.textContent.trim()&&(h.offsetParent!==null||h.closest('details'))});
+if(hs.length>=3&&D.documentElement.scrollHeight>innerHeight*1.6){
+ var nav=D.createElement('nav');nav.id='ixsec';nav.setAttribute('aria-label','本页目录');var inn=D.createElement('div');inn.className='ixi';
+ var pr=D.createElement('div');pr.id='ixprog';pr.setAttribute('aria-hidden','true');
+ hs.forEach(function(h,i){if(!h.id)h.id='ixh'+i;h.style.scrollMarginTop='64px';var a=D.createElement('a');a.href='#'+h.id;a.onclick=function(){var d=h.closest('details');if(d&&!d.open)d.open=true};var full=h.textContent.trim().replace(/\s+/g,' ').replace(/^\d+\s*·\s*/,'');a.title=full;var lab=full;if(full.length>24){var cut=full.split(/\s(?:[·(→—–-])\s?|\s\(|[:：]\s?/)[0].trim();if(cut.length>=4&&cut.length<=20)lab=cut;else{lab='';try{var sg=new Intl.Segmenter('zh-CN',{granularity:'word'});for(var w of sg.segment(full)){if((lab+w.segment).length>18)break;lab+=w.segment}}catch(e){lab=full.slice(0,18)}lab=lab.replace(/[\s·:(：]+$/,'')}}a.textContent=lab;inn.appendChild(a)});
+ nav.appendChild(inn);nav.appendChild(pr);setTimeout(function(){if(inn.offsetHeight>100)inn.classList.add('ixsc')},0);var m=D.querySelector('main');if(m)m.parentNode.insertBefore(nav,m);else{var bb=D.querySelector('.v8bar')||D.getElementById('evnav');bb.parentNode.insertBefore(nav,bb.nextSibling)}
+ var as=[].slice.call(inn.children);
+ function upd(){var y=scrollY+90,cur=0;hs.forEach(function(h,i){var r=(h.offsetParent?h:h.closest('details')).getBoundingClientRect();if(r.top+scrollY<=y)cur=i});as.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  var mxs=D.documentElement.scrollHeight-innerHeight;pr.style.width=(mxs>0?Math.min(100,scrollY/mxs*100):0)+'%'}
+ addEventListener('scroll',upd,{passive:true});upd();
+}
+})();
+</script><!--/v8:ix--></body></html>

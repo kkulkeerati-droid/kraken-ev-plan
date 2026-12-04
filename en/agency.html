@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style id="evnav-css">
+#evnav{position:relative;z-index:50;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;max-width:100%}
+#evnav .evi{display:flex;align-items:center;gap:10px;max-width:1180px;margin:0 auto;padding:8px 16px;overflow-x:auto;scrollbar-width:none}
+#evnav .evi::-webkit-scrollbar{display:none}
+#evnav a{flex:none;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.2;padding:8px 12px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+#evnav a:hover{color:#fff;border-color:#2F8CFF}
+#evnav a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}
+#evnav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px}
+#evnav a.evb b{color:#B8F23A}
+#evnav a:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}
+</style><style id="cv6-css">
+details[data-cv6]{min-width:0}
+details[data-cv6]>summary.cv6-s{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;padding:6px 0;min-height:44px;-webkit-tap-highlight-color:transparent;border-radius:10px}
+details[data-cv6]>summary.cv6-s::-webkit-details-marker{display:none}
+details[data-cv6]>summary.cv6-s::marker{content:""}
+details[data-cv6]>summary.cv6-s>:first-child{flex:1 1 auto;min-width:0;margin:0!important}
+details[data-cv6]>summary.cv6-s>.cv6-t{font-weight:600;font-size:1.05em;line-height:1.35;color:var(--ink)}
+details[data-cv6]>summary.cv6-s .cv6-n{flex:none;font-size:13px;line-height:1;padding:6px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--panel,var(--surface,transparent));white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:500;letter-spacing:0;text-transform:none;transition:border-color .15s,color .15s}
+details[data-cv6]>summary.cv6-s::after{content:"";flex:none;width:8px;height:8px;margin:0 8px 4px 4px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s ease}
+details[data-cv6][open]>summary.cv6-s::after{transform:rotate(225deg);margin-bottom:-4px}
+details[data-cv6]>summary.cv6-s:hover .cv6-n{border-color:var(--muted);color:var(--ink)}
+details[data-cv6]>summary.cv6-s:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+details[data-cv6][open]>summary.cv6-s{margin-bottom:12px}
+details[data-cv6]:not([open])>summary.cv6-s>:first-child p:not(.eyebrow):not(.grp){display:none}
+details[data-cv6]>.cv6-b{min-width:0}
+details[data-cv6="card"]>summary.cv6-s{min-height:0;padding:2px 0}
+details[data-cv6="card"][open]>summary.cv6-s{margin-bottom:8px}
+details[data-cv6="card"]>.cv6-b{display:grid;gap:8px}
+details[data-cv6="sub"]{margin-top:18px}
+details[data-cv6="grp"]{margin:40px 0 0}
+details[data-cv6="grp"][open]>summary.cv6-s{margin-bottom:16px}
+details[data-cv6="list"]{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 0}
+details[data-cv6="list"][open]{padding-bottom:12px}
+.cv6-bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin:12px 0 0}
+.cv6-btn{font:inherit;font-size:14px;line-height:1.2;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel,var(--surface,transparent));color:var(--ink);cursor:pointer}
+.cv6-btn:hover{border-color:var(--muted)}
+.cv6-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){details[data-cv6]>summary.cv6-s::after{transition:none}}
+
+.group>details[data-cv6]>summary>header,.group>details[data-cv6]>.cv6-b>header{margin-bottom:14px;max-width:70ch}
+</style><!--ux6--><style id="ux6-head">#evnav.ux6nav{position:relative;z-index:1000;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;max-width:100%}#evnav.ux6nav .ux6-in{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;max-width:1180px;margin:0 auto;padding:6px 16px;overflow:visible}#evnav.ux6nav a{flex:none;display:flex;align-items:center;min-height:40px;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.25;padding:8px 12px;border-radius:10px;white-space:nowrap;border:1px solid transparent;background:none}#evnav.ux6nav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px;gap:6px}#evnav.ux6nav a.evb b{color:#B8F23A}#evnav.ux6nav .ux6-gs{display:flex;flex-wrap:wrap;gap:6px}#evnav.ux6nav details{position:relative}#evnav.ux6nav summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid #24303C;color:#C9D4DF;font-size:14px;line-height:1.25;white-space:nowrap;user-select:none}#evnav.ux6nav summary::-webkit-details-marker{display:none}#evnav.ux6nav summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}#evnav.ux6nav details[open]>summary::after{transform:translateY(2px) rotate(-135deg)}#evnav.ux6nav summary:hover,#evnav.ux6nav details[open]>summary{color:#fff;border-color:#2F8CFF}#evnav.ux6nav .cur>summary{background:#B8F23A;border-color:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav a:focus-visible,#evnav.ux6nav summary:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}#evnav.ux6nav .ux6-p{position:absolute;top:calc(100% + 6px);left:0;min-width:230px;display:grid;gap:2px;padding:6px;background:#141B23;border:1px solid #2F8CFF;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.38);z-index:1001}#evnav.ux6nav .ux6-g:last-child .ux6-p{left:auto;right:0}#evnav.ux6nav .ux6-p a{border-radius:8px;padding:10px 12px}#evnav.ux6nav .ux6-p a:hover{background:#1F2A36;color:#fff}#evnav.ux6nav .ux6-p a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav .ux6-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}@media (max-width:640px){#evnav.ux6nav .ux6-in{padding:6px 12px;gap:4px}#evnav.ux6nav .ux6-gs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:4px;padding-bottom:4px}#evnav.ux6nav details{position:static;min-width:0}#evnav.ux6nav summary{justify-content:center;text-align:center;white-space:normal;border-radius:10px;font-size:12.5px;line-height:1.2;padding:6px 4px;min-height:44px;height:100%}#evnav.ux6nav summary::after{display:none}#evnav.ux6nav .ux6-p,#evnav.ux6nav .ux6-g:last-child .ux6-p{top:auto;left:12px;right:12px;min-width:0;margin-top:6px}}</style><!--/ux6--><!--v8:css--><style id="v8-css">
+.v8c{--c1:#1F6FE0;--c2:#3F7A00;--c3:#C2410C;--c4:#6D28D9;--neg:#B42318;--tx:#0B0F14;--mu:#4B5866;--ln:#D3DBE3;--bgc:#FFFFFF;--soft:#EEF3F8;
+ font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;display:block}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}}
+:root[data-theme="dark"] .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}
+.v8c .t{fill:var(--tx)} .v8c .m{fill:var(--mu)} .v8c .g{stroke:var(--ln);stroke-width:1}
+.v8c .b1{fill:var(--c1)} .v8c .b2{fill:var(--c2)} .v8c .b3{fill:var(--c3)} .v8c .b4{fill:var(--c4)} .v8c .bn{fill:var(--neg)}
+.v8c .s1{stroke:var(--c1)} .v8c .s2{stroke:var(--c2)} .v8c .s3{stroke:var(--c3)}
+.v8c .bg{fill:var(--bgc)} .v8c .sf{fill:var(--soft)}
+.v8c text{font-size:13px} .v8c .sm{font-size:12px} .v8c .lg{font-size:16px;font-weight:600} .v8c .xl{font-size:20px;font-weight:600}
+.v8fig{min-width:0;max-width:100%;box-sizing:border-box;margin:20px 0;padding:16px;border:1px solid var(--v8ln,#D3DBE3);border-radius:14px;background:var(--v8bg,#fff);color:var(--v8tx,#0B0F14)}
+.v8dark .v8fig{--v8ln:#D3DBE3;--v8bg:#fff;--v8tx:#0B0F14}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}}
+:root[data-theme="dark"] .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}
+.v8fig h3{font-family:Mitr,sans-serif;font-weight:500;font-size:18px;line-height:1.35;margin:0 0 4px}
+.v8fig .v8sub{margin:0 0 10px;font-size:14px;opacity:.85}
+.v8fig figcaption{font-size:13px;line-height:1.55;margin-top:8px;opacity:.85}
+.v8fig .v8tag{display:inline-block;font-size:12px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-right:6px}
+.v8scroll{max-width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.v8scroll svg{width:100%;height:auto}
+
+.v8bar{background:#FFF4D6;color:#3D2E00;border-bottom:1px solid #E7C66B;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;font-size:13px;line-height:1.4}
+.v8bar .v8bi{max-width:1180px;margin:0 auto;padding:2px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px}
+.v8bar b{font-weight:600;color:#7A1F00}
+.v8bar i{font-style:normal;background:#fff;border:1px dashed #C9A24A;border-radius:6px;padding:0 6px}
+.v8bar a{color:#3D2E00;display:inline-flex;align-items:center;min-height:30px;text-decoration:underline}
+.v8priv{max-width:1180px;margin:14px auto 0;padding:12px 16px;border-radius:12px;border:1px solid #E7A23B;background:#FFF8EC;color:#4A2C00;font-size:14px;line-height:1.6}
+.v8priv b{color:#8A3B00}
+.v8ai{position:absolute;right:10px;bottom:10px;line-height:1.3;font-size:12px;background:rgba(6,9,12,.72);color:#fff;border-radius:999px;padding:3px 10px;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif}
+figure[data-img6]{position:relative}
+.v8wrap{max-width:1180px;min-width:0;width:100%;box-sizing:border-box;margin:0 auto;padding:0 16px}
+@media screen{p a:not([class]),li a:not([class]),td a:not([class]),dd a:not([class]),span a:not([class]),small a:not([class]),figcaption a,.source a,.src a,label a:not([class]),h3 a:not([class]),h4 a:not([class]),div.note a:not([class]){padding-block:4px}
+ a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:28px}
+ .vdots button{position:relative;width:22px;height:28px;min-height:28px;background:none!important;outline:0!important;border:0!important}
+ .vdots button::before{content:"";position:absolute;left:5px;top:8px;width:12px;height:12px;border-radius:50%;background:#9FB0C0}
+ .vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}
+@page{size:A4;margin:12mm 12mm 16mm}
+@media print{
+ #evnav,.ux6nav,.vbar,.vdots,.vhint,.vnote,#prev,#next,.v8noprint,.cs-tools,.filters{display:none!important}
+ html,body{background:#fff!important;color:#111!important}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none!important;animation:none!important;transition:none!important}
+ .v8bar{position:fixed;left:0;right:0;bottom:0;background:#fff!important;border:0;border-top:1px solid #999;color:#333;font-size:8.5pt}
+ .v8bar a{min-height:0}
+ body{padding-bottom:8mm}
+ details::details-content{content-visibility:visible!important;display:block!important;height:auto!important}
+ main > section + section,.wrap > section + section,body > section + section,main > .sec + .sec{break-before:page}
+ h1,h2,h3{break-after:avoid}
+ tr,figure,.v8fig,.card,.box,.st,.kp{break-inside:avoid}
+ .v8scroll{overflow:visible!important}.v8scroll svg{min-width:0!important;max-width:100%!important;width:100%!important}
+ table{font-size:9.5pt}
+ .tw,.tablewrap,div.tbl{overflow:visible!important}
+ a{color:inherit!important}
+ img{max-width:100%!important}
+ .v8sum .v8grid{grid-template-columns:1fr!important}
+}
+</style><!--/v8:css--><!--v8:ixcss--><style id="v8-ix">
+:root{--ixh:#E3ECF6;--ixz:#F6F9FC;--ixbar:rgba(47,140,255,.16);--ixneg:#B3261E;--ixpos:#2E6B00;--ixhl:#FFF6D6;--ixhlb:#E0A800;
+--ixA:#DDF5C4;--ixAt:#1F4D00;--ixB:#FFEFC2;--ixBt:#6B4A00;--ixC:#FFE0DC;--ixCt:#8A1C12;--ixN:#E8EDF2;--ixNt:#26323D}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}}
+:root[data-theme="dark"]{--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}
+body:not(.deckpg) table.ixt{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums}
+body:not(.deckpg) table.ixt thead th,body:not(.deckpg) table.ixt tr.ixhead>*{background:var(--ixh)!important;color:var(--ink,#0B0F14);font-weight:600;position:sticky;top:0;z-index:2;text-align:left;padding:10px 12px;border-bottom:2px solid var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt td{padding:10px 12px;border-bottom:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);vertical-align:top}
+body:not(.deckpg) table.ixt tbody tr:nth-child(even) td{background:var(--ixz)}
+body:not(.deckpg) table.ixt td.ixn,body:not(.deckpg) table.ixt th.ixn{text-align:right;white-space:nowrap}
+body:not(.deckpg) table.ixt td.ixneg{color:var(--ixneg);font-weight:600}
+body:not(.deckpg) table.ixt td.ixpos{color:var(--ixpos);font-weight:600}
+body:not(.deckpg) table.ixt td.ixbarc{background-image:linear-gradient(90deg,var(--ixbar) var(--w),transparent var(--w))!important;background-repeat:no-repeat}
+body:not(.deckpg) table.ixt tr.ixhl td{background:var(--ixhl)!important;font-weight:600}
+body:not(.deckpg) table.ixt tr.ixhl td:first-child{box-shadow:inset 4px 0 0 var(--ixhlb)}
+body:not(.deckpg) table.ixt tbody tr:hover td{filter:brightness(.97)}
+@media (max-width:760px){body:not(.deckpg) table.ixt.ixwide td:first-child,body:not(.deckpg) table.ixt.ixwide th:first-child{position:sticky;left:0;z-index:1;box-shadow:2px 0 0 var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt.ixwide thead th:first-child{z-index:3}}
+.ixchip{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;line-height:1.5;white-space:nowrap}
+.ixchip.A{background:var(--ixA);color:var(--ixAt)}.ixchip.B{background:var(--ixB);color:var(--ixBt)}.ixchip.C{background:var(--ixC);color:var(--ixCt)}.ixchip.N{background:var(--ixN);color:var(--ixNt)}
+.ixchip.A::before{content:"●"}.ixchip.B::before{content:"◐"}.ixchip.C::before{content:"○"}
+.ixleg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 8px;font-size:13px;color:var(--muted,#4B5866)}
+.ixflt{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.ixflt button{min-height:36px;padding:4px 14px;border-radius:999px;border:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);color:var(--ink,#0B0F14);font:inherit;font-size:14px;cursor:pointer}
+.ixflt button[aria-pressed=true]{background:#0B0F14;color:#B8F23A;border-color:#0B0F14}
+.card,.box,.v8fig,.st,.kpi,.cardx{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:hover,.box:hover,.v8fig:hover,.st:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(11,15,20,.12)}
+.card:active,.box:active{transform:translateY(-1px)}
+main>*,main section,main details,main .pbb{min-width:0}
+.tw{overflow-x:auto;max-width:100%}
+#ixsec{contain:inline-size;min-width:0;max-width:100%;position:sticky;top:0;z-index:900;background:color-mix(in srgb,var(--bg,#F2F5F8) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line,#D3DBE3)}
+#ixsec .ixi{display:flex;gap:6px;overflow-x:auto;max-width:1180px;margin:0 auto;padding:6px 16px;scrollbar-width:none}
+#ixsec .ixi::-webkit-scrollbar{display:none}
+@media (min-width:900px){#ixsec .ixi{flex-wrap:wrap;overflow:visible}}
+@media (min-width:900px){#ixsec .ixi.ixsc{flex-wrap:nowrap;overflow-x:auto;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}}
+@media (max-width:899px){#ixsec .ixi{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+#ixsec a{flex:none;display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border-radius:999px;color:var(--muted,#4B5866);text-decoration:none;font-size:14px;white-space:nowrap;border:1px solid transparent}
+#ixsec a.on{background:#0B0F14;color:#B8F23A}
+#ixsec a:focus-visible{outline:3px solid #2F8CFF;outline-offset:2px}
+#ixprog{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,#2F8CFF,#B8F23A)}
+.ixgrow rect[data-o]{transform-box:fill-box;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.ixgrow rect[data-o=v]{transform-origin:50% 100%}.ixgrow rect[data-o=h]{transform-origin:0 50%}
+.ixpre rect[data-o=v]{transform:scaleY(0)}.ixpre rect[data-o=h]{transform:scaleX(0)}
+.ixpre polyline,.ixpre path.v8l{stroke-dasharray:1600;stroke-dashoffset:1600}
+.ixgo polyline,.ixgo path.v8l{stroke-dashoffset:0;transition:stroke-dashoffset 1.4s ease}
+.ixpreW{width:0!important}
+.ixgoW{transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.ixlead{margin:0 0 18px;border-radius:16px;overflow:hidden;position:relative;background:#0B0F14}
+.ixlead img{display:block;width:100%;height:auto;aspect-ratio:21/8;object-fit:cover}
+@media (max-width:640px){.ixlead img{aspect-ratio:16/10}}
+@media (prefers-reduced-motion:reduce){.card,.box,.v8fig,.st{transition:none}.ixpre rect[data-o]{transform:none}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0}.ixpreW{width:auto!important}}
+@media print{#ixsec,#ixprog,.ixflt{display:none!important}.ixpre rect[data-o]{transform:none!important}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0!important}
+body:not(.deckpg) table.ixt thead th{position:static}tr[hidden]{display:table-row!important}}
+</style><!--/v8:ixcss--><!--uxt--><style>
+body:not(.deckpg) table.ixt td.ixbarc,table td.ixbarc{background-size:100% 6px!important;background-position:0 calc(100% - 3px)!important;background-repeat:no-repeat!important}
+table.rcard-all{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-all thead{display:none}
+table.rcard-all tbody{display:grid;gap:10px}
+table.rcard-all tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px 16px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-all td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-all td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-all td:first-child{grid-column:1/-1;font-size:16px}
+table.rcard-all td:first-child::before{display:none}
+table.rcard-all td:empty,table.rcard-all td[data-e]{display:none}
+.tw:has(>table.rcard-all),.tw:has(>table.rcard-m){overflow:visible!important;border:0!important;background:none!important}
+@media (max-width:760px){
+table.rcard-m{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-m thead{display:none}
+table.rcard-m tbody{display:grid;gap:10px}
+table.rcard-m tr{display:grid;grid-template-columns:1fr;gap:6px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-m td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-m td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-m td:first-child{font-size:16px}
+table.rcard-m td:first-child::before{display:none}
+table.rcard-m td:empty,table.rcard-m td[data-e]{display:none}
+.uxhint{display:block!important}
+}
+table.rdense{font-size:13.5px}
+table.rdense th,table.rdense td{padding:8px 7px!important}
+@media (min-width:761px){table.rdense{min-width:0!important;width:100%!important}}
+.mini svg,.mini svg.v8c{min-width:0!important;max-width:100%!important}.mini a,.mini>*{min-width:0}
+.uxhint{display:none;font-size:12.5px;color:var(--muted,#4B5866);margin:4px 0}
+</style><!--/uxt--><!--ux7:start--><link rel="stylesheet" href="../ux7.css" id="ux7-css"><script src="../ux7.js" defer data-page="agency" id="ux7-js"></script><!--ux7:end--><link rel="stylesheet" href="../assets/fg-brand.css"><script src="../assets/lang-switch.js" defer></script></head><body class="v8dark"><!--ux6--><style id="r22-nw">#evnav i.nw{font-style:normal;font-size:10px;font-weight:700;background:#B8F23A;color:#0B0F14;border-radius:999px;padding:1px 6px;margin-left:4px;vertical-align:1px}.r22note{box-sizing:border-box;max-width:100%;background:#FFF4D6;color:#3B2A00;border-bottom:1px solid #E2C877;font:500 13.5px/1.55 "IBM Plex Sans Thai Looped",system-ui,sans-serif;padding:8px 16px}.r22note>div{max-width:1148px;margin:0 auto}.r22note a{color:#0B4FB3;font-weight:600}.r22note b{font-weight:700}</style><nav id="evnav" class="ux6nav" aria-label="Main Menu"><div class="ux6-in"><a class="evb" href="index.html"><b>⚡</b> EV Dealer Network Plan</a><div class="ux6-gs"><details class="ux6-g"><summary>Overview</summary><div class="ux6-p"><a href="index.html">Home</a><a href="proposal.html">Company Proposal <i class="nw">New</i></a><!--v8:navsum--><a href="summary.html">1-Page Summary (Read First)</a><!--/v8:navsum--><!--v8:navceo--><a href="ceo.html">CEO Checklist</a><!--/v8:navceo--><a href="deck.html">Slides</a><a href="plan.html">Full Plan</a><!--v8:navsrc--><a href="sources.html">All Sources</a><!--/v8:navsrc--></div></details><details class="ux6-g cur"><summary>Strategy &amp; Market<span class="ux6-sr"> (Current section)</span></summary><div class="ux6-p"><a href="survey-ev.html">EV Market Survey · KRAKEN <i class="nw">New</i></a><a href="marketing.html">Funnel + Marketing Plan</a><a href="agency.html" aria-current="page">Agency</a><a href="kol.html">KOL 20</a><a href="product.html">Our Models</a><a href="win2027.html">2027 Market Capture Plan</a></div></details><details class="ux6-g"><summary>Dealer Network</summary><div class="ux6-p"><a href="dealers.html">200 Target Dealers</a><a href="terms.html">Dealer Terms</a><a href="competitors.html">Competitors</a><a href="playbook.html">Competitor Playbook</a></div></details><details class="ux6-g"><summary>Business &amp; Finance</summary><div class="ux6-p"><a href="business.html">Rider Rental + Business Plan</a><a href="finance.html">3-Year Financial Forecast</a><a href="risk.html">Risks</a><a href="ask.html">Approval Request</a></div></details></div><!--v8:navreq--><style id="ux6-req-css">#evnav.ux6nav a.ux6-req{box-sizing:border-box;max-width:100%;background:#2F8CFF;color:#fff;font-weight:600;border:2px solid #B8F23A;border-radius:999px;padding:8px 16px;gap:6px;min-height:40px;box-shadow:0 0 0 3px rgba(184,242,58,.30)}#evnav.ux6nav a.ux6-req:hover{background:#1F6FE0;color:#fff}#evnav.ux6nav a.ux6-req[aria-current=page]{background:#B8F23A;color:#0B0F14;border-color:#2F8CFF;box-shadow:0 0 0 3px rgba(47,140,255,.40)}@media (max-width:640px){#evnav.ux6nav a.ux6-req{width:100%;justify-content:center;white-space:normal;text-align:center;min-height:44px;margin:2px 0 4px}}</style><a class="ux6-req" href="data-request.html">Info Needed from Company</a><!--/v8:navreq--></div></nav><script id="ux6-navjs">(function(){var n=document.getElementById("evnav");if(!n)return;var ds=[].slice.call(n.querySelectorAll("details"));function shut(x){ds.forEach(function(d){if(d!==x)d.open=false})}ds.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)shut(d)})});document.addEventListener("click",function(e){if(!n.contains(e.target))shut(null)});document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;ds.forEach(function(d){if(d.open){d.open=false;d.querySelector("summary").focus()}})});n.addEventListener("focusout",function(e){var t=e.relatedTarget;if(t&&!n.contains(t))shut(null)});})();</script><!--/ux6--><!--v8:bar--><!--/v8:bar--><title>EV Agency Shortlist</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600&amp;family=Mitr:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F4EE;
+  --surface:#FFFFFF;
+  --surface-2:#EEEBE2;
+  --ink:#10212C;
+  --muted:#4F5E68;
+  --line:#D9D5C8;
+  --teal:#0B7F84;
+  --teal-soft:#D5ECEC;
+  --amber:#E8A33D;
+  --amber-soft:#F8E7C8;
+  --amber-ink:#6B4308;
+  --red:#B4423A;
+  --red-soft:#F4DAD7;
+  --grey:#6B7479;
+  --grey-soft:#E3E3DE;
+  --on-teal:#FFFFFF;
+  --on-amber:#10212C;
+  --focus:#0B7F84;
+  --shadow:0 1px 2px rgba(16,33,44,.06);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#10212C;
+    --surface:#172C39;
+    --surface-2:#1E3645;
+    --ink:#F3F1EA;
+    --muted:#A9B7BF;
+    --line:#2B4453;
+    --teal:#3FBFC4;
+    --teal-soft:#14474B;
+    --amber:#E8A33D;
+    --amber-soft:#4A3716;
+    --amber-ink:#F3CF8E;
+    --red:#E0786F;
+    --red-soft:#4A2724;
+    --grey:#98A5AC;
+    --grey-soft:#26394A;
+    --on-teal:#0B1A22;
+    --on-amber:#10212C;
+    --focus:#7FD8DC;
+    --shadow:none;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10212C;
+  --surface:#172C39;
+  --surface-2:#1E3645;
+  --ink:#F3F1EA;
+  --muted:#A9B7BF;
+  --line:#2B4453;
+  --teal:#3FBFC4;
+  --teal-soft:#14474B;
+  --amber:#E8A33D;
+  --amber-soft:#4A3716;
+  --amber-ink:#F3CF8E;
+  --red:#E0786F;
+  --red-soft:#4A2724;
+  --grey:#98A5AC;
+  --grey-soft:#26394A;
+  --on-teal:#0B1A22;
+  --on-amber:#10212C;
+  --focus:#7FD8DC;
+  --shadow:none;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"IBM Plex Sans Thai Looped","Noto Sans Thai",system-ui,sans-serif;
+  font-size:16px;
+  line-height:1.65;
+  overflow-wrap:anywhere;
+  font-variant-numeric:tabular-nums;
+}
+body::before{
+  content:"";
+  position:fixed;
+  top:0;left:0;right:0;
+  height:env(safe-area-inset-top,0px);
+  background:var(--bg);
+  z-index:30;
+}
+h1,h2,h3{font-family:Mitr,"IBM Plex Sans Thai Looped",sans-serif;font-weight:500;line-height:1.3;margin:0}
+a{color:var(--teal);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+button,input,select{font:inherit;color:inherit}
+
+.wrap{
+  max-width:1080px;
+  margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:28px 56px;
+}
+
+/* header */
+.head{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.eyebrow{font-size:13px;color:var(--muted);letter-spacing:.02em;margin:0 0 6px}
+.head h1{font-size:clamp(24px,5.4vw,36px)}
+.purpose{margin:10px 0 0;color:var(--muted);max-width:60ch}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tile{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:10px 12px;
+  box-shadow:var(--shadow);
+  min-width:0;
+}
+.tile b{font-family:Mitr,sans-serif;font-weight:500;font-size:26px;line-height:1.1;display:block;color:var(--teal)}
+.tile span{display:block;font-size:12.5px;color:var(--muted);line-height:1.4;margin-top:2px}
+@media (min-width:820px){
+  .head{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end;gap:32px}
+}
+
+/* tips */
+.tips{
+  margin:26px 0 0;padding:0;list-style:none;
+  display:grid;gap:0;grid-template-columns:minmax(0,1fr);
+  border-block:1px solid var(--line);
+}
+.tips li{padding:12px 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:baseline}
+.tips li + li{border-top:1px solid var(--line)}
+.tips .n{font-family:Mitr,sans-serif;color:var(--amber);font-size:20px;line-height:1}
+.tips strong{font-weight:600}
+@media (min-width:820px){
+  .tips{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tips li{padding:14px 18px 14px 0}
+  .tips li + li{border-top:0;border-left:1px solid var(--line);padding-left:18px}
+}
+
+/* controls */
+.controls{
+  position:sticky;
+  top:env(safe-area-inset-top,0px);
+  z-index:20;
+  background:var(--bg);
+  padding-block:12px 10px;
+  margin-top:22px;
+  border-bottom:1px solid var(--line);
+  display:grid;gap:10px;
+}
+@media (max-width:700px){.controls{position:static}}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:0}
+.seg{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.seg button{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:6px 14px;
+  min-height:38px;
+  cursor:pointer;
+  font-size:14.5px;
+  max-width:100%;
+}
+.seg button:hover{border-color:var(--teal)}
+.seg button[aria-pressed="true"]{
+  background:var(--teal);
+  border-color:var(--teal);
+  color:var(--on-teal);
+  font-weight:600;
+}
+.lbl{font-size:13px;color:var(--muted);margin-right:2px}
+.search{
+  flex:1 1 200px;min-width:0;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:8px 12px;
+  min-height:40px;
+}
+.search::placeholder{color:var(--muted)}
+.count{font-size:13.5px;color:var(--muted);margin:0}
+
+/* sections */
+.group{margin-top:34px}
+.group > header{margin-bottom:14px;max-width:70ch}
+.group h2{font-size:21px}
+.group header p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.cards{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:16px;
+  display:flex;flex-direction:column;gap:10px;
+  min-width:0;
+  box-shadow:var(--shadow);
+}
+.card h3{font-size:18px}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--teal)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pill{
+  font-size:12.5px;line-height:1;padding:5px 9px;border-radius:999px;
+  border:1px solid var(--line);color:var(--muted);background:var(--surface-2);
+  white-space:nowrap;
+}
+.pill.fit{border-color:var(--teal);color:var(--teal);background:transparent}
+.chip-red{
+  font-size:12px;line-height:1;padding:5px 9px;border-radius:6px;
+  background:var(--red-soft);color:var(--red);font-weight:600;
+}
+.card ul.str{margin:0;padding-left:1.1em}
+.card ul.str li{margin:2px 0}
+.sub{font-size:12.5px;color:var(--muted);margin:2px 0 -4px;letter-spacing:.02em}
+.cases{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cases li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:start;font-size:14.5px}
+.grade{
+  display:inline-grid;place-items:center;
+  width:22px;height:22px;border-radius:5px;
+  font-weight:600;font-size:12.5px;line-height:1;margin-top:2px;
+}
+.g-A{background:var(--teal);color:var(--on-teal)}
+.g-B{background:var(--amber);color:var(--on-amber)}
+.g-C{background:var(--grey-soft);color:var(--grey);border:1px solid var(--line)}
+.price{font-size:14.5px;margin:0;padding-top:8px;border-top:1px dashed var(--line)}
+.price span{color:var(--muted)}
+.note{font-size:14px;color:var(--muted);margin:0}
+
+/* creators */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface);-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12.5px;color:var(--muted);font-weight:500;background:var(--surface-2);letter-spacing:.02em}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+#brands-sec table,#pkg-sec table{min-width:820px}
+#brands-sec th,#pkg-sec th{white-space:nowrap}
+#brand-rows td:first-child{white-space:nowrap}
+#pkg-rows td:first-child{min-width:130px}
+#pkg-rows td:nth-child(2){white-space:nowrap}
+
+/* misc */
+.empty{
+  margin-top:28px;padding:28px 18px;border:1px dashed var(--line);border-radius:12px;
+  text-align:center;color:var(--muted);
+}
+.empty button{
+  margin-top:10px;background:var(--teal);color:var(--on-teal);border:0;border-radius:8px;padding:8px 16px;min-height:40px;cursor:pointer;font-weight:600;
+}
+.nf{
+  margin-top:34px;padding:16px 18px;border-radius:12px;
+  background:var(--amber-soft);color:var(--amber-ink);
+}
+.nf h2{font-size:18px;color:inherit}
+.nf ul{margin:8px 0 0;padding-left:1.2em}
+.foot{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:grid;gap:12px}
+.foot p{margin:0}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin:0;padding:0;list-style:none}
+.legend li{display:flex;gap:8px;align-items:center}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+.pv-ag{display:block;margin:-2px 0 4px;border-radius:10px;overflow:hidden;border:1px solid rgba(127,127,127,.25);aspect-ratio:16/10;background:#111}.pv-ag img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .3s}.pv-ag:hover img{transform:scale(1.03)}.pv-cr{display:block;width:100%;max-width:220px;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:8px;margin-bottom:6px}
+</style><!--ux6--><style id="ux6-css">@media (max-width:640px){a:not([class]),a.go{padding-block:10px}button,summary,select,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]){min-height:40px}a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:40px}.vdots button{position:relative;width:26px;height:40px;min-height:40px;background:none!important;outline:0!important}.vdots button::before{content:"";position:absolute;left:7px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--vline)}.vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}:root{--bg:#F2F5F8;--surface:#FFFFFF;--panel:#FFFFFF;--surface-2:#E8EDF2;--sunk:#EEF2F6;--chip:#E8EDF2;--chipbg:#E8EDF2;--ink:#0B0F14;--muted:#4B5866;--line:#D3DBE3;--lime:#4a7000;--fd:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fb:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fn:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-display:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-body:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-num:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-mono:"IBM Plex Sans Thai Looped",system-ui,sans-serif;}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}}:root[data-theme="dark"]{--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif}h1,h2,h3{font-family:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif}.n,td.n,.num,.kpi b{font-variant-numeric:tabular-nums}thead th:not(#_){font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);background:var(--bg);white-space:nowrap}th,td{overflow-wrap:normal;word-break:normal;min-width:60px}table p,table li{overflow-wrap:normal}.n span[title]{white-space:nowrap}span.dt:not(#_),span.tagm:not(#_){display:inline-block;max-width:100%}.tw,.tablewrap,div.tbl{overflow-x:auto;max-width:100%}.tile{border-radius:14px}.search{border-radius:14px}.card{border-radius:14px}.tablewrap{border-radius:14px}body{overflow-wrap:break-word}p,li{overflow-wrap:anywhere}table p,table li{overflow-wrap:normal}</style><!--/ux6-->
+
+<script type="application/json" id="agency-data">{"updated": "Nov 30, 2026", "categories": [{"id": "auto", "label": "Auto / EV / Dealers", "blurb": "Agencies with real auto or motorcycle work in Thailand. None sell a turnkey 'motorcycle dealer recruitment' package—Chinese EV importers mostly handle dealer recruitment in-house."}, {"id": "creator", "label": "Influencer / TikTok / Reviews", "blurb": "Influencer platforms and agencies. No verified EV or motorcycle review cases found yet—request case studies before hiring."}, {"id": "ai", "label": "AI / LINE OA / CRM", "blurb": "Backend builders for LINE OA, knowledge-base chatbots, and CRM. No named automotive-dealer case combining LINE + CRM + AI found yet."}], "agencies": [{"name": "VML Thailand (incl. Mirum)", "cat": "auto", "url": "https://www.vml.com/thailand", "type": "network", "fit": "scale", "strengths": ["CRM & LINE automation", "Dealer sales app", "Data & web"], "cases": [{"text": "Thai Yamaha Motor: dealer app (sales · branch KPIs · field visits) + LINE + online store", "url": "https://www.vml.com/work/thai-yamaha-motor-digitization", "grade": "B"}, {"text": "Yamaha LINE Marketing Automation won WebAward 2024", "url": "https://www.webaward.org/mwa/winner.asp?eid=12308", "grade": "B"}], "pricing": "Undisclosed", "note": "Closest match to dealer system + CRM, but global network agency—likely over budget for pilot", "img": "../img/prev/ag00.jpg"}, {"name": "Bluebik", "cat": "auto", "url": "https://bluebik.com", "type": "integrator", "fit": "scale", "strengths": ["Customer Data Platform (CDP)", "Nationwide dealer digital marketing system"], "cases": [{"text": "Thai Yamaha Motor: Big Data + nationwide dealer digital marketing (Oct 2025)", "url": "https://bluebik.com/vn/voice-of-clients/thai-yamaha-motor-transforming-one-time-buyers-into-lifetime-customers-with-next-level-digital-marketing/", "grade": "B"}], "pricing": "Undisclosed", "note": "Tech consultancy, not a media agency; no sales figures in case study", "img": "../img/prev/ag01.jpg"}, {"name": "i-dac Bangkok (Hakuhodo)", "cat": "auto", "url": "https://www.hakuhodo-global.com/network/dac-asia-i-dac.html", "type": "network", "fit": "scale", "strengths": ["Search / Performance Max lead gen", "Social CRM", "AI product videos"], "cases": [{"text": "Tri Petch Isuzu Sales: qualified leads +67%, CPL -49% (Google case study)", "url": "https://business.google.com/en-all/think/ai-excellence/isuzu-thailand-ai-marketing-cars/", "grade": "B"}, {"text": "Changan Deepal S07: Thai-localized AI product video", "url": "https://www.adsoftheworld.com/campaigns/deepal-s07-ai-product-video", "grade": "B"}, {"text": "Named Branding Agency of the Year at TikTok Partner Awards 2026", "url": "https://newsroom.tiktok.com/tiktok-partner-awards-2026-recognise-agencies-delivering-measurable-growth-and-campaign-effectiveness?lang=en-SG", "grade": "A"}], "pricing": "Undisclosed", "note": "Has both Japanese auto and Chinese EV cases; no dedicated Thai website found", "img": "../img/prev/ag02.jpg"}, {"name": "GVN Marketing", "cat": "auto", "url": "https://gvnmarketing.com", "type": "independent", "fit": "pilot", "strengths": ["Meta / Google Ads", "Web + SEO", "Drive test-ride bookings"], "cases": [{"text": "KTM: social ads driving showroom visits and test-ride bookings", "url": "https://gvnmarketing.com", "grade": "A"}, {"text": "Hyundai Thailand: website, UX audit, and SEO", "url": "https://gvnmarketing.com", "grade": "A"}], "pricing": "Undisclosed", "note": "Closest motorcycle test-ride case found; '200+ clients' claim is self-reported", "img": "../img/prev/ag03.jpg"}, {"name": "IBEX", "cat": "auto", "url": "https://www.ibex.co.th/automotive-marketing-agency/", "type": "independent", "fit": "pilot", "strengths": ["Google / Meta / TikTok / LINE / YouTube Ads", "Test-drive lead landing pages", "Conversion tracking setup"], "cases": [{"text": "Dedicated service page for car brands, dealers, and motorcycles (no named cases visible)", "url": "https://www.ibex.co.th/automotive-marketing-agency/", "grade": "C"}], "pricing": "Form lists budgets from THB 30,000 to 400,000+/month (not fixed pricing)", "note": "Request named automotive case studies first", "img": "../img/prev/ag04.jpg"}, {"name": "Vivaldi PR", "cat": "auto", "url": "https://vivaldipr.com/industries/automotive-pr-agency-thailand/", "type": "independent", "fit": "pilot", "strengths": ["Launch PR", "Test-ride events", "KOLs & dealer comms"], "cases": [{"text": "Has an automotive PR service page, but no named clients", "url": "https://vivaldipr.com/industries/automotive-pr-agency-thailand/", "grade": "C"}], "pricing": "Undisclosed", "note": "Well suited for brand launch and test-ride events", "img": "../img/prev/ag05.jpg"}, {"name": "Dentsu Thailand", "cat": "auto", "url": "https://www.dentsu.com", "type": "network", "fit": "scale", "strengths": ["2-wheeler branding & creative", "Safety campaigns"], "cases": [{"text": "Honda Motorcycles: 'Inner Cap' campaign for motorcycle-taxi passengers", "url": "https://marketech-apac.com/honda-expands-passenger-focused-road-safety-efforts-with-new-inner-cap-campaign-in-thailand/", "grade": "B"}, {"text": "Honda: PROTECT The Power of Dreams (2025)", "url": "https://campaignbriefasia.com/?p=175892", "grade": "B"}], "pricing": "Undisclosed", "note": "2-wheeler brand creative—not lead gen or dealer recruitment", "img": "../img/prev/ag06.jpg"}, {"name": "Hakuhodo Bangkok", "cat": "auto", "url": "https://marketech-apac.com/tag/hakuhodo-bangkok/", "type": "network", "fit": "scale", "strengths": ["Automotive branding & creative"], "cases": [{"text": "Honda City 'Quake Em Up' featuring MILLI", "url": "https://marketech-apac.com/tag/hakuhodo-bangkok/", "grade": "B"}, {"text": "Toyota + Honda safe-driving campaign 'Khab Dee Dai Dee'", "url": "https://www.campaignasia.com/article/toyota-and-honda-team-up-for-kub-dee-dai-dee-a-culturally-savvy-bid-to-tame-thailand-s-deadly-roads/4f7wghq2f875ax7ntsbzk9c6nt", "grade": "B"}], "pricing": "Undisclosed", "note": "No direct Thai branch website found; link points to press coverage"}, {"name": "Tellscore", "cat": "creator", "url": "https://th.tellscore.com", "type": "platform", "fit": "pilot", "strengths": ["80,000+ influencers", "Self-serve or full-service campaign management", "Organizer of Thailand Influencer Awards"], "cases": [{"text": "Gold member of TikTok Agency Rewards Program (rewards tier, not official Marketing Partner badge)", "url": "https://th.tellscore.com", "grade": "A"}], "pricing": "Undisclosed", "note": "No auto or motorcycle cases found yet; request auto-niche creator roster with real rates", "img": "../img/prev/ag08.jpg"}, {"name": "AnyMind Group (AnyTag)", "cat": "creator", "url": "https://anymindgroup.com/th/", "type": "platform", "fit": "pilot", "strengths": ["Influencer hiring + TikTok ad buying in one platform", "Supports boosting influencer posts as Spark Ads"], "cases": [{"text": "TikTok Thailand integration: Spark Ads + TikTok Shop (Dec 2024)", "url": "https://anymindgroup.com/news/press-release/anytag-tiktok-thailand", "grade": "A"}], "pricing": "Undisclosed", "note": "Visible Thai cases are skincare; no automotive cases seen", "img": "../img/prev/ag09.jpg"}, {"name": "AJ Marketing", "cat": "creator", "url": "https://www.ajmarketing.io", "type": "independent", "fit": "both", "strengths": ["Influencers & celebrities", "PR · media buying · production · events"], "cases": [{"text": "MINI (BMW) logo on client wall; no campaign details", "url": "https://www.ajmarketing.io", "grade": "C"}], "pricing": "Undisclosed", "note": "Listicles ranking this agency may be sponsored articles", "img": "../img/prev/ag10.jpg"}, {"name": "Primal", "cat": "creator", "url": "https://www.primal.co.th", "type": "independent", "fit": "pilot", "strengths": ["SEO · social · influencer · production", "Certified by Google, Meta, and LINE"], "cases": [{"text": "Public cases are Decathlon, McDonald's, Onitsuka Tiger; no auto cases", "url": "https://www.primal.co.th", "grade": "A"}], "pricing": "Form lists budgets from under THB 30,000 to 300,000+/month", "note": "Displays TikTok logo without specifying partner tier", "img": "../img/prev/ag11.jpg"}, {"name": "Clicks Talent", "cat": "creator", "url": "https://www.clickstalent.com", "type": "independent", "fit": "pilot", "strengths": ["Short-form video & TikTok creators"], "cases": [{"text": "Public cases are entertainment and music; no auto cases", "url": "https://www.clickstalent.com", "grade": "A"}], "pricing": "Undisclosed (budget selector on form)", "note": "Not listed as an official TikTok partner", "img": "../img/prev/ag12.jpg"}, {"name": "TikTok Partner Awards 2026 Winners (Thailand)", "cat": "creator", "url": "https://newsroom.tiktok.com/tiktok-partner-awards-2026-recognise-agencies-delivering-measurable-growth-and-campaign-effectiveness?lang=en-SG", "type": "network", "fit": "scale", "strengths": ["Risenova: Commerce Agency of the Year", "Convert Cake: Performance Agency of the Year", "Gmart: Breakout Agency of the Year", "Publicis Media · Aleph: regional awards"], "cases": [{"text": "Official award announcement by TikTok (Jan 30, 2026)", "url": "https://newsroom.tiktok.com/tiktok-partner-awards-2026-recognise-agencies-delivering-measurable-growth-and-campaign-effectiveness?lang=en-SG", "grade": "A"}], "pricing": "Undisclosed", "note": "Best for TikTok media buying; no confirmed influencer or automotive specialty"}, {"name": "OURGREENFISH", "cat": "ai", "url": "https://ourgreenfish.com", "type": "integrator", "fit": "both", "strengths": ["HubSpot CRM integrated with LINE OA", "Test-drive booking · location-based chat routing · LINE broadcasts", "Has a dedicated EV dealer solution page"], "cases": [{"text": "HubSpot Diamond Solutions Partner (5.0 across 20 reviews)", "url": "https://ecosystem.hubspot.com/marketplace/solutions/ourgreenfish", "grade": "A"}, {"text": "LINE CRM solution page for Thai EV dealers (no client names or metrics)", "url": "https://ourgreenfish.com/en/ev-market-solutions-line-crm-for-thai-dealers-ourgreenfish", "grade": "C"}], "pricing": "Undisclosed", "note": "Strongest partner badge and direct EV-dealer offering; ask for contactable EV or motorcycle references", "img": "../img/prev/ag14.jpg"}, {"name": "EGG Digital (Amity Group)", "cat": "ai", "url": "https://amity.co", "type": "integrator", "fit": "scale", "strengths": ["Official LINE OA packages", "Enterprise AI agents (Amity Solutions)"], "cases": [{"text": "LINE Certified Partner & Best LINE Solutions 2024 award (cited on True Business page)", "url": "https://business.true.th/en/solutions/line-business-solution", "grade": "B"}], "pricing": "LINE OA THB 1,280 / 1,780/month · Enterprise by quote", "note": "700+ staff; no automotive cases seen", "img": "../img/prev/ag15.jpg"}, {"name": "ZWIZ", "cat": "ai", "url": "https://www.zwiz.ai/en", "type": "platform", "fit": "pilot", "strengths": ["Chatbots for LINE · FB · IG · TikTok", "Unified inbox · broadcasts · appointment booking", "Includes CRM & loyalty points"], "cases": [{"text": "Displays LINE Thailand Developer Partner logo (tier unspecified)", "url": "https://www.zwiz.ai/en", "grade": "A"}, {"text": "Mitsubishi Motors logo on client wall; no case study", "url": "https://www.zwiz.ai/en", "grade": "C"}], "pricing": "Not listed on website", "note": "'150,000+ businesses' figure is self-reported", "img": "../img/prev/ag16.jpg"}, {"name": "BotSphere", "cat": "ai", "url": "https://botsphere.chat/", "type": "platform", "fit": "pilot", "strengths": ["GPT-4 and Claude-powered chatbots", "Knowledge-base Q&A (RAG)", "LINE rich menus & LIFF"], "cases": [{"text": "Claims Official LINE Technology Partner status (unconfirmed)", "url": "https://botsphere.chat/", "grade": "C"}], "pricing": "THB 1,290 / 2,990 / 4,990 / 6,990/month; 3-day free trial", "note": "Closest fit for RAG chatbot; off-the-shelf SaaS tool rather than custom system integrator", "img": "../img/prev/ag17.jpg"}, {"name": "Relevant Audience", "cat": "ai", "url": "https://relevantaudience.com/line-official-account", "type": "independent", "fit": "pilot", "strengths": ["LINE OA setup & management", "Messaging API chatbot + CRM integration", "Lead-gen influencers + Spark Ads"], "cases": [{"text": "States real estate, auto, and education clients use their lead-scoring bot, but unnamed", "url": "https://relevantaudience.com/line-official-account", "grade": "C"}], "pricing": "Setup ~THB 8,000–25,000 · Retainer THB 15,000–50,000+/mo · Custom bot from THB 30,000", "note": "Only agency publishing clear agency pricing"}, {"name": "InsightEra", "cat": "ai", "url": "https://www.insightera.co.th", "type": "integrator", "fit": "scale", "strengths": ["Thai AI: ALICE chatbot · CorpGPT for enterprise documents", "Social listening"], "cases": [{"text": "HubSpot partner (conflicting tier: Gold vs. Elite)", "url": "https://ecosystem.hubspot.com/marketplace/solutions/thailand", "grade": "B"}], "pricing": "Undisclosed", "note": "Website does not mention LINE; no named clients visible", "img": "../img/prev/ag19.jpg"}, {"name": "Oh Mango", "cat": "ai", "url": "https://www.ohmango.com", "type": "integrator", "fit": "both", "strengths": ["HubSpot setup & migration", "Custom integrations", "Email automation"], "cases": [{"text": "HubSpot Diamond (some pages show Platinum)", "url": "https://ecosystem.hubspot.com/marketplace/solutions/oh-mango", "grade": "A"}], "pricing": "Undisclosed", "note": "Founded 2025, 4-person team; no auto cases yet", "img": "../img/prev/ag20.jpg"}, {"name": "Beryl8 Plus", "cat": "ai", "url": "https://www.beryl8.com", "type": "integrator", "fit": "scale", "strengths": ["Salesforce implementation", "AI strategy & development"], "cases": [{"text": "250+ deployments across banking, insurance, and retail (HomePro, The Mall)", "url": "https://www.beryl8.com", "grade": "A"}, {"text": "Backed by Salesforce Ventures", "url": "https://www.thairath.co.th/money/business_marketing/trends/2048393", "grade": "B"}], "pricing": "Clutch lists $25k+ min project ($50–99/hr)", "note": "No auto or dealer cases yet", "img": "../img/prev/ag21.jpg"}, {"name": "Clouddee Consulting", "cat": "ai", "url": "https://www.clouddee.com", "type": "integrator", "fit": "scale", "strengths": ["Salesforce Sales / Service / Marketing / Experience Cloud"], "cases": [{"text": "Salesforce partner badge (tier unspecified)", "url": "https://www.clouddee.com", "grade": "A"}], "pricing": "Undisclosed", "note": "Client logos include Hitachi, Powerbuy, SCB; no auto cases"}, {"name": "AudienceIQ + i-dac", "cat": "ai", "url": "https://clevertap.com/partners/solution-partners/audience-iq/", "type": "network", "fit": "scale", "strengths": ["CDP on LINE OA (Antsomi CDP 365)", "Customer data collection & segmentation"], "cases": [{"text": "Dunlop Tire Thailand: CDP on LINE OA", "url": "https://manilatimes.net/2024/07/16/public-square/pr-newswire/antsomi-launches-antsomi-cdp-365-on-line-oa-in-thailand-partnering-with-h-thailand-for-local-support/1957640", "grade": "B"}, {"text": "CleverTap Gold solution partner", "url": "https://clevertap.com/partners/solution-partners/audience-iq/", "grade": "A"}], "pricing": "Undisclosed", "note": "Closest auto-adjacent case in LINE + data (tires)", "img": "../img/prev/ag23.jpg"}], "creators": [{"name": "SIAM-MOTORSPORT", "platform": "YouTube", "url": "https://www.youtube.com/@siam-motorsport", "followers": "~482,000 (vidIQ Nov 29, 2026)", "note": "Auto & motorsport focus; EV reviews unconfirmed", "img": "../img/prev/cr00.jpg"}, {"name": "Moto Story Thailand", "platform": "YouTube", "url": "https://www.youtube.com/channel/UCBDL6X7mL453lNJVxZfj4Nw", "followers": "~525,000 (vidIQ Jun 2025, may be outdated)", "note": "Big-bike reviews", "img": "../img/prev/cr01.jpg"}, {"name": "Motorcycle 35 Years TV Thailand", "platform": "YouTube", "url": "https://www.youtube.com/@motorcycletvthailand4492", "followers": "Unknown", "note": "Motorcycle news", "img": "../img/prev/cr02.jpg"}, {"name": "Lucky EV Thailand", "platform": "YouTube", "url": "https://www.youtube.com/@luckyev/about", "followers": "Unknown", "note": "Operates its own EV sales & repair shop—potential competitor, not an independent reviewer", "img": "../img/prev/cr03.jpg"}], "not_found": ["Current agencies of record for BYD, GWM, Neta, and all 5 EV motorcycle brands (only MG + Starcom in 2016 and AJ EV + GREYnJ in 2024 found) · Usually gated in award databases; faster to ask importers directly", "Turnkey auto/EV dealer recruitment packages in Thailand (requires hiring a digital agency to run a custom dealer-acquisition campaign)", "Named automotive-dealer case combining LINE OA + CRM + AI", "Verified EV or motorcycle influencer campaign case studies", "Thailand-based n8n / Make agencies (only freelancers or overseas firms found)", "Review-channel subscriber counts read directly from channel pages", "Official LINE and TikTok Marketing Partner directories in Thailand (neither publishes a public list)"], "sources_note": "Researched Nov 30, 2026 from agency websites, official partner directories, and press; no agencies contacted. Pricing is undisclosed unless noted; self-reported figures are flagged · VML, Bluebik, and AJ Marketing block automated link checks (403); all other links verified. Request named, contactable auto/2-wheeler references before hiring · Brand and dealer-recruitment tables added Nov 30, 2026.", "brand_map": [{"brand": "BYD", "importer": "Rever Automotive", "agencies": "No agency found", "dealer": "Rever expanded dealers in-house: ~100 outlets early 2024, targeting +~200 by end-2025", "sources": [{"url": "https://www.bangkokpost.com/business/general/2727089/thai-byd-dealerships-to-triple-in-two-years", "grade": "B", "label": "Bangkok Post"}]}, {"brand": "GWM", "importer": "Great Wall Motor Thailand (parent subsidiary)", "agencies": "No agency found · PR campaign \"GWM as Thailand's xEV Leader\" won PRCA Thailand, but press did not name the agency", "dealer": "No data found", "sources": [{"url": "https://www.telummedia.com/public/news/telum-talks-to-suparang-anuchapreeda-communications-director-great-wall-motor/g5lr9mjdlp", "grade": "B", "label": "Telum Media"}]}, {"brand": "Neta", "importer": "Neta Auto (Thailand)", "agencies": "No agency found", "dealer": "Hosted dealer conference in-house in 2025 · Dealer network shrank amid parent-company distress", "sources": [{"url": "https://equalocean.com/news/2025032421439-neta-auto-holds-dealer-conference-thailand-receives-thb-10-bn-credit-line-nlth", "grade": "B", "label": "EqualOcean"}, {"url": "https://proliance.co.th/?p=4226", "grade": "C", "label": "Proliance"}]}, {"brand": "MG", "importer": "SAIC Motor-CP", "agencies": "Starcom Mediavest Group Thailand won pitch in 2016 (old news; unconfirmed if still retained)", "dealer": "No data found", "sources": [{"url": "https://www.campaignasia.com/article/starcom-mediavest-group-thailand-wins-mg-account/406387", "grade": "B", "label": "Campaign Asia"}]}, {"brand": "Yadea", "importer": "Yadea Technology (Thailand) — parent subsidiary with Samut Prakan factory", "agencies": "No agency found", "dealer": "In-house recruitment · Took prospective dealers to Chongqing factory in Mar 2026 · Branch counts conflict across media; do not cite yet", "sources": [{"url": "https://www.autospinn.com/2026/03/yadea-148527", "grade": "B", "label": "Autospinn"}, {"url": "https://www.prnewswire.com/apac/news-releases/yadea-enters-thai-market-with-grand-opening-of-three-new-stores-302235495.html", "grade": "B", "label": "PR Newswire"}]}, {"brand": "NIU", "importer": "P80 JET (TTA Group) since late 2024", "agencies": "No agency found", "dealer": "In-house via distributor: at least 1 per province, 90+ interested applicants (Apr 2025)", "sources": [{"url": "https://global.niu.com/blog/a-new-chapter-for-niu-in-southeast-asia-p80-jet-factory-now-open", "grade": "A", "label": "NIU"}, {"url": "https://www.thaipost.net/automotive-news/772150/", "grade": "B", "label": "Thai Post"}]}, {"brand": "Felo", "importer": "Smart Tech Motor", "agencies": "No agency found", "dealer": "In-house · 50 dealer branches at Nov 2023 launch, targeting 100 in 2024", "sources": [{"url": "https://droidsans.com/felo-ev-motorcycle-launched-in-thailand/", "grade": "B", "label": "DroidSans"}]}, {"brand": "Etran", "importer": "Etran (Thailand), Thai startup", "agencies": "No agency found", "dealer": "No dealer recruitment notices · Focuses on rider leasing with Krungsri and ShopeeFood", "sources": [{"url": "https://www.krungsri.com/en/newsandactivities/krungsri-banking-news/krungsri-mobility-partnership-shopee-etran", "grade": "A", "label": "Krungsri"}, {"url": "https://positioningmag.com/1331814", "grade": "B", "label": "Positioning"}]}, {"brand": "Deco", "importer": "Deco Green Energy (local Thai manufacturer)", "agencies": "No agency found", "dealer": "Claims dealers in nearly every province; no application terms published", "sources": [{"url": "https://www.autospinn.com/2024/09/deco-motorcycle-deco-2024-139048", "grade": "B", "label": "Autospinn"}]}, {"brand": "AJ EV (added)", "importer": "AJ Advanced Technology (previously sold 4 Yadea models)", "agencies": "GREYnJ United produced \"Power Your Confidence\" TVC in Sep 2024 · Only confirmed Thai EV 2-wheeler agency case", "dealer": "-", "sources": [{"url": "https://www.adsoftheworld.com/campaigns/power-your-confidence", "grade": "A", "label": "Ads of the World"}]}], "dealer_packages": [{"name": "FRANZBIZ", "kind": "Business-partner matching", "service": "Franchise development pack with investor ads, sales team, and AI lead capture/scoring/booking · Franchise model, not auto dealerships", "price": "\"Starting from THB 15,000/year\" (does not break down by service)", "sources": [{"url": "https://franzbiz.com/franchise-development/", "grade": "A", "label": "FRANZBIZ"}]}, {"name": "Sanet Asian Advisors", "kind": "Business-partner matching", "service": "Identifies, screens, and introduces Thai distributors for foreign manufacturers through contract signing · No auto cases seen", "price": "Undisclosed", "sources": [{"url": "https://sanet-group.com/find-your-sales-partner", "grade": "A", "label": "Sanet"}]}, {"name": "Asia Market Entry", "kind": "Business-partner matching", "service": "Distributor/agent matching across Asia · Page does not specify Thailand directly", "price": "Listed as free, backed by Singapore EDB", "sources": [{"url": "https://www.asiamarketentry.com/services/partner-programs", "grade": "A", "label": "Asia Market Entry"}]}, {"name": "Callbox", "kind": "General B2B lead generation", "service": "Multichannel calling, email, and appointment setting · No dealer cases", "price": "Undisclosed", "sources": [{"url": "https://www.callboxinc.com/lead-generation-thailand/", "grade": "A", "label": "Callbox"}]}, {"name": "Reachly", "kind": "General B2B lead generation", "service": "Cold email · LinkedIn · phone + appointment setting", "price": "Undisclosed", "sources": [{"url": "https://www.designrush.com/agency/profile/reachly", "grade": "C", "label": "DesignRush"}]}, {"name": "EV Asia (Bangkok)", "kind": "Trade Shows", "service": "EV trade booth for manufacturers and suppliers; usable for partner sourcing", "price": "2025 rate: THB 14,200/sqm, min 18 sqm + 7% VAT (2026 rate not found)", "sources": [{"url": "https://bds.sme.go.th/Files/1153304f-c744-4794-aa9e-251ea1f02541.pdf", "grade": "B", "label": "OSMEP Document"}]}, {"name": "Motor Expo (IMPACT)", "kind": "Trade Shows", "service": "Auto & motorcycle retail-focused booths; in 2025 car space booked >95% full in 35 minutes", "price": "Undisclosed", "sources": [{"url": "https://www.motorexpo.co.th/en/news/5269", "grade": "B", "label": "Motor Expo"}]}, {"name": "TFBO Franchise Expo (BITEC)", "kind": "Trade Shows", "service": "Booths targeting franchise buyers & business opportunities · 2026 dates conflict across sources", "price": "Undisclosed", "sources": [{"url": "https://www.jetro.go.jp/en/database/j-messe/tradefair/detail/157941", "grade": "B", "label": "JETRO"}]}], "brand_intro": "Checked press, Campaign Asia, Ads of the World, and Marketing Oops across 9 brands: only MG had an agency named (2016) · All 5 EV motorcycle brands recruit dealers in-house via importers; blanks are stated plainly", "pkg_intro": "No turnkey auto/EV dealer recruitment package exists in Thailand. Available options fall into 3 types: business-partner matching (franchise/distributor) · B2B lead-gen firms · trade expo booths"}</script>
+
+<div class="wrap" id="app">
+  <header class="head">
+    <div>
+      <p class="eyebrow">AI Dealer Engine Plan · Partner Selection Guide</p>
+      <h1>Thai Agencies for the AI Dealer Engine Plan</h1>
+      <p class="purpose">Directory of Thai agencies for EV marketing, dealer acquisition, creator reviews, and AI/LINE OA/CRM builds—structured for fast shareholder review.</p>
+      <p class="eyebrow" style="margin-top:10px">Last updated <span id="updated"></span></p>
+    </div>
+    <div class="tiles" id="tiles" aria-label="Agencies by category"></div>
+  </header><!--img6--><style>.pimg{margin:22px 0 6px;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(10,30,40,.14);background:#1a2a33;line-height:0}.pimg img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.art.pimg{padding:0;max-width:none;background:#1a2a33}@media (max-width:560px){.pimg{border-radius:12px;margin:16px 0 4px}}</style><figure class="pimg" data-img6="agency"><img src="../img/agency.jpg" alt="Marketing agency team brainstorming with storyboards and motorcycle visuals on a moodboard" width="1600" height="900" loading="eager" decoding="async"></figure><!--/img6-->
+
+  <ol class="tips" aria-label="Selection Criteria">
+    <li><span class="n">1</span><span><strong>Start small during pilot</strong> Test with a lean team first; upgrade to major agencies once ROI is proven</span></li>
+    <li><span class="n">2</span><span><strong>Demand real auto/2-wheeler cases</strong> Ask for automotive track records, not generic FMCG case studies</span></li>
+    <li><span class="n">3</span><span><strong>Request monthly retainer packages</strong> Require itemized deliverables for apples-to-apples comparison</span></li>
+  </ol>
+
+  <details class="cv6" data-cv6="list"><summary class="cv6-s"><span class="cv6-t">Hireable Agencies (Filterable)</span><span class="cv6-n">24 Agencies</span></summary><div class="cv6-b"><section class="controls" aria-label="Filters">
+    <div class="row">
+      <span class="lbl" id="lbl-cat">Category</span>
+      <div class="seg" id="seg-cat" role="group" aria-labelledby="lbl-cat"></div>
+    </div>
+    <div class="row">
+      <span class="lbl" id="lbl-fit">Best Stage</span>
+      <div class="seg" id="seg-fit" role="group" aria-labelledby="lbl-fit"></div>
+      <input class="search" id="q" type="search" placeholder="Search name or specialty" aria-label="Search name or specialty" autocomplete="off">
+    </div>
+    <p class="count" id="count" role="status" aria-live="polite"></p>
+  </section>
+
+  <main id="results"><!--v8:ixlead--><figure class="ixlead"><img src="../img/agency.jpg" alt="Agency team reviewing content strategy around a conference table" width="1600" height="610" decoding="async"></figure><!--/v8:ixlead--></main>
+
+  <div class="empty" id="empty" hidden>
+    <p style="margin:0">No agencies match these filters</p>
+    <button type="button" id="reset">Reset filters</button>
+  </div></div></details>
+
+  <section class="group" id="brands-sec" hidden>
+    <details class="cv6" data-cv6="sec"><summary class="cv6-s"><header>
+      <h2>Which Agencies Do Chinese EV Brands Use in Thailand?</h2>
+      <p id="brands-intro">Researched from press, awards, and agency portfolios; gaps are marked explicitly with zero guesswork</p>
+    </header><span class="cv6-n">10 Brands</span></summary><div class="cv6-b">
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Brand vs. Agency Table">
+      <table>
+        <thead><tr><th scope="col">Brand</th><th scope="col">Thai Importer</th><th scope="col">Agency Found</th><th scope="col">Dealer Recruitment</th><th scope="col">Evidence</th></tr></thead>
+        <tbody id="brand-rows"></tbody>
+      </table>
+    </div>
+  </div></details></section>
+
+  <section class="group" id="pkg-sec" hidden>
+    <details class="cv6" data-cv6="sec"><summary class="cv6-s"><header>
+      <h2>Buyable Dealer-Recruitment Services</h2>
+      <p id="pkg-intro">Grouped into 3 types: turnkey dealer/partner matching · B2B lead-gen firms · trade expos for dealer recruitment</p>
+    </header><span class="cv6-n">8 Services</span></summary><div class="cv6-b">
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Dealer-Recruitment Services Table">
+      <table>
+        <thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Relevant Services</th><th scope="col">Pricing</th><th scope="col">Evidence</th></tr></thead>
+        <tbody id="pkg-rows"></tbody>
+      </table>
+    </div>
+  </div></details></section>
+
+  <section class="group" id="creators-sec">
+    <details class="cv6" data-cv6="sec"><summary class="cv6-s"><header>
+      <h2>Review Channels Available for Brand Sponsorship</h2>
+      <p>YouTube and TikTok auto/2-wheeler review channels; verify links and subscriber counts before outreach</p>
+    </header><span class="cv6-n">4 Channels</span></summary><div class="cv6-b">
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Review Channels Table">
+      <table>
+        <thead><tr><th scope="col">Channel</th><th scope="col">Platform</th><th scope="col">Followers</th><th scope="col">Notes</th></tr></thead>
+        <tbody id="creator-rows"></tbody>
+      </table>
+    </div>
+  </div></details></section>
+
+  <section class="nf" id="nf-sec">
+    <details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>Not Found Yet</h2><span class="cv6-n">7 Items</span></summary><div class="cv6-b">
+    <ul id="nf-list"></ul>
+  </div></details></section>
+
+  <footer class="foot">
+    <p id="sources"></p>
+    <ul class="legend" aria-label="Evidence Grade Legend">
+      <li><span class="grade g-A">A</span> Confirmed on official site</li>
+      <li><span class="grade g-B">B</span> Credible media or award</li>
+      <li><span class="grade g-C">C</span> Unconfirmed</li>
+    </ul>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var data;
+  try{ data = JSON.parse(document.getElementById('agency-data').textContent); }
+  catch(e){ document.getElementById('app').textContent = 'Failed to load agency data'; return; }
+
+  var TYPE = {network:'Network', independent:'Independent', platform:'Platform', integrator:'Integrator'};
+  var FIT  = {pilot:'Best for Pilot', scale:'Best for Scale', both:'Pilot & Scale'};
+  var FITF = [['all','All'],['pilot','Pilot'],['scale','Scale']];
+  var state = {cat:'all', fit:'all', q:''};
+  var KEY = 'agency-shortlist-filter';
+
+  try{
+    var saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if(saved){
+      if(saved.cat === 'all' || data.categories.some(function(c){return c.id===saved.cat;})) state.cat = saved.cat;
+      if(['all','pilot','scale'].indexOf(saved.fit) > -1) state.fit = saved.fit;
+    }
+  }catch(e){}
+  function persist(){ try{ localStorage.setItem(KEY, JSON.stringify({cat:state.cat, fit:state.fit})); }catch(e){} }
+
+  function el(tag, attrs, kids){
+    var n = document.createElement(tag);
+    if(attrs){ for(var k in attrs){
+      if(k==='text') n.textContent = attrs[k];
+      else if(k==='class') n.className = attrs[k];
+      else n.setAttribute(k, attrs[k]);
+    }}
+    (kids||[]).forEach(function(c){ if(c) n.appendChild(c); });
+    return n;
+  }
+  function safeUrl(u){ return (typeof u==='string' && /^https?:\/\//i.test(u)) ? u : null; }
+  function link(url, text){
+    var h = safeUrl(url);
+    if(!h) return document.createTextNode(text);
+    return el('a', {href:h, target:'_blank', rel:'noopener', text:text});
+  }
+  function fmt(n){ return n.toLocaleString('en-US'); }
+
+  document.getElementById('updated').textContent = data.updated || '';
+
+  // tiles
+  var tiles = document.getElementById('tiles');
+  data.categories.forEach(function(c){
+    var n = data.agencies.filter(function(a){return a.cat===c.id;}).length;
+    tiles.appendChild(el('div',{class:'tile'},[el('b',{text:String(n)}), el('span',{text:c.label})]));
+  });
+
+  // segmented controls
+  function seg(container, items, key){
+    container.textContent = '';
+    items.forEach(function(it){
+      var b = el('button',{type:'button','aria-pressed': String(state[key]===it[0]), text:it[1]});
+      b.addEventListener('click', function(){
+        state[key] = it[0]; persist(); syncSeg(); render();
+      });
+      b.dataset.v = it[0];
+      container.appendChild(b);
+    });
+  }
+  var catItems = [['all','All']].concat(data.categories.map(function(c){return [c.id,c.label];}));
+  var segCat = document.getElementById('seg-cat'), segFit = document.getElementById('seg-fit');
+  function syncSeg(){
+    [[segCat,'cat'],[segFit,'fit']].forEach(function(p){
+      Array.prototype.forEach.call(p[0].children, function(b){
+        b.setAttribute('aria-pressed', String(state[p[1]]===b.dataset.v));
+      });
+    });
+  }
+  seg(segCat, catItems, 'cat');
+  seg(segFit, FITF, 'fit');
+
+  var q = document.getElementById('q');
+  q.addEventListener('input', function(){ state.q = q.value.trim().toLowerCase(); render(); });
+  document.getElementById('reset').addEventListener('click', function(){
+    state = {cat:'all', fit:'all', q:''}; q.value=''; persist(); syncSeg(); render();
+  });
+
+  function match(a){
+    if(state.cat!=='all' && a.cat!==state.cat) return false;
+    if(state.fit!=='all' && !(a.fit===state.fit || a.fit==='both')) return false;
+    if(state.q){
+      var hay = (a.name+' '+(a.strengths||[]).join(' ')).toLowerCase();
+      if(hay.indexOf(state.q) === -1) return false;
+    }
+    return true;
+  }
+
+  function card(a){
+    var pills = el('div',{class:'pills'},[
+      el('span',{class:'pill',text:TYPE[a.type]||a.type}),
+      el('span',{class:'pill fit',text:FIT[a.fit]||a.fit}),
+      a.link_ok===false ? el('span',{class:'chip-red',text:'Link unavailable'}) : null
+    ]);
+    var c = el('article',{class:'card'});
+    if(a.img){ var pu=safeUrl(a.url); var im=el('img',{src:a.img,alt:'Website preview: '+a.name,loading:'lazy',decoding:'async'}); c.appendChild(pu?el('a',{class:'pv-ag',href:pu,target:'_blank',rel:'noopener','aria-label':'Open '+a.name+' website'},[im]):el('div',{class:'pv-ag'},[im])); }
+    c.appendChild(el('h3',null,[link(a.url,a.name)]));
+    c.appendChild(pills);
+    if(a.strengths && a.strengths.length){
+      var ul = el('ul',{class:'str'});
+      a.strengths.forEach(function(s){ ul.appendChild(el('li',{text:s})); });
+      c.appendChild(ul);
+    }
+    if(a.cases && a.cases.length){
+      c.appendChild(el('p',{class:'sub',text:'Case Studies & Sources'}));
+      var cs = el('ul',{class:'cases'});
+      a.cases.forEach(function(k){
+        var g = (k.grade||'C').toUpperCase();
+        cs.appendChild(el('li',null,[
+          el('span',{class:'grade g-'+g,'aria-label':'Evidence Grade '+g,text:g}),
+          el('span',null,[link(k.url,k.text)])
+        ]));
+      });
+      c.appendChild(cs);
+    }
+    c.appendChild(el('p',{class:'price'},[el('span',{text:'Pricing: '}), document.createTextNode(a.pricing||'Undisclosed')]));
+    if(a.note) c.appendChild(el('p',{class:'note',text:a.note}));
+    return c;
+  }
+
+  var results = document.getElementById('results');
+  function render(){
+    results.textContent = '';
+    var total = 0;
+    data.categories.forEach(function(cat){
+      var list = data.agencies.filter(function(a){return a.cat===cat.id && match(a);});
+      if(!list.length) return;
+      total += list.length;
+      var sec = el('section',{class:'group'});
+      sec.appendChild(el('header',null,[el('h2',{text:cat.label}), el('p',{text:cat.blurb||''})]));
+      var grid = el('div',{class:'cards'});
+      list.forEach(function(a){ grid.appendChild(card(a)); });
+      sec.appendChild(grid);
+      results.appendChild(sec);
+    });
+    document.getElementById('count').textContent = 'Showing ' + fmt(total) + ' of ' + fmt(data.agencies.length) + ' agencies';
+    document.getElementById('empty').hidden = total > 0;
+  }
+
+  // creators
+  var rows = document.getElementById('creator-rows');
+  var cr = data.creators || [];
+  cr.forEach(function(c){
+    var tr = el('tr',null,[
+      el('td',null,[c.img?el('img',{class:'pv-cr',src:c.img,alt:'',loading:'lazy'}):null,link(c.url,c.name)]),
+      el('td',{text:c.platform||''}),
+      el('td',{class:'num',text:c.followers||'-'}),
+      el('td',{text:c.note||''})
+    ]);
+    rows.appendChild(tr);
+  });
+  if(!cr.length) document.getElementById('creators-sec').hidden = true;
+
+  // brand map + dealer packages
+  function ev(items){
+    var td = el('td');
+    (items||[]).forEach(function(s,i){
+      if(i) td.appendChild(document.createTextNode(' '));
+      var w = el('span',{style:'display:inline-flex;gap:6px;align-items:center;margin:0 6px 4px 0'});
+      w.appendChild(el('span',{class:'grade g-'+(s.grade||'C'),text:s.grade||'C'}));
+      w.appendChild(link(s.url,s.label||'Source'));
+      td.appendChild(w);
+    });
+    if(!(items||[]).length) td.textContent='-';
+    return td;
+  }
+  var bm = data.brand_map || [];
+  bm.forEach(function(b){
+    document.getElementById('brand-rows').appendChild(el('tr',null,[
+      el('td',null,[el('strong',{text:b.brand||''})]),
+      el('td',{text:b.importer||'-'}),
+      el('td',{text:b.agencies||'Not found'}),
+      el('td',{text:b.dealer||'-'}),
+      ev(b.sources)
+    ]));
+  });
+  if(bm.length){ document.getElementById('brands-sec').hidden=false; if(data.brand_intro) document.getElementById('brands-intro').textContent=data.brand_intro; }
+  var pk = data.dealer_packages || [];
+  pk.forEach(function(p){
+    document.getElementById('pkg-rows').appendChild(el('tr',null,[
+      el('td',null,[el('strong',{text:p.name||''})]),
+      el('td',{text:p.kind||''}),
+      el('td',{text:p.service||''}),
+      el('td',{text:p.price||'Undisclosed'}),
+      ev(p.sources)
+    ]));
+  });
+  if(pk.length){ document.getElementById('pkg-sec').hidden=false; if(data.pkg_intro) document.getElementById('pkg-intro').textContent=data.pkg_intro; }
+
+  // not found
+  var nf = data.not_found || [];
+  var nfl = document.getElementById('nf-list');
+  nf.forEach(function(t){ nfl.appendChild(el('li',{text:t})); });
+  if(!nf.length) document.getElementById('nf-sec').hidden = true;
+
+  document.getElementById('sources').textContent = data.sources_note || '';
+  render();
+})();
+</script>
+<script id="cv6-js">
+(function(){
+var D='details[data-cv6]';
+function idOf(h){if(!h||h.length<2)return null;try{return decodeURIComponent(h.slice(1))}catch(e){return h.slice(1)}}
+function reveal(t){if(!t)return false;var hit=false,d=t.parentElement;
+ for(;d;d=d.parentElement){if(d.tagName==='DETAILS'&&d.hasAttribute('data-cv6')&&!d.open){d.open=true;hit=true}}
+ var own=null;try{own=t.querySelector(':scope>'+D)}catch(e){}
+ if(own&&!own.open){own.open=true;hit=true}
+ if(t.matches&&t.matches(D)&&!t.open){t.open=true;hit=true}
+ return hit}
+function go(h,scroll){var id=idOf(h);if(!id)return;var t=document.getElementById(id);if(!t)return;
+ if(reveal(t)||scroll){requestAnimationFrame(function(){t.scrollIntoView({block:'start'})})}}
+if(location.hash){var id0=idOf(location.hash),t0=id0&&document.getElementById(id0);
+ if(t0&&reveal(t0)){window.addEventListener('load',function(){var r=t0.getBoundingClientRect();if(r.top<-4||r.top>innerHeight*0.6)t0.scrollIntoView({block:'start',behavior:'instant'})})}}
+window.addEventListener('hashchange',function(){go(location.hash,false)});
+document.addEventListener('click',function(e){
+ var b=e.target.closest&&e.target.closest('[data-cv6-act]');
+ if(b){var o=b.getAttribute('data-cv6-act')==='open';[].forEach.call(document.querySelectorAll(D),function(d){d.open=o});return}
+ var a=e.target.closest&&e.target.closest('a[href*="#"]');if(!a)return;
+ var u;try{u=new URL(a.getAttribute('href'),location.href)}catch(x){return}
+ if(u.origin!==location.origin||u.pathname!==location.pathname||!u.hash)return;
+ var id=idOf(u.hash),t=id&&document.getElementById(id);if(t)reveal(t)},true);
+window.addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll(D),function(d){d.open=true})});
+})();
+</script><!--v8:pjs--><script id="v8-print">(function(){addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll('details:not([open])'),function(d){if(!d.closest('#evnav')){d.setAttribute('open','');d.setAttribute('data-v8p','1')}})});addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details[data-v8p]'),function(d){d.removeAttribute('open');d.removeAttribute('data-v8p')})});function tap(){[].forEach.call(document.querySelectorAll('a,button'),function(a){if(a.closest('#evnav,#frame,.v8bar'))return;var r=a.getBoundingClientRect();if(!r.width||r.height>=30)return;var cs=getComputedStyle(a);if(cs.display==='inline'){a.style.paddingBlock='6px';}else{a.style.minHeight='32px';if(cs.display==='block'||cs.display==='inline-block'){a.style.display=cs.display==='block'?'flex':'inline-flex';a.style.alignItems='center';}}})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',tap);else tap();})();</script><!--/v8:pjs--><!--v8:ix--><script id="v8-ixjs">
+(function(){
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches, D=document;
+function sk(el){return el.closest('#evnav,.v8bar,#frame,script,style,svg,table,#ixsec,noscript')}
+/* ---------- tables ---------- */
+var NUM=/^[−\-+]?\s?[฿$]?\s?\d[\d,]*(\.\d+)?\s?(%|฿|THB|K|M|B|units?|shops?|dealers?|x)?$/i;
+function num(t){t=t.replace(/[\s,฿$%]|THB|units?|shops?|dealers?|x|K|M|B/gi,'').replace('−','-');var v=parseFloat(t);return isNaN(v)?null:v}
+var CH={'A':'A','B':'B','C':'C','High':'C','Medium':'B','Mid':'B','Base':'B','Low':'A','Good':'A','Poor':'C','Bad':'C','Pass':'A','Watch':'B','Fail':'C'};
+var used={};
+[].forEach.call(D.querySelectorAll('table'),function(t){
+ if(t.closest('#frame,.sl'))return; t.classList.add('ixt');
+ var rows=[].slice.call(t.rows); if(!rows.length)return;
+ if(!t.tHead&&rows[0].querySelector('th'))rows[0].classList.add('ixhead');
+ var head=t.tHead?t.tHead.rows[0]:(rows[0].querySelector('th')?rows[0]:null);
+ var body=rows.filter(function(r){return r!==head&&!(t.tHead&&t.tHead.contains(r))});
+ var ncol=Math.max.apply(null,rows.map(function(r){return r.cells.length}));
+ if(ncol>=4)t.classList.add('ixwide');
+ for(var c=0;c<ncol;c++){
+  var cells=body.map(function(r){return r.cells[c]}).filter(Boolean);
+  var nums=cells.filter(function(td){return NUM.test(td.textContent.trim())});
+  if(cells.length&&nums.length>=Math.max(2,cells.length*0.6)){
+   var vals=nums.map(function(td){return num(td.textContent.trim())});
+   var hasNeg=vals.some(function(v){return v<0}), mx=Math.max.apply(null,vals.map(Math.abs));
+   var h=head&&head.cells[c]?head.cells[c].textContent:'';
+   if(head&&head.cells[c])head.cells[c].classList.add('ixn');
+   nums.forEach(function(td,i){td.classList.add('ixn');var v=vals[i];
+    if(v<0)td.classList.add('ixneg');else if(hasNeg&&/profit|net|cash|operating/i.test(h)&&v>0)td.classList.add('ixpos');
+    if(!hasNeg&&mx>0&&nums.length>=3&&!/year|quarter|no\.|#|rank/i.test(h)){td.classList.add('ixbarc');td.style.setProperty('--w',Math.max(4,Math.round(Math.abs(v)/mx*100))+'%')}
+   });
+  } else if(cells.length>=3){
+   var map=cells.map(function(td){var x=td.textContent.trim();return CH[x]?x:null});
+   if(map.filter(Boolean).length>=cells.length*0.6){
+    cells.forEach(function(td,i){var x=map[i];if(!x||td.querySelector('.ixchip'))return;td.innerHTML='<span class="ixchip '+CH[x]+'">'+td.innerHTML+'</span>'});
+    var keys={};map.forEach(function(x){if(x)keys[x]=CH[x]});
+    var leg=D.createElement('div');leg.className='ixleg';leg.setAttribute('aria-hidden','true');
+    leg.innerHTML='Color = Level: '+Object.keys(keys).map(function(k){return '<span class="ixchip '+keys[k]+'">'+k+'</span>'}).join('');
+    var host=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t; if(!host.previousElementSibling||!host.previousElementSibling.classList.contains('ixleg'))host.parentNode.insertBefore(leg,host);
+   }
+  }
+ }
+ body.forEach(function(r){var f=(r.cells[0]&&r.cells[0].textContent||'').trim();if(/^(Total|All|Base|Mid|Ours|We\b|Recommended)/i.test(f)||/Recommended|★/i.test(f))r.classList.add('ixhl')});
+ /* filter chips: first categorical text column with 2–6 values, table ≥8 rows, page has no own filter */
+ if(body.length>=8&&!D.querySelector('main select,main input[type=search],[data-f]')){
+  for(var c2=0;c2<ncol;c2++){var hh=head&&head.cells[c2]?head.cells[c2].textContent.trim():'';
+   if(!/grade|level|region|country|group|category|type|status|stance|origin/i.test(hh))continue;
+   var vs={};body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();if(x&&x.length<=24)vs[x]=(vs[x]||0)+1});
+   var ks=Object.keys(vs);if(ks.length<2||ks.length>6)continue;
+   var bar=D.createElement('div');bar.className='ixflt';bar.setAttribute('role','group');bar.setAttribute('aria-label','Filter by '+hh);
+   ['All'].concat(ks).forEach(function(k,i){var b=D.createElement('button');b.type='button';b.textContent=k+(i?' · '+vs[k]:'');b.setAttribute('aria-pressed',i?'false':'true');
+    b.onclick=function(){[].forEach.call(bar.children,function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+     body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();r.hidden=!(i===0||x===k)})};bar.appendChild(b)});
+   var hst=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t;hst.parentNode.insertBefore(bar,hst);break;}
+ }
+});
+/* ---------- counters ---------- */
+var TOK=/\d[\d,]*(\.\d+)?/g, cs=[];
+var SC=D.querySelector('main')?'main *, header *, .hero *':'body *';[].forEach.call(D.querySelectorAll(SC),function(el){
+ if(el.children.length||sk(el)||/^H[1-4]$/.test(el.tagName)||el.closest('h1,h2,h3,h4,a,button,summary'))return; var t=el.textContent.trim(); var kp=el.closest('.stats,.st,.kpi,.kpis,.kp,.stat,.rs-kpi,.score,.rk,.big,.num'); var fs=parseFloat(getComputedStyle(el).fontSize); if(!t||t.length>26||!(kp?/\d/:/\d\d|\d,\d/).test(t))return;
+ if(kp?fs<16:fs<22)return; if(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/i.test(t))return;
+ if(/^(25|20)\d\d$/.test(t)||/[A-Za-z]\d/.test(t)||/^0\d+$/.test(t))return;
+ el.setAttribute('data-ixfinal',el.textContent);cs.push(el)});
+function fmt(s,p){var dec=(s.split('.')[1]||'').length,v=parseFloat(s.replace(/,/g,''))*p;var o=v.toFixed(dec);if(s.indexOf(',')>-1){var a=o.split('.');a[0]=a[0].replace(/\B(?=(\d{3})+(?!\d))/g,',');o=a.join('.')}return o}
+function run(el){var fin=el.getAttribute('data-ixfinal');if(RM){el.textContent=fin;return}var t0=null,dur=1100;
+ function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=p<1?fin.replace(TOK,function(m){return fmt(m,e)}):fin;if(p<1)requestAnimationFrame(f);else el.setAttribute('data-ixdone','1')}
+ requestAnimationFrame(f)}
+/* ---------- charts & bars ---------- */
+var figs=[].slice.call(D.querySelectorAll('.v8c, .v8fig svg')).filter(function(x){return !x.closest('#frame')});
+var bars=[].slice.call(D.querySelectorAll('[class*=bar][style*="width"]')).filter(function(x){return !x.closest('#frame,#evnav,#ixsec')&&/width:\s*\d/.test(x.getAttribute('style'))});
+if(!RM){figs.forEach(function(f){f.classList.add('ixgrow','ixpre');[].forEach.call(f.querySelectorAll('rect'),function(r){var w=+r.getAttribute('width'),h=+r.getAttribute('height');if(Math.max(w,h)>20&&!r.classList.contains('sf'))r.setAttribute('data-o',w>h?'h':'v')})});bars.forEach(function(b){b.classList.add('ixgoW');b.classList.add('ixpreW')})}
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var x=e.target;io.unobserve(x);
+ if(x.hasAttribute('data-ixfinal'))run(x);else if(x.classList.contains('ixpre')){x.classList.remove('ixpre');x.classList.add('ixgo')}else if(x.classList.contains('ixpreW'))x.classList.remove('ixpreW')})},{threshold:.2}):null;
+cs.concat(figs,bars).forEach(function(x){io?io.observe(x):(x.classList&&x.classList.remove('ixpre','ixpreW'))});
+function finish(){cs.forEach(function(el){el.textContent=el.getAttribute('data-ixfinal')});figs.forEach(function(f){f.classList.remove('ixpre')});bars.forEach(function(b){b.classList.remove('ixpreW')})}
+addEventListener('beforeprint',finish); window.ixFinish=finish;
+/* ---------- section nav + progress ---------- */
+var MS=D.querySelectorAll('main').length===1?D.querySelector('main'):D.body;var hs=[].slice.call(MS.querySelectorAll('h2')).filter(function(h){return !sk(h)&&h.textContent.trim()&&(h.offsetParent!==null||h.closest('details'))});
+if(hs.length>=3&&D.documentElement.scrollHeight>innerHeight*1.6){
+ var nav=D.createElement('nav');nav.id='ixsec';nav.setAttribute('aria-label','On this page');var inn=D.createElement('div');inn.className='ixi';
+ var pr=D.createElement('div');pr.id='ixprog';pr.setAttribute('aria-hidden','true');
+ hs.forEach(function(h,i){if(!h.id)h.id='ixh'+i;h.style.scrollMarginTop='64px';var a=D.createElement('a');a.href='#'+h.id;a.onclick=function(){var d=h.closest('details');if(d&&!d.open)d.open=true};var full=h.textContent.trim().replace(/\s+/g,' ').replace(/^\d+\s*·\s*/,'');a.title=full;var lab=full;if(full.length>34){var cut=full.split(/\s(?:[·(→—–-])\s?|\s\(|:\s/)[0].trim();if(cut.length>=6&&cut.length<=30)lab=cut;else{lab='';try{var sg=new Intl.Segmenter('th',{granularity:'word'});for(var w of sg.segment(full)){if((lab+w.segment).length>28)break;lab+=w.segment}}catch(e){lab=full.slice(0,28)}lab=lab.replace(/[\s·:(]+$/,'')}}a.textContent=lab;inn.appendChild(a)});
+ nav.appendChild(inn);nav.appendChild(pr);setTimeout(function(){if(inn.offsetHeight>100)inn.classList.add('ixsc')},0);var m=D.querySelector('main');if(m)m.parentNode.insertBefore(nav,m);else{var bb=D.querySelector('.v8bar')||D.getElementById('evnav');bb.parentNode.insertBefore(nav,bb.nextSibling)}
+ var as=[].slice.call(inn.children);
+ function upd(){var y=scrollY+90,cur=0;hs.forEach(function(h,i){var r=(h.offsetParent?h:h.closest('details')).getBoundingClientRect();if(r.top+scrollY<=y)cur=i});as.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  var mxs=D.documentElement.scrollHeight-innerHeight;pr.style.width=(mxs>0?Math.min(100,scrollY/mxs*100):0)+'%'}
+ addEventListener('scroll',upd,{passive:true});upd();
+}
+})();
+</script><!--/v8:ix--></body></html>

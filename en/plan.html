@@ -1,0 +1,1334 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style id="evnav-css">
+#evnav{position:relative;z-index:50;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;max-width:100%}
+#evnav .evi{display:flex;align-items:center;gap:10px;max-width:1180px;margin:0 auto;padding:8px 16px;overflow-x:auto;scrollbar-width:none}
+#evnav .evi::-webkit-scrollbar{display:none}
+#evnav a{flex:none;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.2;padding:8px 12px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+#evnav a:hover{color:#fff;border-color:#2F8CFF}
+#evnav a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}
+#evnav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px}
+#evnav a.evb b{color:#B8F23A}
+#evnav a:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}
+</style><style id="cv6-css">
+details[data-cv6]{min-width:0}
+details[data-cv6]>summary.cv6-s{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;padding:6px 0;min-height:44px;-webkit-tap-highlight-color:transparent;border-radius:10px}
+details[data-cv6]>summary.cv6-s::-webkit-details-marker{display:none}
+details[data-cv6]>summary.cv6-s::marker{content:""}
+details[data-cv6]>summary.cv6-s>:first-child{flex:1 1 auto;min-width:0;margin:0!important}
+details[data-cv6]>summary.cv6-s>.cv6-t{font-weight:600;font-size:1.05em;line-height:1.35;color:var(--ink)}
+details[data-cv6]>summary.cv6-s .cv6-n{flex:none;font-size:13px;line-height:1;padding:6px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--panel,var(--surface,transparent));white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:500;letter-spacing:0;text-transform:none;transition:border-color .15s,color .15s}
+details[data-cv6]>summary.cv6-s::after{content:"";flex:none;width:8px;height:8px;margin:0 8px 4px 4px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s ease}
+details[data-cv6][open]>summary.cv6-s::after{transform:rotate(225deg);margin-bottom:-4px}
+details[data-cv6]>summary.cv6-s:hover .cv6-n{border-color:var(--muted);color:var(--ink)}
+details[data-cv6]>summary.cv6-s:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+details[data-cv6][open]>summary.cv6-s{margin-bottom:12px}
+details[data-cv6]:not([open])>summary.cv6-s>:first-child p:not(.eyebrow):not(.grp){display:none}
+details[data-cv6]>.cv6-b{min-width:0}
+details[data-cv6="card"]>summary.cv6-s{min-height:0;padding:2px 0}
+details[data-cv6="card"][open]>summary.cv6-s{margin-bottom:8px}
+details[data-cv6="card"]>.cv6-b{display:grid;gap:8px}
+details[data-cv6="sub"]{margin-top:18px}
+details[data-cv6="grp"]{margin:40px 0 0}
+details[data-cv6="grp"][open]>summary.cv6-s{margin-bottom:16px}
+details[data-cv6="list"]{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 0}
+details[data-cv6="list"][open]{padding-bottom:12px}
+.cv6-bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin:12px 0 0}
+.cv6-btn{font:inherit;font-size:14px;line-height:1.2;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel,var(--surface,transparent));color:var(--ink);cursor:pointer}
+.cv6-btn:hover{border-color:var(--muted)}
+.cv6-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){details[data-cv6]>summary.cv6-s::after{transition:none}}
+
+.ask>details[data-cv6]>summary>div,.ask>details[data-cv6]>.cv6-b>div{background:var(--surface);border-radius:var(--r);padding:18px 20px;min-width:0;box-shadow:var(--shadow)}
+.side>details[data-cv6]>summary>div,.side>details[data-cv6]>.cv6-b>div{background:var(--surface);border-radius:14px;padding:14px 16px}
+.side>details[data-cv6]>summary>.risk,.side>details[data-cv6]>.cv6-b>.risk{background:var(--warn-soft);font-size:.9rem}
+</style><!--ux6--><style id="ux6-head">#evnav.ux6nav{position:relative;z-index:1000;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;max-width:100%}#evnav.ux6nav .ux6-in{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;max-width:1180px;margin:0 auto;padding:6px 16px;overflow:visible}#evnav.ux6nav a{flex:none;display:flex;align-items:center;min-height:40px;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.25;padding:8px 12px;border-radius:10px;white-space:nowrap;border:1px solid transparent;background:none}#evnav.ux6nav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px;gap:6px}#evnav.ux6nav a.evb b{color:#B8F23A}#evnav.ux6nav .ux6-gs{display:flex;flex-wrap:wrap;gap:6px}#evnav.ux6nav details{position:relative}#evnav.ux6nav summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid #24303C;color:#C9D4DF;font-size:14px;line-height:1.25;white-space:nowrap;user-select:none}#evnav.ux6nav summary::-webkit-details-marker{display:none}#evnav.ux6nav summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}#evnav.ux6nav details[open]>summary::after{transform:translateY(2px) rotate(-135deg)}#evnav.ux6nav summary:hover,#evnav.ux6nav details[open]>summary{color:#fff;border-color:#2F8CFF}#evnav.ux6nav .cur>summary{background:#B8F23A;border-color:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav a:focus-visible,#evnav.ux6nav summary:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}#evnav.ux6nav .ux6-p{position:absolute;top:calc(100% + 6px);left:0;min-width:230px;display:grid;gap:2px;padding:6px;background:#141B23;border:1px solid #2F8CFF;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.38);z-index:1001}#evnav.ux6nav .ux6-g:last-child .ux6-p{left:auto;right:0}#evnav.ux6nav .ux6-p a{border-radius:8px;padding:10px 12px}#evnav.ux6nav .ux6-p a:hover{background:#1F2A36;color:#fff}#evnav.ux6nav .ux6-p a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav .ux6-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}@media (max-width:640px){#evnav.ux6nav .ux6-in{padding:6px 12px;gap:4px}#evnav.ux6nav .ux6-gs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:4px;padding-bottom:4px}#evnav.ux6nav details{position:static;min-width:0}#evnav.ux6nav summary{justify-content:center;text-align:center;white-space:normal;border-radius:10px;font-size:12.5px;line-height:1.2;padding:6px 4px;min-height:44px;height:100%}#evnav.ux6nav summary::after{display:none}#evnav.ux6nav .ux6-p,#evnav.ux6nav .ux6-g:last-child .ux6-p{top:auto;left:12px;right:12px;min-width:0;margin-top:6px}}</style><!--/ux6--><!--v8:css--><style id="v8-css">
+.v8c{--c1:#1F6FE0;--c2:#3F7A00;--c3:#C2410C;--c4:#6D28D9;--neg:#B42318;--tx:#0B0F14;--mu:#4B5866;--ln:#D3DBE3;--bgc:#FFFFFF;--soft:#EEF3F8;
+ font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;display:block}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}}
+:root[data-theme="dark"] .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}
+.v8c .t{fill:var(--tx)} .v8c .m{fill:var(--mu)} .v8c .g{stroke:var(--ln);stroke-width:1}
+.v8c .b1{fill:var(--c1)} .v8c .b2{fill:var(--c2)} .v8c .b3{fill:var(--c3)} .v8c .b4{fill:var(--c4)} .v8c .bn{fill:var(--neg)}
+.v8c .s1{stroke:var(--c1)} .v8c .s2{stroke:var(--c2)} .v8c .s3{stroke:var(--c3)}
+.v8c .bg{fill:var(--bgc)} .v8c .sf{fill:var(--soft)}
+.v8c text{font-size:13px} .v8c .sm{font-size:12px} .v8c .lg{font-size:16px;font-weight:600} .v8c .xl{font-size:20px;font-weight:600}
+.v8fig{min-width:0;max-width:100%;box-sizing:border-box;margin:20px 0;padding:16px;border:1px solid var(--v8ln,#D3DBE3);border-radius:14px;background:var(--v8bg,#fff);color:var(--v8tx,#0B0F14)}
+.v8dark .v8fig{--v8ln:#D3DBE3;--v8bg:#fff;--v8tx:#0B0F14}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}}
+:root[data-theme="dark"] .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}
+.v8fig h3{font-family:Mitr,sans-serif;font-weight:500;font-size:18px;line-height:1.35;margin:0 0 4px}
+.v8fig .v8sub{margin:0 0 10px;font-size:14px;opacity:.85}
+.v8fig figcaption{font-size:13px;line-height:1.55;margin-top:8px;opacity:.85}
+.v8fig .v8tag{display:inline-block;font-size:12px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-right:6px}
+.v8scroll{max-width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.v8scroll svg{width:100%;height:auto}
+
+.v8bar{background:#FFF4D6;color:#3D2E00;border-bottom:1px solid #E7C66B;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;font-size:13px;line-height:1.4}
+.v8bar .v8bi{max-width:1180px;margin:0 auto;padding:2px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px}
+.v8bar b{font-weight:600;color:#7A1F00}
+.v8bar i{font-style:normal;background:#fff;border:1px dashed #C9A24A;border-radius:6px;padding:0 6px}
+.v8bar a{color:#3D2E00;display:inline-flex;align-items:center;min-height:30px;text-decoration:underline}
+.v8priv{max-width:1180px;margin:14px auto 0;padding:12px 16px;border-radius:12px;border:1px solid #E7A23B;background:#FFF8EC;color:#4A2C00;font-size:14px;line-height:1.6}
+.v8priv b{color:#8A3B00}
+.v8ai{position:absolute;right:10px;bottom:10px;line-height:1.3;font-size:12px;background:rgba(6,9,12,.72);color:#fff;border-radius:999px;padding:3px 10px;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif}
+figure[data-img6]{position:relative}
+.v8wrap{max-width:1180px;min-width:0;width:100%;box-sizing:border-box;margin:0 auto;padding:0 16px}
+@media screen{p a:not([class]),li a:not([class]),td a:not([class]),dd a:not([class]),span a:not([class]),small a:not([class]),figcaption a,.source a,.src a,label a:not([class]),h3 a:not([class]),h4 a:not([class]),div.note a:not([class]){padding-block:4px}
+ a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:28px}
+ .vdots button{position:relative;width:22px;height:28px;min-height:28px;background:none!important;outline:0!important;border:0!important}
+ .vdots button::before{content:"";position:absolute;left:5px;top:8px;width:12px;height:12px;border-radius:50%;background:#9FB0C0}
+ .vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}
+@page{size:A4;margin:12mm 12mm 16mm}
+@media print{
+ #evnav,.ux6nav,.vbar,.vdots,.vhint,.vnote,#prev,#next,.v8noprint,.cs-tools,.filters{display:none!important}
+ html,body{background:#fff!important;color:#111!important}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none!important;animation:none!important;transition:none!important}
+ .v8bar{position:fixed;left:0;right:0;bottom:0;background:#fff!important;border:0;border-top:1px solid #999;color:#333;font-size:8.5pt}
+ .v8bar a{min-height:0}
+ body{padding-bottom:8mm}
+ details::details-content{content-visibility:visible!important;display:block!important;height:auto!important}
+ main > section + section,.wrap > section + section,body > section + section,main > .sec + .sec{break-before:page}
+ h1,h2,h3{break-after:avoid}
+ tr,figure,.v8fig,.card,.box,.st,.kp{break-inside:avoid}
+ .v8scroll{overflow:visible!important}.v8scroll svg{min-width:0!important;max-width:100%!important;width:100%!important}
+ table{font-size:9.5pt}
+ .tw,.tablewrap,div.tbl{overflow:visible!important}
+ a{color:inherit!important}
+ img{max-width:100%!important}
+ .v8sum .v8grid{grid-template-columns:1fr!important}
+}
+</style><!--/v8:css--><!--v8:ixcss--><style id="v8-ix">
+:root{--ixh:#E3ECF6;--ixz:#F6F9FC;--ixbar:rgba(47,140,255,.16);--ixneg:#B3261E;--ixpos:#2E6B00;--ixhl:#FFF6D6;--ixhlb:#E0A800;
+--ixA:#DDF5C4;--ixAt:#1F4D00;--ixB:#FFEFC2;--ixBt:#6B4A00;--ixC:#FFE0DC;--ixCt:#8A1C12;--ixN:#E8EDF2;--ixNt:#26323D}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}}
+:root[data-theme="dark"]{--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}
+body:not(.deckpg) table.ixt{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums}
+body:not(.deckpg) table.ixt thead th,body:not(.deckpg) table.ixt tr.ixhead>*{background:var(--ixh)!important;color:var(--ink,#0B0F14);font-weight:600;position:sticky;top:0;z-index:2;text-align:left;padding:10px 12px;border-bottom:2px solid var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt td{padding:10px 12px;border-bottom:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);vertical-align:top}
+body:not(.deckpg) table.ixt tbody tr:nth-child(even) td{background:var(--ixz)}
+body:not(.deckpg) table.ixt td.ixn,body:not(.deckpg) table.ixt th.ixn{text-align:right;white-space:nowrap}
+body:not(.deckpg) table.ixt td.ixneg{color:var(--ixneg);font-weight:600}
+body:not(.deckpg) table.ixt td.ixpos{color:var(--ixpos);font-weight:600}
+body:not(.deckpg) table.ixt td.ixbarc{background-image:linear-gradient(90deg,var(--ixbar) var(--w),transparent var(--w))!important;background-repeat:no-repeat}
+body:not(.deckpg) table.ixt tr.ixhl td{background:var(--ixhl)!important;font-weight:600}
+body:not(.deckpg) table.ixt tr.ixhl td:first-child{box-shadow:inset 4px 0 0 var(--ixhlb)}
+body:not(.deckpg) table.ixt tbody tr:hover td{filter:brightness(.97)}
+@media (max-width:760px){body:not(.deckpg) table.ixt.ixwide td:first-child,body:not(.deckpg) table.ixt.ixwide th:first-child{position:sticky;left:0;z-index:1;box-shadow:2px 0 0 var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt.ixwide thead th:first-child{z-index:3}}
+.ixchip{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;line-height:1.5;white-space:nowrap}
+.ixchip.A{background:var(--ixA);color:var(--ixAt)}.ixchip.B{background:var(--ixB);color:var(--ixBt)}.ixchip.C{background:var(--ixC);color:var(--ixCt)}.ixchip.N{background:var(--ixN);color:var(--ixNt)}
+.ixchip.A::before{content:"●"}.ixchip.B::before{content:"◐"}.ixchip.C::before{content:"○"}
+.ixleg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 8px;font-size:13px;color:var(--muted,#4B5866)}
+.ixflt{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.ixflt button{min-height:36px;padding:4px 14px;border-radius:999px;border:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);color:var(--ink,#0B0F14);font:inherit;font-size:14px;cursor:pointer}
+.ixflt button[aria-pressed=true]{background:#0B0F14;color:#B8F23A;border-color:#0B0F14}
+.card,.box,.v8fig,.st,.kpi,.cardx{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:hover,.box:hover,.v8fig:hover,.st:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(11,15,20,.12)}
+.card:active,.box:active{transform:translateY(-1px)}
+main>*,main section,main details,main .pbb{min-width:0}
+.tw{overflow-x:auto;max-width:100%}
+#ixsec{contain:inline-size;min-width:0;max-width:100%;position:sticky;top:0;z-index:900;background:color-mix(in srgb,var(--bg,#F2F5F8) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line,#D3DBE3)}
+#ixsec .ixi{display:flex;gap:6px;overflow-x:auto;max-width:1180px;margin:0 auto;padding:6px 16px;scrollbar-width:none}
+#ixsec .ixi::-webkit-scrollbar{display:none}
+@media (min-width:900px){#ixsec .ixi{flex-wrap:wrap;overflow:visible}}
+@media (min-width:900px){#ixsec .ixi.ixsc{flex-wrap:nowrap;overflow-x:auto;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}}
+@media (max-width:899px){#ixsec .ixi{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+#ixsec a{flex:none;display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border-radius:999px;color:var(--muted,#4B5866);text-decoration:none;font-size:14px;white-space:nowrap;border:1px solid transparent}
+#ixsec a.on{background:#0B0F14;color:#B8F23A}
+#ixsec a:focus-visible{outline:3px solid #2F8CFF;outline-offset:2px}
+#ixprog{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,#2F8CFF,#B8F23A)}
+.ixgrow rect[data-o]{transform-box:fill-box;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.ixgrow rect[data-o=v]{transform-origin:50% 100%}.ixgrow rect[data-o=h]{transform-origin:0 50%}
+.ixpre rect[data-o=v]{transform:scaleY(0)}.ixpre rect[data-o=h]{transform:scaleX(0)}
+.ixpre polyline,.ixpre path.v8l{stroke-dasharray:1600;stroke-dashoffset:1600}
+.ixgo polyline,.ixgo path.v8l{stroke-dashoffset:0;transition:stroke-dashoffset 1.4s ease}
+.ixpreW{width:0!important}
+.ixgoW{transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.ixlead{margin:0 0 18px;border-radius:16px;overflow:hidden;position:relative;background:#0B0F14}
+.ixlead img{display:block;width:100%;height:auto;aspect-ratio:21/8;object-fit:cover}
+@media (max-width:640px){.ixlead img{aspect-ratio:16/10}}
+@media (prefers-reduced-motion:reduce){.card,.box,.v8fig,.st{transition:none}.ixpre rect[data-o]{transform:none}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0}.ixpreW{width:auto!important}}
+@media print{#ixsec,#ixprog,.ixflt{display:none!important}.ixpre rect[data-o]{transform:none!important}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0!important}
+body:not(.deckpg) table.ixt thead th{position:static}tr[hidden]{display:table-row!important}}
+</style><!--/v8:ixcss--><!--uxt--><style>
+body:not(.deckpg) table.ixt td.ixbarc,table td.ixbarc{background-size:100% 6px!important;background-position:0 calc(100% - 3px)!important;background-repeat:no-repeat!important}
+table.rcard-all{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-all thead{display:none}
+table.rcard-all tbody{display:grid;gap:10px}
+table.rcard-all tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px 16px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-all td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-all td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-all td:first-child{grid-column:1/-1;font-size:16px}
+table.rcard-all td:first-child::before{display:none}
+table.rcard-all td:empty,table.rcard-all td[data-e]{display:none}
+.tw:has(>table.rcard-all),.tw:has(>table.rcard-m){overflow:visible!important;border:0!important;background:none!important}
+@media (max-width:760px){
+table.rcard-m{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-m thead{display:none}
+table.rcard-m tbody{display:grid;gap:10px}
+table.rcard-m tr{display:grid;grid-template-columns:1fr;gap:6px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-m td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-m td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-m td:first-child{font-size:16px}
+table.rcard-m td:first-child::before{display:none}
+table.rcard-m td:empty,table.rcard-m td[data-e]{display:none}
+.uxhint{display:block!important}
+}
+table.rdense{font-size:13.5px}
+table.rdense th,table.rdense td{padding:8px 7px!important}
+@media (min-width:761px){table.rdense{min-width:0!important;width:100%!important}}
+.mini svg,.mini svg.v8c{min-width:0!important;max-width:100%!important}.mini a,.mini>*{min-width:0}
+.uxhint{display:none;font-size:12.5px;color:var(--muted,#4B5866);margin:4px 0}
+</style><!--/uxt--><!--ux7:start--><link rel="stylesheet" href="../ux7.css" id="ux7-css"><script src="../ux7.js" defer data-page="plan" id="ux7-js"></script><!--ux7:end--><link rel="stylesheet" href="../assets/fg-brand.css"><script src="../assets/lang-switch.js" defer></script></head><body class="v8dark"><!--ux6--><style id="r22-nw">#evnav i.nw{font-style:normal;font-size:10px;font-weight:700;background:#B8F23A;color:#0B0F14;border-radius:999px;padding:1px 6px;margin-left:4px;vertical-align:1px}.r22note{box-sizing:border-box;max-width:100%;background:#FFF4D6;color:#3B2A00;border-bottom:1px solid #E2C877;font:500 13.5px/1.55 "IBM Plex Sans Thai Looped",system-ui,sans-serif;padding:8px 16px}.r22note>div{max-width:1148px;margin:0 auto}.r22note a{color:#0B4FB3;font-weight:600}.r22note b{font-weight:700}</style><nav id="evnav" class="ux6nav" aria-label="Main Menu"><div class="ux6-in"><a class="evb" href="index.html"><b>⚡</b> EV Dealer Network Plan</a><div class="ux6-gs"><details class="ux6-g cur"><summary>Overview<span class="ux6-sr"> (Current section)</span></summary><div class="ux6-p"><a href="index.html">Home</a><a href="proposal.html">Company Proposal <i class="nw">New</i></a><!--v8:navsum--><a href="summary.html">1-Page Summary (Read First)</a><!--/v8:navsum--><!--v8:navceo--><a href="ceo.html">CEO Checklist</a><!--/v8:navceo--><a href="deck.html">Slides</a><a href="plan.html" aria-current="page">Full Plan</a><!--v8:navsrc--><a href="sources.html">All Sources</a><!--/v8:navsrc--></div></details><details class="ux6-g"><summary>Strategy &amp; Market</summary><div class="ux6-p"><a href="survey-ev.html">EV Market Survey · KRAKEN <i class="nw">New</i></a><a href="marketing.html">Funnel + Marketing Plan</a><a href="agency.html">Agency</a><a href="kol.html">KOL 20</a><a href="product.html">Our Models</a><a href="win2027.html">2027 Market Capture Plan</a></div></details><details class="ux6-g"><summary>Dealer Network</summary><div class="ux6-p"><a href="dealers.html">200 Target Dealers</a><a href="terms.html">Dealer Terms</a><a href="competitors.html">Competitors</a><a href="playbook.html">Competitor Playbook</a></div></details><details class="ux6-g"><summary>Business &amp; Finance</summary><div class="ux6-p"><a href="business.html">Rider Rental + Business Plan</a><a href="finance.html">3-Year Financial Forecast</a><a href="risk.html">Risks</a><a href="ask.html">Approval Request</a></div></details></div><!--v8:navreq--><style id="ux6-req-css">#evnav.ux6nav a.ux6-req{box-sizing:border-box;max-width:100%;background:#2F8CFF;color:#fff;font-weight:600;border:2px solid #B8F23A;border-radius:999px;padding:8px 16px;gap:6px;min-height:40px;box-shadow:0 0 0 3px rgba(184,242,58,.30)}#evnav.ux6nav a.ux6-req:hover{background:#1F6FE0;color:#fff}#evnav.ux6nav a.ux6-req[aria-current=page]{background:#B8F23A;color:#0B0F14;border-color:#2F8CFF;box-shadow:0 0 0 3px rgba(47,140,255,.40)}@media (max-width:640px){#evnav.ux6nav a.ux6-req{width:100%;justify-content:center;white-space:normal;text-align:center;min-height:44px;margin:2px 0 4px}}</style><a class="ux6-req" href="data-request.html">Info Needed from Company</a><!--/v8:navreq--></div></nav><script id="ux6-navjs">(function(){var n=document.getElementById("evnav");if(!n)return;var ds=[].slice.call(n.querySelectorAll("details"));function shut(x){ds.forEach(function(d){if(d!==x)d.open=false})}ds.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)shut(d)})});document.addEventListener("click",function(e){if(!n.contains(e.target))shut(null)});document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;ds.forEach(function(d){if(d.open){d.open=false;d.querySelector("summary").focus()}})});n.addEventListener("focusout",function(e){var t=e.relatedTarget;if(t&&!n.contains(t))shut(null)});})();</script><!--/ux6--><!--v8:bar--><!--/v8:bar--><div style="max-width:1180px;margin:16px auto 0;padding:0 16px"><!--v8:ixlead--><figure class="ixlead"><img src="../img/plan.jpg" alt="Executive viewing a map of Thailand on a large display" width="1600" height="610" decoding="async"></figure><!--/v8:ixlead--></div><title>AI Dealer Engine</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&amp;family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap">
+<style>
+/* Layout: เอกสารผู้ถือหุ้นแบบเป็นมิตร — การ์ดโค้งมน, สีพาสเทลประจำกลุ่ม A–F, ภาพมอไซค์ไฟฟ้าบนหัว, แต่ละระบบ AI มีส่วนย่อยของตัวเอง (ซ้าย = ทำงานยังไง, ขวา = คุณค่า/KPI/ความเสี่ยง) */
+:root{
+  --bg:#F5F7FB; --surface:#FFFFFF; --sunk:#F0F3F8;
+  --ink:#1C2536; --muted:#5D6880; --line:#E3E8F0;
+  --accent:#0E8A8F; --accent-soft:#DDF3F2;
+  --volt:#B76E00; --volt-soft:#FFF1D6;
+  --warn:#C2453B; --warn-soft:#FDE8E5;
+  --good:#23824A; --good-soft:#E1F4E8;
+  --ga:#2F6FD6; --ga-s:#E4EEFD;
+  --gb:#1F8E58; --gb-s:#E0F5EA;
+  --gc:#D2691E; --gc-s:#FDEBDD;
+  --gd:#7A4FC9; --gd-s:#EFE7FC;
+  --ge:#D2417A; --ge-s:#FCE6EF;
+  --gf:#0E8A8F; --gf-s:#DDF3F2;
+  --shadow:0 1px 2px rgba(28,37,54,.05),0 6px 20px rgba(28,37,54,.06);
+  --f-display:"Mitr","IBM Plex Sans Thai Looped",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans Thai Looped","IBM Plex Sans Thai",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --r:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D131C; --surface:#151D29; --sunk:#111823;
+    --ink:#E8EDF4; --muted:#9AA6BA; --line:#243043;
+    --accent:#4CCFD2; --accent-soft:#143537;
+    --volt:#F5BF4F; --volt-soft:#3A2E12;
+    --warn:#F2948A; --warn-soft:#3A1E1C;
+    --good:#74D497; --good-soft:#163122;
+    --ga:#7DA8F2; --ga-s:#18263F;
+    --gb:#6DD29C; --gb-s:#15301F;
+    --gc:#F2A266; --gc-s:#37241A;
+    --gd:#B396EE; --gd-s:#261D3B;
+    --ge:#F08AB2; --ge-s:#3A1C29;
+    --gf:#4CCFD2; --gf-s:#143537;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D131C; --surface:#151D29; --sunk:#111823;
+  --ink:#E8EDF4; --muted:#9AA6BA; --line:#243043;
+  --accent:#4CCFD2; --accent-soft:#143537;
+  --volt:#F5BF4F; --volt-soft:#3A2E12;
+  --warn:#F2948A; --warn-soft:#3A1E1C;
+  --good:#74D497; --good-soft:#163122;
+  --ga:#7DA8F2; --ga-s:#18263F;
+  --gb:#6DD29C; --gb-s:#15301F;
+  --gc:#F2A266; --gc-s:#37241A;
+  --gd:#B396EE; --gd-s:#261D3B;
+  --ge:#F08AB2; --ge-s:#3A1C29;
+  --gf:#4CCFD2; --gf-s:#143537;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15.5px;line-height:1.7;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1120px;margin:0 auto;padding-block:20px 72px}
+h1,h2,h3,h4{font-family:var(--f-display);font-weight:500;line-height:1.35;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.35rem,2.6vw,1.75rem)}
+h3{font-size:1.12rem}
+h4{font-family:var(--f-body);font-size:.8rem;font-weight:600;color:var(--muted);letter-spacing:.02em;margin-bottom:8px}
+p{margin:0}
+ul,ol{margin:0;padding-left:1.15em}
+li+li{margin-top:4px}
+a{color:var(--accent)}
+.eyebrow{display:inline-flex;align-self:flex-start;font-size:.78rem;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:3px 12px;border-radius:999px}
+.muted{color:var(--muted)}
+.block{margin-top:64px}
+.sec-head{display:flex;flex-direction:column;gap:8px;margin-bottom:22px;max-width:72ch}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* sticky nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:10px max(16px,env(safe-area-inset-left,0px))}
+.nav-in{max-width:1120px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav a{flex:none;font-size:.86rem;text-decoration:none;color:var(--ink);padding:6px 14px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow);white-space:nowrap}
+.nav a:hover,.nav a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.nav a b{font-weight:600;color:var(--accent);margin-right:4px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center;padding-top:30px}
+.hero-text{display:flex;flex-direction:column;gap:12px}
+.hero h1{font-size:clamp(2.1rem,5vw,3.3rem);font-weight:600;letter-spacing:-.005em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lede{font-size:1.05rem;color:var(--muted);max-width:58ch}
+.art{background:linear-gradient(160deg,var(--accent-soft),var(--ga-s));border-radius:28px;padding:18px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.art svg{display:block;width:100%;height:auto;max-width:100%}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+.stat{background:var(--surface);border-radius:var(--r);padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--f-display);font-weight:500;font-size:1.6rem;font-variant-numeric:tabular-nums;line-height:1.2;color:var(--accent)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* exec summary */
+.thesis{background:var(--surface);border-radius:22px;padding:22px 24px;font-family:var(--f-display);font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.6;box-shadow:var(--shadow);border-left:6px solid var(--accent)}
+.thesis span{background:var(--volt-soft);padding:0 6px;border-radius:6px}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}
+.pillar{background:var(--surface);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0;box-shadow:var(--shadow)}
+.pillar .k{align-self:flex-start;font-size:.78rem;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:999px}
+.pillar p{font-size:.93rem;color:var(--muted)}
+.pillar .codes{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.fear{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}
+.fear div{background:var(--surface);border-radius:var(--r);padding:16px 18px;min-width:0;box-shadow:var(--shadow);border-top:4px solid var(--warn)}
+.fear b{display:block;font-family:var(--f-display);font-weight:500;font-size:1.02rem;margin-bottom:2px}
+.fear span{font-size:.9rem;color:var(--muted)}
+.ask{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ask > div{background:var(--surface);border-radius:var(--r);padding:18px 20px;min-width:0;box-shadow:var(--shadow)}
+.ask ol li::marker{color:var(--accent);font-weight:600}
+
+/* funnel */
+.charge{background:var(--surface);border-radius:22px;padding:18px;box-shadow:var(--shadow)}
+.cells{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.cell{border-radius:14px;padding:14px 12px;min-height:122px;display:flex;flex-direction:column;gap:6px;position:relative;background:var(--sunk)}
+.cell:nth-child(1){background:var(--ga-s)}.cell:nth-child(2){background:var(--ge-s)}.cell:nth-child(3){background:var(--gf-s)}
+.cell:nth-child(4){background:var(--gb-s)}.cell:nth-child(5){background:var(--gc-s)}.cell:nth-child(6){background:var(--gd-s)}
+.cell .n{font-size:.75rem;font-weight:600;color:var(--muted)}
+.cell .t{font-family:var(--f-display);font-weight:500;font-size:1rem}
+.cell .codes{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto}
+.tag{font-family:var(--f-mono);font-size:.72rem;padding:2px 9px;border-radius:999px;background:var(--surface);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+a.tag:hover,a.tag:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+
+/* stack */
+.stack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.layer{background:var(--surface);border-radius:var(--r);padding:16px 18px;min-width:0;box-shadow:var(--shadow)}
+.layer .num{display:inline-flex;width:32px;height:32px;border-radius:10px;align-items:center;justify-content:center;font-family:var(--f-display);font-weight:500;background:var(--accent-soft);color:var(--accent);margin-bottom:8px}
+.layer p{font-size:.9rem;color:var(--muted)}
+.layer .tools{margin-top:8px;font-size:.84rem;color:var(--ink);background:var(--sunk);border-radius:8px;padding:4px 10px}
+.note{margin-top:14px;background:var(--volt-soft);border-radius:var(--r);padding:14px 18px;font-size:.95rem}
+.note b{color:var(--volt)}
+
+/* toc */
+.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.toc a{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);background:var(--surface);border-radius:14px;padding:11px 14px;min-width:0;box-shadow:var(--shadow);transition:transform .15s}
+.toc a:hover,.toc a:focus-visible{transform:translateY(-2px);outline:2px solid var(--accent);outline-offset:1px}
+@media (prefers-reduced-motion:reduce){.toc a{transition:none}.toc a:hover{transform:none}}
+.toc .code{margin:0}
+.toc span.t{font-size:.92rem;min-width:0}
+
+/* group colors */
+#group-a,[id^="a"].sys,.toc a[href^="#a"]{--g:var(--ga);--gs:var(--ga-s)}
+#group-b,[id^="b"].sys,.toc a[href^="#b"]{--g:var(--gb);--gs:var(--gb-s)}
+#group-c,[id^="c"].sys,.toc a[href^="#c"]{--g:var(--gc);--gs:var(--gc-s)}
+#group-d,[id^="d"].sys,.toc a[href^="#d"]{--g:var(--gd);--gs:var(--gd-s)}
+#group-e,[id^="e"].sys,.toc a[href^="#e"]{--g:var(--ge);--gs:var(--ge-s)}
+#group-f,[id^="f"].sys,.toc a[href^="#f"]{--g:var(--gf);--gs:var(--gf-s)}
+
+.group-label{display:flex;align-items:center;gap:14px;margin:52px 0 16px;padding:16px 20px;border-radius:20px;background:var(--gs,var(--sunk))}
+.group-label .L{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-display);font-weight:600;font-size:1.3rem;color:var(--surface);background:var(--g,var(--accent));padding:8px 14px;border-radius:14px;line-height:1;flex:none}
+.group-label .L .ic{stroke:var(--surface)}
+.group-label p{font-size:.92rem;color:var(--muted)}
+
+/* system sections */
+.sys{background:var(--surface);border-radius:22px;margin-bottom:18px;overflow:hidden;box-shadow:var(--shadow)}
+.sys-head{display:flex;align-items:center;gap:14px;padding:18px 22px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.code{font-family:var(--f-mono);font-size:.82rem;background:var(--g,var(--accent));color:var(--surface);padding:5px 10px;border-radius:10px;flex:none}
+.sys-title{flex:1;min-width:200px}
+.sys-title .grp{font-size:.78rem;color:var(--g,var(--muted));font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.meta span{font-size:.78rem;padding:3px 10px;border-radius:999px;background:var(--sunk);white-space:nowrap}
+.dots i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--line);margin-left:2px;vertical-align:middle}
+.dots i.on{background:var(--volt)}
+.sys-body{display:grid;grid-template-columns:1.35fr 1fr}
+.sys-body .col{padding:20px 22px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.sys-body .side{background:var(--gs,var(--sunk));gap:12px}
+.problem{font-size:.97rem;background:var(--sunk);border-radius:12px;padding:10px 14px}
+.flowlist{list-style:none;padding:0;counter-reset:f;display:flex;flex-direction:column;gap:0;position:relative}
+.flowlist li{counter-increment:f;display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:start;font-size:.94rem;margin:0;padding-bottom:12px;position:relative}
+.flowlist li:not(:last-child)::after{content:"";position:absolute;left:14px;top:28px;bottom:2px;width:2px;background:var(--gs,var(--line));border-radius:2px}
+.flowlist li::before{content:counter(f);font-size:.78rem;font-weight:600;width:28px;height:28px;border-radius:50%;background:var(--gs,var(--accent-soft));color:var(--g,var(--accent));display:flex;align-items:center;justify-content:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:.8rem;padding:3px 10px;border-radius:999px;background:var(--sunk)}
+.side > div{background:var(--surface);border-radius:14px;padding:14px 16px}
+.value{border-left:0}
+.value h4{color:var(--good)}
+.value p{font-size:.94rem}
+.kpis ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:8px}
+.kpis li{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.9rem;margin:0}
+.kpis li b{font-family:var(--f-display);font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--g,var(--accent));background:var(--gs,var(--accent-soft));padding:2px 10px;border-radius:999px;font-size:.88rem}
+.side > .risk{background:var(--warn-soft);font-size:.9rem}
+.risk h4{color:var(--warn)}
+
+/* channels */
+.mix{display:flex;height:46px;border-radius:999px;overflow:hidden;box-shadow:var(--shadow)}
+.mix div{display:flex;align-items:center;justify-content:center;font-family:var(--f-display);font-size:.92rem;color:#fff;white-space:nowrap;padding:0 6px}
+.mix .fb{background:#3567C4;flex:45}.mix .tt{background:#22232A;flex:35}.mix .yt{background:#D2463E;flex:20}
+.chan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.chan article{background:var(--surface);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0;box-shadow:var(--shadow)}
+.chan .pct{font-family:var(--f-display);font-size:1.6rem;font-variant-numeric:tabular-nums}
+.chan ul{font-size:.92rem}
+.chan .ai{font-size:.88rem;background:var(--accent-soft);border-radius:10px;padding:8px 12px;margin-top:auto}
+
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.road article{background:var(--surface);border-radius:var(--r);padding:18px;position:relative;min-width:0;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.road .m{align-self:flex-start;font-size:.78rem;font-weight:600;color:var(--surface);background:var(--accent);padding:2px 10px;border-radius:999px}
+.road h3{margin:8px 0 8px;font-size:1.05rem}
+.road ul{font-size:.92rem}
+.road .gate{margin-top:auto;padding-top:12px}
+.road .gate span{display:block;font-size:.84rem;background:var(--good-soft);border-radius:10px;padding:8px 12px}
+
+/* table */
+.tbl{overflow-x:auto;border-radius:var(--r);background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.78rem;color:var(--muted);font-weight:600;background:var(--sunk)}
+tr:last-child td{border-bottom:0}
+
+/* guardrails */
+.guards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.guard{background:var(--surface);border-radius:var(--r);padding:16px 18px;box-shadow:var(--shadow)}
+.guard .gi{display:inline-flex;width:34px;height:34px;border-radius:10px;align-items:center;justify-content:center;background:var(--warn-soft);color:var(--warn);margin-bottom:8px}
+.guard h3{font-size:1rem;margin-bottom:4px}
+.guard p{font-size:.9rem;color:var(--muted)}
+
+/* prompts */
+.prompt{background:var(--surface);border-radius:var(--r);overflow:hidden;margin-bottom:14px;box-shadow:var(--shadow)}
+.prompt-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;flex-wrap:wrap}
+.prompt-head h3{font-size:1rem}
+.copy{font:inherit;font-size:.85rem;padding:6px 16px;border-radius:999px;border:0;background:var(--accent);color:var(--surface);cursor:pointer}
+.copy:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+pre{margin:0;padding:16px 18px;overflow-x:auto;font-family:var(--f-mono);font-size:.82rem;line-height:1.75;white-space:pre-wrap;word-break:break-word;background:var(--sunk)}
+footer{margin-top:64px;padding:18px 20px;border-radius:var(--r);background:var(--sunk);font-size:.85rem;color:var(--muted)}
+.foot-note{font-size:.82rem;color:var(--muted);margin-top:10px}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .art{max-width:520px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cells{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pillars,.fear,.chan{grid-template-columns:1fr}
+  .stack,.road{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ask{grid-template-columns:1fr}
+  .sys-body{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .cells{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stack,.road{grid-template-columns:1fr}
+  .sys-head,.sys-body .col{padding-left:16px;padding-right:16px}
+  .group-label{padding:14px 16px;gap:10px}
+  .mix div{font-size:.74rem}
+}
+
+/* research */
+.rs-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:6px 0 22px}
+.rs-kpi div{background:var(--surface);box-shadow:var(--shadow);border-radius:var(--r);padding:16px}
+.rs-kpi b{display:block;font-family:var(--f-display);font-size:1.7rem;line-height:1.1;color:var(--accent)}
+.rs-kpi span{display:block;font-size:.86rem;color:var(--muted);margin-top:6px}
+.rs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.rs-card{background:var(--surface);box-shadow:var(--shadow);border-radius:var(--r);padding:18px 18px 14px;border-top:4px solid var(--rc,var(--accent))}
+.rs-card h3{margin:0 0 10px}
+.rs-card ul{margin:0;padding-left:1.1em;display:grid;gap:8px;font-size:.94rem}
+.rs-card li small{color:var(--muted)}
+.g{display:inline-block;font-size:.72rem;font-weight:600;border-radius:999px;padding:1px 8px;margin-left:4px;vertical-align:1px;white-space:nowrap}
+.g1{background:var(--good-soft);color:var(--good)} .g2{background:var(--volt-soft);color:var(--volt)} .g3{background:var(--warn-soft);color:var(--warn)}
+.rs-warn{margin-top:20px;background:var(--warn-soft);border-radius:var(--r);padding:16px 18px}
+.rs-warn h3{color:var(--warn);margin:0 0 8px}
+.rs-warn ol{margin:0;padding-left:1.2em;display:grid;gap:8px}
+.rs-src{font-size:.86rem}
+.rs-src td:first-child{white-space:nowrap}
+.rs-src a{color:var(--accent);word-break:break-word}
+.rs-miss{margin-top:16px;background:var(--sunk);border-radius:var(--r);padding:14px 18px;font-size:.92rem}
+.rs-miss ul{margin:6px 0 0;padding-left:1.1em}
+</style><!--ux6--><style id="ux6-css">@media (max-width:640px){a:not([class]),a.go{padding-block:10px}button,summary,select,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]){min-height:40px}a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:40px}.vdots button{position:relative;width:26px;height:40px;min-height:40px;background:none!important;outline:0!important}.vdots button::before{content:"";position:absolute;left:7px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--vline)}.vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}:root{--bg:#F2F5F8;--surface:#FFFFFF;--panel:#FFFFFF;--surface-2:#E8EDF2;--sunk:#EEF2F6;--chip:#E8EDF2;--chipbg:#E8EDF2;--ink:#0B0F14;--muted:#4B5866;--line:#D3DBE3;--lime:#4a7000;--fd:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fb:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fn:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-display:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-body:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-num:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-mono:"IBM Plex Sans Thai Looped",system-ui,sans-serif;}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}}:root[data-theme="dark"]{--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif}h1,h2,h3{font-family:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif}.n,td.n,.num,.kpi b{font-variant-numeric:tabular-nums}thead th:not(#_){font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);background:var(--bg);white-space:nowrap}th,td{overflow-wrap:normal;word-break:normal;min-width:60px}table p,table li{overflow-wrap:normal}.n span[title]{white-space:nowrap}span.dt:not(#_),span.tagm:not(#_){display:inline-block;max-width:100%}.tw,.tablewrap,div.tbl{overflow-x:auto;max-width:100%}.tag{font-size:12px}@media (max-width:480px){.mix div{font-size:12px}}.g{font-size:12px}</style><!--/ux6-->
+
+<nav class="nav" aria-label="Jump to Section">
+  <div class="nav-in">
+    <a href="#summary">Executive Summary</a>
+    <a href="#research">Market Facts</a>
+    <a href="#funnel">Pipeline</a>
+    <a href="#group-a"><b>A</b>Dealer Acquisition</a>
+    <a href="#group-b"><b>B</b>Dealer Enablement</a>
+    <a href="#group-c"><b>C</b>After-Sales</a>
+    <a href="#group-d"><b>D</b>Network Health</a>
+    <a href="#group-e"><b>E</b>Influencer</a>
+    <a href="#group-f"><b>F</b>China Factory</a>
+    <a href="#channels">Channels</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#budget">Budget</a>
+    <a href="#guardrails">Guardrails</a>
+    <a href="#prompts">Appendix</a>
+  </div>
+</nav>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-a" viewbox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+<symbol id="i-b" viewbox="0 0 24 24"><path d="M4 10l1.5-5h13L20 10"/><path d="M4 10h16v9H4z"/><path d="M9 19v-5h6v5"/></symbol>
+<symbol id="i-c" viewbox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.3L4 17l3 3 5.2-5.2a4 4 0 0 0 5.3-5.3l-2.4 2.4-2.6-.4-.4-2.6z"/></symbol>
+<symbol id="i-d" viewbox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21 19"/></symbol>
+<symbol id="i-e" viewbox="0 0 24 24"><path d="M4 10v4h3l6 4V6L7 10z"/><path d="M16.5 9a4 4 0 0 1 0 6"/><path d="M19 6.5a7.5 7.5 0 0 1 0 11"/></symbol>
+<symbol id="i-f" viewbox="0 0 24 24"><path d="M4 5h11v8H9l-4 3v-3H4z"/><path d="M15 9h5v8h-1v3l-4-3h-4v-2"/></symbol>
+<symbol id="i-shield" viewbox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+</svg>
+<div class="wrap">
+
+<header class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Shareholder Presentation · Supplier × Chinese EV Motorcycle Importer</p>
+    <h1>Operations Plan: Building a Dealer Network <em>with a Lean Team</em></h1>
+    <p class="lede">An AI-powered plan to build a Thailand dealer network — from recruiting shops, helping them sell, and running after-sales to influencer marketing. Structured into 14 systems, each detailing the problem solved, workflow, business value, and KPIs.</p>
+  </div>
+  <!--img6--><style>.pimg{margin:22px 0 6px;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(10,30,40,.14);background:#1a2a33;line-height:0}.pimg img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.art.pimg{padding:0;max-width:none;background:#1a2a33}@media (max-width:560px){.pimg{border-radius:12px;margin:16px 0 4px}}</style><figure class="pimg" data-img6="plan"><img src="../img/plan.jpg" alt="Team reviewing an AI dashboard of Thailand dealers with an EV scooter parked by the window" width="1600" height="900" loading="eager" decoding="async"></figure><!--/img6-->
+</header><!--v8:mkt--><div class="v8wrap"><figure class="v8fig" id="v8-market"><h3>New EV motorcycle registrations in 2025 were ~23,971–24,163 units, but Jan–Oct 2026 already grew 29.8% (24,251 units)</h3><p class="v8sub">In a niche market (1.3% of new motorcycles), the winner is the brand dealers and buyers trust — not the cheapest.</p><div class="v8scroll"><svg class="v8c " viewbox="0 0 620 300" style="min-width:620px;max-width:992px" role="img" aria-labelledby="v8t2 v8d2" xmlns="http://www.w3.org/2000/svg"><title id="v8t2">New EV Motorcycle Registrations in Thailand 2022–2025</title><desc id="v8d2">2023: 21,904 units · 2024: 25,020 units · 2025: 23,971 units (1.3% of new motorcycles) · Series: 2024 from Krungsri Industry Outlook (Apr 2025) · 2025 from DLT via Krungsri · FTI series 25,119 → 24,163 (−3.8%) · Jan–Oct 2026 = 24,251 units (+29.8%) · 2022 sources conflict: 7,302–9,916</desc><line class="g" x1="56" x2="614" y1="254.0" y2="254.0"/><text class="m sm" x="48" y="258.0" text-anchor="end">0</text><line class="g" x1="56" x2="614" y1="179.3" y2="179.3"/><text class="m sm" x="48" y="183.3" text-anchor="end">10,000</text><line class="g" x1="56" x2="614" y1="104.7" y2="104.7"/><text class="m sm" x="48" y="108.7" text-anchor="end">20,000</text><line class="g" x1="56" x2="614" y1="30.0" y2="30.0"/><text class="m sm" x="48" y="34.0" text-anchor="end">30,000</text><rect class="sf" x="80.9" y="180.0" width="88.6" height="74.0" rx="3" style="stroke:var(--c1);stroke-dasharray:4 3"/><text class="t lg" x="125.2" y="172.0" text-anchor="middle">9,916</text><text class="t" x="125.2" y="274" text-anchor="middle">2022</text><text class="m sm" x="125.2" y="292" text-anchor="middle">Conflicting: 7,302–9,916</text><rect class="b1" x="219.4" y="90.5" width="88.6" height="163.5" rx="3"/><text class="t lg" x="263.8" y="82.5" text-anchor="middle">21,904</text><text class="t" x="263.8" y="274" text-anchor="middle">2023</text><text class="m sm" x="263.8" y="292" text-anchor="middle">1.1% of market</text><rect class="b1" x="357.9" y="67.2" width="88.6" height="186.8" rx="3"/><text class="t lg" x="402.2" y="59.2" text-anchor="middle">25,020</text><text class="t" x="402.2" y="274" text-anchor="middle">2024</text><text class="m sm" x="402.2" y="292" text-anchor="middle">1.3%</text><rect class="b1" x="496.4" y="75.0" width="88.6" height="179.0" rx="3"/><text class="t lg" x="540.8" y="67.0" text-anchor="middle">23,971</text><text class="t" x="540.8" y="274" text-anchor="middle">2025</text><text class="m sm" x="540.8" y="292" text-anchor="middle">1.3%</text></svg></div><figcaption>Source: <a href="https://www.krungsri.com/en/research/research-intelligence/electric-motorcycle-2026">Krungsri Research 2026</a> (2023–2025) · <a href="https://marqstats.com/reports/thailand-electric-two-wheeler-market/">Marqstats</a> / Marketeer (2022 figures conflict, shown as dashed bar) · Total motorcycle market ~1.7M units/year (2025: &gt;1.73M) · Bangkok &amp; Vicinity = 46.5% of 2025 EV volume (Krungsri Research EV 2026 · 2025 data) · FTI series 25,119 → 24,163 (−3.8%) · Jan–Oct 2026 = 24,251 units, +29.8% (FTI via M Report, Nov 24, 2026)</figcaption></figure></div><!--/v8:mkt-->
+<div class="stats" aria-label="Overview">
+    <div class="stat"><b>14</b><span>AI systems across 6 groups</span></div>
+    <div class="stat"><b>6 Months</b><span>Phased build with decision gates at every stage</span></div>
+    <div class="stat"><b>30–50</b><span>dealers managed by 2–3 Dealer Managers + 3 central staff (Target)</span></div>
+    <div class="stat"><b>3 Months</b><span>Pilot phase: sign 6 dealers by Day 90 (1–3 actively selling) before scaling</span></div>
+  </div><div class="cv6-bar" data-cv6="bar" role="group" aria-label="Expand or collapse all sections"><button type="button" class="cv6-btn" data-cv6-act="open">Expand All</button><button type="button" class="cv6-btn" data-cv6-act="close">Collapse All</button></div>
+
+
+<!-- EXEC SUMMARY -->
+<section class="block" id="summary">
+  <div class="sec-head">
+    <p class="eyebrow">Executive Summary</p>
+    <h2>Why AI and What It Delivers</h2>
+  </div>
+  <p class="thesis">Use AI so a lean team can <span>build a dealer network fast,</span> send real buyers to shops, and <span>close the after-sales gap</span> — the #1 reason dealers refuse to carry Chinese EVs.</p>
+
+  <h3 style="margin-top:22px;margin-bottom:10px">3 Dealer Fears About Chinese EVs — and the Systems That Solve Them</h3>
+  <div class="fear">
+    <div><b>"Parts take forever"</b><span>C3 Parts Forecast · C2 Claims Analytics</span></div>
+    <div><b>"Mechanics can't fix them"</b><span>C1 Mechanic Copilot · B3 Sales Coaching</span></div>
+    <div><b>"Nobody knows the brand"</b><span>E1 Influencers · B1 Lead Routing · B2 Content</span></div>
+  </div>
+
+  <h3 style="margin-top:22px;margin-bottom:10px">3 Value Pillars</h3>
+  <div class="pillars">
+    <div class="pillar"><span class="k">Pillar 1 · Fast Growth</span><h3>Find and recruit dealers multiples faster</h3><p>Scored target list ready in 2 weeks. One rep can outreach dozens of shops while keeping every message personalized.</p><div class="codes"><a class="tag" href="#a1">A1</a><a class="tag" href="#a2">A2</a><a class="tag" href="#a3">A3</a><a class="tag" href="#a4">A4</a></div></div>
+    <div class="pillar"><span class="k">Pillar 2 · Dealers Sell</span><h3>Feed ready-to-buy leads to shops, tracked end to end</h3><p>Dealers that sell stay loyal. Verified lead-delivery metrics also serve as proof to recruit new shops.</p><div class="codes"><a class="tag" href="#b1">B1</a><a class="tag" href="#b2">B2</a><a class="tag" href="#b3">B3</a><a class="tag" href="#e1">E1</a></div></div>
+    <div class="pillar"><span class="k">Pillar 3 · Lower Risk</span><h3>Strong after-sales prevents brand damage from claims</h3><p>Shop mechanics resolve more issues locally, parts stay in stock, batch defects are caught before going viral, and churning dealers are flagged early.</p><div class="codes"><a class="tag" href="#c1">C1</a><a class="tag" href="#c2">C2</a><a class="tag" href="#c3">C3</a><a class="tag" href="#d1">D1</a></div></div>
+  </div>
+
+  <div class="ask">
+    <div>
+      <h4>Approval Request</h4>
+      <ol>
+        <li>3-month pilot budget: AI &amp; automation tools + 1 ops lead — already included inside the 3,698,200 THB Tranche 1 estimate (not a separate ask; details in <a href="#budget">Budget &amp; Team</a> and <a href="ask.html">Approval Request</a>)</li>
+        <li>Pilot selection: sign 6 dealers by Day 90 (1–3 actively selling) in 1–2 provinces</li>
+        <li>Importer deliverables: service manuals · warranty terms · spare parts stock · dealer terms</li>
+      </ol>
+    </div>
+    <div>
+      <h4>Decision Gate After 3-Month Pilot</h4>
+      <ol>
+        <li>Pilot dealers hit monthly unit targets → Scale to 12 dealers (Day 180) and 24 dealers (Month 12)</li>
+        <li>Any system showing zero KPI movement in 2 months → Pause or fix; no extra spend</li>
+        <li>All KPIs reported monthly to shareholders</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+<!-- RESEARCH -->
+<section class="block" id="research">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">Research Facts · Retrieved Nov 30, 2026</p>
+    <h2>Market Reality &amp; How It Shapes the Plan</h2>
+    <p class="muted">Every figure is cited below with a reliability badge: 🟢 Official · 🟡 Media / Bank Research · 🔴 Unverified. Conflicting sources show both numbers without averaging.</p>
+  </div><span class="cv6-n">5 Topics</span></summary><div class="cv6-b">
+
+  <div class="rs-kpi">
+    <div><b>23,971</b><span>New EV motorcycle registrations in 2025 (DLT via Krungsri · FTI series: 24,163) · Jan–Oct 2026 = 24,251 (+29.8%) <span class="g g2">🟡 Media/Research</span></span></div>
+    <div><b>1.3%</b><span>of total new motorcycles nationwide (~1.7M units/year; 2025: &gt;1.73M) <span class="g g2">🟡 Media/Research</span></span></div>
+    <div><b>46.5%</b><span>located in Bangkok &amp; Vicinity <span class="g g2">🟡 Media/Research</span></span></div>
+    <div><b>92 → 47</b><span>brands entered 2019–2025; 47 remain active <span class="g g2">🟡 Media/Research</span></span></div>
+  </div>
+
+  <div class="rs-grid">
+    <div class="rs-card" style="--rc:var(--ga)">
+      <h3>Market &amp; Competitors</h3>
+      <ul>
+        <li>Market is still small; 2025 dipped slightly (FTI series 25,119 → 24,163, −3.8%), but Jan–Oct 2026 surged 29.8% (24,251 units, already beating full-year 2025) <span class="g g2">🟡 Media/Research</span><br><small>Source: M Report Nov 24, 2026 citing FTI</small></li>
+        <li>Market prices (re-checked Dec 3, 2026): Yadea 39,900–107,000 · EM 39,000–87,200 · NIU 2022 prices unusable · Deco prices conflict across sources <span class="g g2">🟡 Media/Research</span></li>
+        <li>Competitor footprints: EM 120+ branches · DECO 100+ outlets · Yadea opened first 3 stores in 2024 <span class="g g2">🟡 Media/Research</span></li>
+        <li>Riders are heavy users (150–250 km/day) · Grab has 30,000+ EV drivers across all vehicle types <span class="g g1">🟢 Official</span></li>
+        <li>555 total battery-swap stations · PTT winding down Swap &amp; Go, expected to close late 2026 <span class="g g2">🟡 Media/Research</span></li>
+      </ul>
+    </div>
+    <div class="rs-card" style="--rc:var(--gc)">
+      <h3>Buyer Fears</h3>
+      <ul>
+        <li>Battery replacement costs ~30–50% of vehicle price <span class="g g2">🟡 Media/Research</span></li>
+        <li>Used EVs are just 0.1% of the secondhand market — low resale value and scarce financing <span class="g g2">🟡 Media/Research</span></li>
+        <li>Too few service centers &amp; mechanics; fear of brand exit · Cases of Chinese spare parts with no delivery ETA <span class="g g2">🟡 Media/Research</span></li>
+        <li>2–7 hr charging · Concerns over flooding, heavy rain, and heat <span class="g g2">🟡 Media/Research</span></li>
+      </ul>
+    </div>
+    <div class="rs-card" style="--rc:var(--gd)">
+      <h3>Regulations &amp; Incentives</h3>
+      <ul>
+        <li>EV 3.5 (2024–2027): 10,000 THB/unit subsidy + 1% excise tax <b>locally assembled only</b> Price ≤150,000 THB, battery ≥3 kWh <span class="g g2">🟡 Media/Research</span><br><small>Excise Dept notification sets a flat 10,000 THB/unit · Some research reports cite a lower range that contradicts the official notice</small></li>
+        <li>EV 3.5 motorcycle subsidy applies strictly to locally manufactured units; CBU imports are excluded with no import-then-offset pathway (offset applies to cars only) · Must sell by Dec 31, 2027 and register by Jan 31, 2028 (EV Board, Jul 30, 2025) <span class="g g1">🟢 Official</span></li>
+        <li>Proposed new subsidy (Nov media dubbed MTC EV++): Dec 1–2, 2026 reports cite up to 17,000 THB/unit · ~6,000–7,000M THB budget · 200,000–400,000 units · Locally made under EV 3.0/3.5 only · Pending Cabinet approval · <a href="https://www.thansettakij.com/economy/675181" target="_blank" rel="noopener">Thansettakij</a> (Dec 3) reports screening committee approved · PM to announce Dec 4 · Finance Ministry to submit to Cabinet Dec 8 · If approved, effective Jan 1, 2027 · Re-check morning of Dec 5 (<a href="https://www.thansettakij.com/economy/675016" target="_blank" rel="noopener">Thansettakij Dec 1, 2026</a> · <a href="https://www.dailynews.co.th/news/6406511/" target="_blank" rel="noopener">Daily News Dec 2, 2026</a>) <span class="g g2">🟡 Media/Research</span></li>
+        <li>TIS 2952-2561 (2018) EV motorcycle battery standard (based on UN R136) proposed as mandatory; expected enforcement May 2027 <span class="g g2">🟡 Media/Research</span></li>
+        <li>Eligible for registration with motor ≥250 W and top speed ≥45 km/h (sources vary between &#x27;at least&#x27; and &#x27;greater than&#x27; 250 W) <span class="g g2">🟡 Media/Research</span></li>
+        <li>Import duty HS 8711.60.93: 60% general · 50% with Form E (ACFTA) (Thai Customs tariff lookup Dec 3, 2026) · Actual payable rate must be verified from company's customs entry <span class="g g2">🟡 Media/Research</span></li>
+        <li>2026 CBU excise tax: 1% or 10% [Unconfirmed] · Total landed taxes ~62% (at 1%) or 80% (at 10%) of CIF with Form E (incl. creditable 7% VAT; excl. VAT ~52% / 69%) <span class="g g3">🔴 Unverified</span></li>
+      </ul>
+    </div>
+    <div class="rs-card" style="--rc:var(--ge)">
+      <h3>Channels &amp; Influencers</h3>
+      <ul>
+        <li>Ad reach in Thailand: Facebook 51.5M · YouTube 47.2M · Instagram 20.6M <span class="g g1">🟢 Official</span></li>
+        <li>TikTok 56.6M (age 18+ · +3.0M / +5.6% since end-2024 per DataReportal) · TikTok ad tool reports 18+ only, not directly comparable to Facebook <span class="g g2">🟡 Media/Research</span></li>
+        <li>35.4% of vehicle buyers shortlist via short-form video; 28% watch long reviews (car buyer survey, not motorcycles) <span class="g g2">🟡 Media/Research</span></li>
+        <li>Influencer rates per post: micro 5,000–10,000 · mid 10,000–30,000 THB (another 2024 source quotes higher) <span class="g g2">🟡 Media/Research</span></li>
+        <li>Draft Consumer Protection Act amendment requiring influencers to disclose sponsored ads — still in draft <span class="g g2">🟡 Media/Research</span></li>
+      </ul>
+    </div>
+    <div class="rs-card" style="--rc:var(--gb)">
+      <h3>Companies Already Using AI in Dealer Networks</h3>
+      <ul>
+        <li>Mystery shop of 3,290 US dealers: 51% fully answered leads within 15 min (doubled in 5 years), yet <b>scores dropped 9 points at AI-to-human handoff</b> <span class="g g2">🟡 Media/Research</span></li>
+        <li>Mahindra: cut lead response time from 30 to 15 min (vendor-reported figure) <span class="g g2">🟡 Media/Research</span></li>
+        <li>Hero MotoCorp (two-wheelers): WhatsApp bot routes leads to nearest showroom &amp; books test rides; vendor claims +33% lead conversion <span class="g g3">🔴 Unverified</span></li>
+        <li>IBM with unnamed automaker: claims analytics cut repeat repairs by 50% and warranty cost by 5% <span class="g g2">🟡 Media/Research</span></li>
+        <li>Tata Motors uses AI to search mechanic manuals (similar to C1), but has not disclosed metrics <span class="g g2">🟡 Media/Research</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="rs-warn">
+    <h3>Plan Implications Shareholders Must Know</h3>
+    <ol>
+      <li><b>Price Without Relying on Subsidies</b> EV 3.5 applies only to locally assembled units; CBU imports are excluded (eligible units must sell by Dec 31, 2027). Never advertise "subsidy eligible". Accessing subsidies requires local assembly or a manufacturing partner (verify with Excise Dept or counsel first).</li>
+      <li><b>Sell Dealers on After-Sales, Not Price</b> Market is still small (just returning to growth in 2026), half of brands have exited, and buyers fear battery cost &amp; resale. Group C systems (mechanic · claims · parts) are therefore our primary dealer pitch.</li>
+      <li><b>Start in Bangkok &amp; Vicinity + Riders</b> Nearly half of all volume is here, and heavy-duty riders prioritize nearby service centers.</li>
+      <li><b>Prepare TIS 2952-2561 (2018) Battery Docs</b> Request UN R136 test reports from the Chinese factory now (Task F1) ahead of expected May 2027 enforcement.</li>
+      <li><b>AI-to-Human Handoff Is the Failure Point</b> Bot B1 must track dealer response time as a hard KPI with real human follow-through.</li>
+    </ol>
+  </div>
+
+  <div class="rs-miss">
+    <details class="cv6" data-cv6="sub"><summary class="cv6-s"><b>Still Missing (Ask Importer or Research Further)</b><span class="cv6-n">4 Items</span></summary><div class="cv6-b">
+    <ul>
+      <li>Thailand motorcycle dealer margins have no public benchmark — must ask importer and shops directly</li>
+      <li>2024–2025 brand-level market shares and verified showroom counts for Chinese brands</li>
+      <li>Enacted 2026 amended EV 3.5 official notification text</li>
+      <li>Verified Thai dealer case studies using LINE OA bots with audited metrics</li>
+    </ul>
+  </div></details></div>
+
+  <details class="cv6" data-cv6="sub"><summary class="cv6-s"><h3 style="margin-top:22px;margin-bottom:10px">Sources</h3><span class="cv6-n">22 Sources</span></summary><div class="cv6-b">
+  <div class="tbl">
+    <table class="rs-src rcard-m">
+      <thead><tr><th>Grade</th><th>Source</th><th>Supports</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.krungsri.com/en/research/research-intelligence/electric-motorcycle-2026" target="_blank" rel="noopener">Krungsri Research · Electric Motorcycle 2026</a> (May 2026)</td><td data-l="Supports">Registrations · market share · avg price · swap stations</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.krungsri.com/en/research/industry/industry-outlook/hi-tech-industries/motorcycles/io/motorcycles-2025-2027" target="_blank" rel="noopener">Krungsri Research · Motorcycles 2025–2027</a></td><td data-l="Supports">2024 volume · total motorcycle market</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://tdri.or.th/en/2025/12/why-e-bikes-still-wont-move/" target="_blank" rel="noopener">TDRI · Why e-bikes still won't move</a> (Dec 2025)</td><td data-l="Supports">Brand count · battery issues · riders</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://policywatch.thaipbs.or.th/article/investment-125" target="_blank" rel="noopener">Thai PBS Policy Watch</a> (Mar 2026)</td><td data-l="Supports">Policy context (46.5% figure from Krungsri Research EV 2026, 2025 data)</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://autospinn.com/2025/08/ev-bike-in-thailand-144834" target="_blank" rel="noopener">Autospinn · EV bike in Thailand</a></td><td data-l="Supports">Brand pricing · branch counts</td></tr>
+        <tr><td data-l="Grade">🟢</td><td data-l="Source"><a href="https://www.prnewswire.com/apac/news-releases/yadea-enters-thai-market-with-grand-opening-of-three-new-stores-302235495.html" target="_blank" rel="noopener">Yadea press release</a> (Sep 2024)</td><td data-l="Supports">Yadea opens 3 stores</td></tr>
+        <tr><td data-l="Grade">🟢</td><td data-l="Source"><a href="https://www.grab.com/th/en/press/others/grabev2026/" target="_blank" rel="noopener">Grab Thailand · GrabEV 2026</a></td><td data-l="Supports">30,000+ EV drivers</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.nationthailand.com/business/corporate/40057636" target="_blank" rel="noopener">The Nation · PTT Swap &amp; Go</a></td><td data-l="Supports">Winding down Swap &amp; Go</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.thansettakij.com/business/economy/599867" target="_blank" rel="noopener">Thansettakij · EV 3.5 Rules</a></td><td data-l="Supports">10,000 subsidy · 1% excise · locally made only</td></tr>
+        <tr><td data-l="Grade">🟢</td><td data-l="Source"><a href="https://www.thailand.go.th/issue-focus-detail/ev-board-approves-adjustments-to-ev3ev35-measures-to-boost-thailand-as-regional-hub?hl=en" target="_blank" rel="noopener">thailand.go.th · EV Board Policy Update</a> (Dec 2025)</td><td data-l="Supports">EV 3/3.5 adjustments</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.nationthailand.com/business/automobile/40073239" target="_blank" rel="noopener">The Nation · 6,000M Direct Subsidy Proposal</a> (Nov 2026)</td><td data-l="Supports">New measure (earlier Nov report · see Dec 1–2 reports below for latest figures)</td></tr><tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.thansettakij.com/economy/675016" target="_blank" rel="noopener">Thansettakij · EV Motorcycle Subsidy 17,000 THB/unit, 6,000–7,000M Budget</a> (Dec 1, 2026)</td><td data-l="Supports">New measure, still a proposal as of Dec 3 · Locally made under EV 3.0/3.5 only · Announcement expected Dec 4</td></tr><tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.dailynews.co.th/news/6406511/" target="_blank" rel="noopener">Daily News · Up to 17,000 THB/unit for 200,000–400,000 Units</a> (Dec 2, 2026)</td><td data-l="Supports">Per-unit tiers by motor size &amp; price · Expected start Jan 1, 2027</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.naewna.com/n/?p=134110" target="_blank" rel="noopener">Naewna · TIS Standard for EV Motorcycle Batteries</a> (Oct 2026)</td><td data-l="Supports">TIS 2952-2561 (2018)</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.thansettakij.com/motor/664711" target="_blank" rel="noopener">Thansettakij · Registration Criteria</a></td><td data-l="Supports">250 W · 45 km/h</td></tr>
+        <tr><td data-l="Grade">🟢</td><td data-l="Source"><a href="https://datareportal.com/reports/digital-2026-thailand" target="_blank" rel="noopener">DataReportal · Digital 2026 Thailand</a></td><td data-l="Supports">Ad reach by platform</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.autospinn.com/2026/04/krungsri-auto-148916" target="_blank" rel="noopener">KA the Poll via Autospinn</a> (Apr 2026)</td><td data-l="Supports">Vehicle research behavior</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.nationthailand.com/news/general/40041471" target="_blank" rel="noopener">Nation Thailand · Tellscore Rates</a> (2024)</td><td data-l="Supports">Influencer rate cards</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.tilleke.com/insights/thai-consumer-protection-overhaul-to-address-digital-commerce-and-influencer-marketing" target="_blank" rel="noopener">Tilleke &amp; Gibbins · Draft Consumer Protection Act Amendment</a> (Sep 2026)</td><td data-l="Supports">Sponsored ad disclosure</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.autoremarketing.com/ar/analysis/study-finds-ai-raises-dealerships-internet-lead-responsiveness-but-creates-added-risks" target="_blank" rel="noopener">Auto Remarketing · Pied Piper study</a> (Feb 2026)</td><td data-l="Supports">AI dealer lead response</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.salesforce.com/in/customer-stories/mahindra-and-mahindra/" target="_blank" rel="noopener">Salesforce · Mahindra</a></td><td data-l="Supports">Lead response 30→15 min</td></tr>
+        <tr><td data-l="Grade">🔴</td><td data-l="Source"><a href="https://yellow.ai/case-study/hero-motocorp/" target="_blank" rel="noopener">Yellow.ai · Hero MotoCorp</a></td><td data-l="Supports">Two-wheeler bot (vendor-reported)</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://www.ibm.com/thought-leadership/institute-business-value/report/data-powered-warranty" target="_blank" rel="noopener">IBM IBV · Data-powered warranty</a></td><td data-l="Supports">Claims analytics</td></tr>
+        <tr><td data-l="Grade">🟡</td><td data-l="Source"><a href="https://nl.mathworks.com/company/user_stories/enhancing-vehicle-troubleshooting-with-ai-at-tata-motors.html" target="_blank" rel="noopener">MathWorks · Tata Motors ServiceSage</a></td><td data-l="Supports">AI mechanic manual search</td></tr>
+      </tbody>
+    </table>
+  </div></div></details>
+</div></details></section>
+
+<!-- FUNNEL + STACK -->
+<section class="block" id="funnel">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">System Overview</p>
+    <h2>Dealer Pipeline: Where AI Fits</h2>
+    <p class="muted">Click any code to jump to system details</p>
+  </div><span class="cv6-n">14 Systems</span></summary><div class="cv6-b">
+  <div class="charge">
+    <div class="cells">
+      <div class="cell"><span class="n">01</span><span class="t">Prospect</span><span class="codes"><a class="tag" href="#a1">A1</a><a class="tag" href="#a2">A2</a></span></div>
+      <div class="cell"><span class="n">02</span><span class="t">Outreach · Pitch</span><span class="codes"><a class="tag" href="#a3">A3</a><a class="tag" href="#a4">A4</a><a class="tag" href="#e1">E1</a></span></div>
+      <div class="cell"><span class="n">03</span><span class="t">Sign</span><span class="codes"><a class="tag" href="#a4">A4</a><a class="tag" href="#f1">F1</a></span></div>
+      <div class="cell"><span class="n">04</span><span class="t">Sell-Through</span><span class="codes"><a class="tag" href="#b1">B1</a><a class="tag" href="#b2">B2</a><a class="tag" href="#b3">B3</a></span></div>
+      <div class="cell"><span class="n">05</span><span class="t">After-Sales</span><span class="codes"><a class="tag" href="#c1">C1</a><a class="tag" href="#c2">C2</a><a class="tag" href="#c3">C3</a></span></div>
+      <div class="cell"><span class="n">06</span><span class="t">Retain</span><span class="codes"><a class="tag" href="#d1">D1</a><a class="tag" href="#d2">D2</a></span></div>
+    </div>
+  </div>
+
+  <h3 style="margin:28px 0 12px">4 Shared Infrastructure Layers Used by All Systems</h3>
+  <div class="stack">
+    <div class="layer"><span class="num">1</span><h3>Data</h3><p>Central hub: dealers, leads, stock, claims</p><p class="tools">Google Sheets → CRM (HubSpot / Zoho)</p></div>
+    <div class="layer"><span class="num">2</span><h3>Brain</h3><p>AI that reads, writes, and analyzes</p><p class="tools">ChatGPT · Claude · Gemini</p></div>
+    <div class="layer"><span class="num">3</span><h3>Automation</h3><p>Connects tools so workflows run automatically</p><p class="tools">Make · n8n · Zapier</p></div>
+    <div class="layer"><span class="num">4</span><h3>Frontline</h3><p>Channels dealers and buyers actually use</p><p class="tools">LINE OA · Messenger · Forms</p></div>
+  </div>
+  <p class="note"><b>Core Principle:</b> Without Layer 1, AI can only draft text. Month 1 always starts by building the central data table.</p>
+
+  <h3 style="margin:28px 0 12px">Directory of 14 Systems</h3>
+  <div class="toc">
+    <a href="#a1"><span class="code">A1</span><span class="t">Dealer Discovery &amp; Scoring</span></a>
+    <a href="#a2"><span class="code">A2</span><span class="t">Market &amp; Competitor Intelligence</span></a>
+    <a href="#a3"><span class="code">A3</span><span class="t">Dealer Outreach Copilot</span></a>
+    <a href="#a4"><span class="code">A4</span><span class="t">Prospective Dealer LINE OA Bot</span></a>
+    <a href="#b1"><span class="code">B1</span><span class="t">Buyer Lead Routing Bot</span></a>
+    <a href="#b2"><span class="code">B2</span><span class="t">Local Dealer Content Factory</span></a>
+    <a href="#b3"><span class="code">B3</span><span class="t">Sales Staff Coaching Copilot</span></a>
+    <a href="#c1"><span class="code">C1</span><span class="t">Mechanic Copilot</span></a>
+    <a href="#c2"><span class="code">C2</span><span class="t">Claims analytics</span></a>
+    <a href="#c3"><span class="code">C3</span><span class="t">Spare Parts Forecasting</span></a>
+    <a href="#d1"><span class="code">D1</span><span class="t">Dealer Health</span></a>
+    <a href="#d2"><span class="code">D2</span><span class="t">Meeting &amp; Store-Visit Copilot</span></a>
+    <a href="#e1"><span class="code">E1</span><span class="t">Influencer Engine</span></a>
+    <a href="#f1"><span class="code">F1</span><span class="t">China Factory Bridge</span></a>
+  </div>
+  <p class="foot-note">* KPI figures in each system are baseline targets (assumptions) to set direction and will be calibrated after pilot dealer results.</p>
+</div></details></section>
+
+<!-- ============ GROUP A ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-a"><span class="L"><svg class="ic"><use href="#i-a"/></svg>A</span><div><h2>Dealer Acquisition Systems</h2><p>Goal: land the right dealers, fast, with minimal headcount</p></div></div><span class="cv6-n">4 Systems</span></summary><div class="cv6-b">
+
+<section class="sys" id="a1">
+  <div class="sys-head"><span class="code">A1</span><div class="sys-title"><p class="grp">Group A · Dealer Acquisition</p><h3>Dealer Discovery &amp; Scoring</h3></div>
+    <div class="meta"><span>Start Month 1</span><span>Build 1–2 wks</span><span class="dots">Hard <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Manual dealer hunting is slow and gut-driven, wasting field time on shops without mechanics or readiness to carry a new brand.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Pulls shop listings from Google Maps by province: name, phone, coordinates, rating, review count, opening hours.</li>
+        <li>Reads every shop's reviews to detect mechanics, electrical repair capability, used-bike sales, and service quality.</li>
+        <li>Scores out of 100: Mechanics 25 · Location 20 · Reviews 15 · Prior EV/Chinese bike sales 15 · Non-exclusive to majors 15 · Display space 10.</li>
+        <li>Tiers shops into A / B / C with review quotes as evidence and tailored talking points for store visits.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>Google Maps</span><span>Dealer FB Pages</span><span>Apify / Outscraper</span><span>ChatGPT / Claude</span><span>Google Sheets</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Sales reps focus strictly on high-probability prospects, cutting wasted field trips.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Scored shops in roster</span><b>300–500 shops</b></li>
+        <li><span>List build time</span><b>≤ 2 weeks</b></li>
+        <li><span>Grade A sign rate</span><b>≥ 15%</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Sparse reviews skew scores → Mark missing fields "No data" and verify on site · Compare Grade A vs C sign rates monthly and recalibrate weights if flat.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="a2">
+  <div class="sys-head"><span class="code">A2</span><div class="sys-title"><p class="grp">Group A · Dealer Acquisition</p><h3>Market &amp; Competitor Intelligence</h3></div>
+    <div class="meta"><span>Start Month 1</span><span>Build 1 wk</span><span class="dots">Hard <i class="on"></i><i></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Dealers immediately ask "How are you better than other brands?" Without hard numbers, they walk away.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Collects competitor data from websites, pages, and Meta Ad Library.</li>
+        <li>Builds comparison tables: price · range · battery · warranty · dealer count.</li>
+        <li>Summarizes competitor ad angles and buyer complaints in review video comments.</li>
+        <li>Issues a 1-page monthly brief: where we win, where we lose, and what to fix.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>Competitor sites/pages</span><span>Meta Ad Library</span><span>Review video comments</span><span>EV policy news</span><span>ChatGPT / Claude</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Equips Dealer Kits, influencer briefs, and showroom scripts with proven advantages, plus early alerts on competitor price cuts.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Competitor brief</span><b>1 issue/month</b></li>
+        <li><span>Win points in Dealer Kit</span><b>≥ 5 points</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Stale or wrong competitor data → Require source &amp; date on every figure; refresh monthly.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="a3">
+  <div class="sys-head"><span class="code">A3</span><div class="sys-title"><p class="grp">Group A · Dealer Acquisition</p><h3>Dealer Outreach Copilot</h3></div>
+    <div class="meta"><span>Start Month 1</span><span>Build 1 wk</span><span class="dots">Hard <i class="on"></i><i></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">A small sales team can only contact a few shops per day and forgets follow-ups, letting warm dealers slip away.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Drafts a personalized first message per shop referencing real details from its reviews.</li>
+        <li>Prepares call scripts and objection handlers: Chinese bikes break easily · no parts · thin margins.</li>
+        <li>Drafts Day 3 · 7 · 14 follow-ups and alerts reps when due.</li>
+        <li>After store visits, reps record voice notes; AI logs interest level, blockers, and next appointment straight to CRM.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>List from A1</span><span>Win points from A2</span><span>ChatGPT / Claude</span><span>CRM</span><span>Voice transcription</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Lean headcount achieves high outreach volume with zero dropped follow-ups and full executive pipeline visibility in CRM.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>First-message reply rate</span><b>≥ 25%</b></li>
+        <li><span>Store visits/rep/week</span><b>≥ 10 visits</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Mass automated blasts risk account bans → Human reviews every message before sending; no bulk bot blasting.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="a4">
+  <div class="sys-head"><span class="code">A4</span><div class="sys-title"><p class="grp">Group A · Dealer Acquisition</p><h3>Prospective Dealer LINE OA Bot</h3></div>
+    <div class="meta"><span>Start Month 2</span><span>Build 2–3 wks</span><span class="dots">Hard <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Interested dealers message after hours with no reply, while reps waste time qualifying unready shops.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Answers FAQs 24/7: dealer terms · minimum stock · warranty · parts delivery SLA.</li>
+        <li>In-chat profit calculator: dealers enter expected monthly sales to see monthly profit and payback period.</li>
+        <li>Screens location, mechanic availability, and capital readiness.</li>
+        <li>Routes qualified leads to sales reps with a concise shop summary.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>LINE OA</span><span>Make / n8n</span><span>ChatGPT / Claude</span><span>Botcake / Pancake</span><span>CRM</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Never miss an inbound dealer; reps speak only with qualified prospects, and shops see their own profit math upfront.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>First response time</span><b>&lt; 1 minute</b></li>
+        <li><span>Qualified dealers/month</span><b>≥ 20 shops</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Bot quotes wrong terms → Restrict answers strictly to approved policy docs; escalate anything unlisted to a human.</p></div>
+    </div>
+  </div>
+</section></div></details>
+
+<!-- ============ GROUP B ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-b"><span class="L"><svg class="ic"><use href="#i-b"/></svg>B</span><div><h2>Dealer Enablement Systems</h2><p>Goal: dealers sell = dealers stay = network never shrinks</p></div></div><span class="cv6-n">3 Systems</span></summary><div class="cv6-b">
+
+<section class="sys" id="b1">
+  <div class="sys-head"><span class="code">B1</span><div class="sys-title"><p class="grp">Group B · Dealer Enablement</p><h3>Buyer Lead Routing Bot</h3></div>
+    <div class="meta"><span>Start Month 2</span><span>Build 2–3 wks</span><span class="dots">Hard <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Buyers who message from ads or reviews often drop off because no one routes them quickly to the nearest dealer.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Captures inbound buyers from paid ads and influencer videos.</li>
+        <li>Asks one by one: budget · cash or installment · delivery or city commute · location.</li>
+        <li>Recommends up to 2 best-fit models and answers basic questions.</li>
+        <li>Pushes lead details to the nearest dealer's LINE group with a 3-line summary.</li>
+        <li>Alerts HQ if the dealer does not contact the buyer within 24 hours.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>Messenger / LINE</span><span>Make</span><span>ChatGPT / Claude</span><span>Sheets / CRM</span><span>Dealer list + GPS</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Tracks exact monthly leads delivered and closed per dealer — proof to recruit new shops and report to shareholders.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Dealer callback within 24h</span><b>≥ 90%</b></li>
+        <li><span>Routed-lead close rate</span><b>≥ 10%</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Personal data collection → Obtain PDPA consent upfront · Bot must never guess prices or promise unauthorized discounts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="b2">
+  <div class="sys-head"><span class="code">B2</span><div class="sys-title"><p class="grp">Group B · Dealer Enablement</p><h3>Local Dealer Content Factory</h3></div>
+    <div class="meta"><span>Start Month 4</span><span>Build 2 wks</span><span class="dots">Hard <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Most shops lack time or staff to post online; silent pages leave local buyers unaware the shop carries our models.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Produces monthly local-promo copy and shop page post packs.</li>
+        <li>Cuts influencer reviews into short Thai-subtitled clips ending with "Test ride at Shop X, Province Y".</li>
+        <li>Generates tailored versions per dealer for shops to post directly.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>Clips from E1</span><span>ChatGPT / Claude</span><span>CapCut</span><span>ElevenLabs</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Every dealer gets localized content without hiring an agency, establishing brand presence in every active province.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Posts per dealer/month</span><b>≥ 8 posts</b></li>
+        <li><span>Inquiries from shop posts</span><b>Tracked monthly</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Dealers altering specs → Lock spec &amp; warranty blocks; shops can edit only general copy.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="b3">
+  <div class="sys-head"><span class="code">B3</span><div class="sys-title"><p class="grp">Group B · Dealer Enablement</p><h3>Sales Staff Coaching Copilot</h3></div>
+    <div class="meta"><span>Start Month 3</span><span>Build 1 wk</span><span class="dots">Hard <i class="on"></i><i></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Showroom staff don't know EV specs and can't handle Chinese-brand skepticism, defaulting to familiar Japanese bikes.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>AI role-plays skeptical buyers so sales staff practice objection handling until fluent.</li>
+        <li>Mobile Q&amp;A sales pocket guide: specs, financing, warranty, charging.</li>
+        <li>Aggregates frequent staff questions to refine the next training cycle.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>Product manuals</span><span>Win points from A2</span><span>ChatGPT / Claude</span><span>LINE</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Sales staff sell with confidence from Week 1, scaling onboarding to new shops without on-site trainers every time.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Close rate pre vs post training</span><b>Must rise</b></li>
+        <li><span>Sales staff completing drills</span><b>100% of new shops</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>AI gives wrong specs → Use approved knowledge base only, with monthly random human audits.</p></div>
+    </div>
+  </div>
+</section></div></details>
+
+<!-- ============ GROUP C ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-c"><span class="L"><svg class="ic"><use href="#i-c"/></svg>C</span><div><h2>After-Sales Systems</h2><p>Goal: eliminate dealers' #1 fear about Chinese EVs</p></div></div><span class="cv6-n">3 Systems</span></summary><div class="cv6-b">
+
+<section class="sys" id="c1">
+  <div class="sys-head"><span class="code">C1</span><div class="sys-title"><p class="grp">Group C · After-Sales</p><h3>Mechanic Copilot</h3></div>
+    <div class="meta"><span>Start Month 3</span><span>Build 4–6 wks</span><span class="dots">Hard <i class="on"></i><i class="on"></i><i class="on"></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Service manuals are in Chinese; local mechanics don't know EV systems, escalating minor jobs to warranty claims and fueling bad word-of-mouth.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Translates Chinese service manuals &amp; error-code tables into Thai via AI, verified by Thai mechanics.</li>
+        <li>Indexes manuals and historical claim logs into a searchable RAG knowledge base.</li>
+        <li>Mechanics ask in LINE (e.g. "What is error E05?") or send photos of dashboard alerts/connectors.</li>
+        <li>Bot replies with step-by-step diagnostics citing exact manual pages.</li>
+        <li>Escalates uncertain cases or any battery/high-voltage issue directly to company engineers.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>Factory manuals</span><span>Error-code tables</span><span>Claims history</span><span>Claude / ChatGPT + Knowledge Base</span><span>LINE OA</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Cuts unnecessary claims, speeds customer turnaround, gives dealers 24/7 technical backup, and creates a moat few rivals offer.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Jobs resolved by shop mechanics</span><b>≥ 60%</b></li>
+        <li><span>Average repair time</span><b>−30%</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Hazardous repair advice → Strictly ban DIY instructions for battery/high-voltage work; always escalate to engineers · Mechanics must sign off manuals before launch.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="c2">
+  <div class="sys-head"><span class="code">C2</span><div class="sys-title"><p class="grp">Group C · After-Sales</p><h3>Claims analytics</h3></div>
+    <div class="meta"><span>Start Month 4</span><span>Build 2 wks</span><span class="dots">Hard <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Batch defects surface too late — by the time we notice, buyers are complaining online and we lack evidence to claim against the factory.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Reads all claim tickets and tags symptoms: battery · motor · controller · wiring.</li>
+        <li>Detects anomalies such as "Month X batch showing spike in controller failures".</li>
+        <li>Generates Chinese-language defect reports with supporting data for the factory.</li>
+        <li>Flags suspicious patterns such as one shop filing unusually frequent claims.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>Claim tickets</span><span>Batch/VIN numbers</span><span>Sheets / CRM</span><span>ChatGPT / Claude</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Protects brand reputation, supplies hard evidence for factory warranty recovery, and deters fraudulent claims.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Factory alert after trend detected</span><b>≤ 7 days</b></li>
+        <li><span>Claim rate per batch</span><b>Monthly report</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Incomplete claim forms → Enforce mandatory minimum fields in the claim form from Day 1.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="c3">
+  <div class="sys-head"><span class="code">C3</span><div class="sys-title"><p class="grp">Group C · After-Sales</p><h3>Spare Parts Forecasting</h3></div>
+    <div class="meta"><span>Start Months 4–6</span><span>Build 3–4 wks</span><span class="dots">Hard <i class="on"></i><i class="on"></i><i class="on"></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Parts from China take weeks; under-ordering leaves buyers stranded, while over-ordering traps cash in dead stock.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Combines unit sales by model, fleet age in market, and claims history.</li>
+        <li>Forecasts next month's spare-part demand by SKU and region.</li>
+        <li>Alerts when stock dips below safety buffer.</li>
+        <li>Calculates reorder lead time including freight and customs clearance.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>Sales data</span><span>Claims from C2</span><span>Inventory</span><span>Sheets / AI Analytics</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Customers don't wait, dealers protect their reputation, and working capital isn't tied up in slow-moving parts.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Claims with parts in Thailand stock</span><b>≥ 90%</b></li>
+        <li><span>Avg parts wait time</span><b>≤ 3 days</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Thin early data limits accuracy → Use factory-recommended safety stock for Months 1–3, then let AI tune levels.</p></div>
+    </div>
+  </div>
+</section></div></details>
+
+<!-- ============ GROUP D ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-d"><span class="L"><svg class="ic"><use href="#i-d"/></svg>D</span><div><h2>Dealer Network Management Systems</h2><p>Goal: a lean team manages a large network without silent dealer churn</p></div></div><span class="cv6-n">2 Systems</span></summary><div class="cv6-b">
+
+<section class="sys" id="d1">
+  <div class="sys-head"><span class="code">D1</span><div class="sys-title"><p class="grp">Group D · Network Care</p><h3>Dealer Health &amp; Early Churn Alerts</h3></div>
+    <div class="meta"><span>Start Month 3</span><span>Build 2 wks</span><span class="dots">Hard <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Dealers often stop selling quietly; by the time HQ notices, stock is stranded and local buyers have nowhere to service bikes.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Weekly scorecard per dealer: unit sales · leads received vs closed · response time · claims · aged inventory.</li>
+        <li>Assigns Green / Yellow / Red status.</li>
+        <li>Red flags: sales drop 2 consecutive weeks · routed leads ignored · inventory aged &gt;60 days.</li>
+        <li>Drafts turnaround actions for Red dealers: reallocate demo bikes · boost local ads · schedule refresher training.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>Data from B1</span><span>Sales data</span><span>Claims</span><span>Sheets / Looker Studio</span><span>ChatGPT / Claude</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>2–3 Dealer Managers + 3 central staff can oversee 30–50 dealers, save at-risk shops early, and give leadership a 1-page network health view.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Annual dealer churn rate</span><b>&lt; 10%</b></li>
+        <li><span>Red dealers recovered to Green</span><b>≥ 50%</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Dealers skip sales reporting → Tie reporting to tiered rebates and rely primarily on system-captured B1 data.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="d2">
+  <div class="sys-head"><span class="code">D2</span><div class="sys-title"><p class="grp">Group D · Network Care</p><h3>Meeting &amp; Store-Visit Copilot</h3></div>
+    <div class="meta"><span>Start Months 4–6</span><span>Build 2–3 days</span><span class="dots">Hard <i class="on"></i><i></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Verbal agreements during dealer visits go unrecorded, so nobody follows through.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Records audio of meetings or store visits.</li>
+        <li>AI summarizes decisions, action owners, and deadlines.</li>
+        <li>Posts the recap straight to the chat group and logs it to the dealer's CRM record.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>Voice recorder app</span><span>Voice transcription</span><span>ChatGPT / Claude</span><span>LINE · CRM</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Every meeting yields trackable action items, eliminates dropped commitments, and preserves dealer history even if staff rotate.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Agreed actions completed on time</span><b>≥ 80%</b></li>
+        <li><span>Time from meeting end to recap</span><b>≤ 5 min</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Recording without consent → Always notify and obtain permission before recording.</p></div>
+    </div>
+  </div>
+</section></div></details>
+
+<!-- ============ GROUP E ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-e"><span class="L"><svg class="ic"><use href="#i-e"/></svg>E</span><div><h2>Influencer &amp; Marketing System</h2><p>Goal: build brand awareness and drive buyers into dealer showrooms</p></div></div><span class="cv6-n">1 System</span></summary><div class="cv6-b">
+
+<section class="sys" id="e1">
+  <div class="sys-head"><span class="code">E1</span><div class="sys-title"><p class="grp">Group E · Influencer</p><h3>Vet · Brief · Audit · Listen · Measure</h3></div>
+    <div class="meta"><span>Start Month 2</span><span>Build 2 wks</span><span class="dots">Hard <i class="on"></i><i class="on"></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Blind influencer hiring buys views without knowing if buyers convert, and inaccurate spec claims create legal/reputation blowback.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Channel vetting: flags abnormally low view-to-follower ratios &amp; bot-like repetitive comments (fake engagement) · % Thai audience · prior competitor reviews · controversy history.</li>
+        <li>Mines comments under rival Chinese EV reviews to surface real fears: actual range, rain/flooding, spare parts.</li>
+        <li>Writes channel-native briefs addressing buyer fears and filming on-site at real dealer showrooms.</li>
+        <li>Pre-publish QA: transcribes drafts against official specs to catch wrong numbers or overclaims.</li>
+        <li>Post-publish: classifies comments into Praise / Question / Complaint and spins multiple ad copy variants from winning clips for A/B testing.</li>
+        <li>Attribution: consolidates per-creator tracking codes, inbound leads, and dealer sales into a weekly report.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>Channel analytics</span><span>Whisper (transcription)</span><span>ChatGPT / Claude</span><span>Per-creator tracking codes</span><span>Data from B1</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Influencer spend flows to creators who actually drive leads, clips stay factually compliant, and each video fuels multiple ads and dealer posts.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Clips passing spec check before launch</span><b>100%</b></li>
+        <li><span>Cost per inbound lead</span><b>Declining QoQ</b></li>
+        <li><span>Leads from creator codes</span><b>Tracked weekly</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Fake or AI-fabricated reviews → Strictly prohibited (illegal &amp; destroys trust) · Disclose sponsorship on every clip · Contract 3–6 month paid-ad whitelisting rights.</p></div>
+    </div>
+  </div>
+</section></div></details>
+
+<!-- ============ GROUP F ============ -->
+<details class="cv6" data-cv6="grp"><summary class="cv6-s"><div class="group-label" id="group-f"><span class="L"><svg class="ic"><use href="#i-f"/></svg>F</span><div><h2>China Factory Communication System</h2><p>Goal: fast communication with zero missed contract clauses</p></div></div><span class="cv6-n">1 System</span></summary><div class="cv6-b">
+
+<section class="sys" id="f1">
+  <div class="sys-head"><span class="code">F1</span><div class="sys-title"><p class="grp">Group F · China Factory</p><h3>Translation &amp; Preliminary Contract Review</h3></div>
+    <div class="meta"><span>Start Months 4–6</span><span>Ready immediately</span><span class="dots">Hard <i class="on"></i><i></i><i></i></span></div></div>
+  <div class="sys-body">
+    <div class="col">
+      <div><h4>Problem Solved</h4><p class="problem">Language barriers slow coordination, and critical clauses in Chinese contracts or quotes get overlooked.</p></div>
+      <div><h4>What AI Does</h4><ol class="flowlist">
+        <li>Thai ↔ Chinese translation for emails, WeChat chats, and technical specs.</li>
+        <li>Summarizes contracts &amp; quotes and flags risk clauses: warranty, penalties, delivery terms.</li>
+        <li>Translates C2 claim reports into Chinese for factory submission.</li>
+      </ol></div>
+      <div><h4>Data &amp; Tools</h4><div class="chips"><span>ChatGPT / Claude / Gemini</span><span>Factory documents</span></div></div>
+    </div>
+    <div class="col side">
+      <div class="value"><h4>Business Value</h4><p>Same-day factory responses, pre-signing risk detection, and data-backed warranty negotiations.</p></div>
+      <div class="kpis"><h4>Target KPIs*</h4><ul>
+        <li><span>Bilateral response time</span><b>&lt; 24 hrs</b></li>
+        <li><span>Risks caught before signing</span><b>Logged per contract</b></li>
+      </ul></div>
+      <div class="risk"><h4>Risk · Mitigation</h4><p>Mistranslated technical or legal terms → Mandatory human review every time; final contracts always vetted by legal counsel.</p></div>
+    </div>
+  </div>
+</section></div></details>
+
+<!-- CHANNELS -->
+<section class="block" id="channels">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">Channels</p>
+    <h2>FB + TikTok as core channels; YouTube anchors long-form reviews</h2>
+    <p class="muted">Launch media split (initial estimate, adjusted by live performance)</p>
+  </div><span class="cv6-n">3 Channels</span></summary><div class="cv6-b">
+  <div class="mix" role="img" aria-label="FB and IG 45 percent, TikTok 35 percent, YouTube 20 percent">
+    <div class="fb">FB + IG 45%</div><div class="tt">TikTok 35%</div><div class="yt">YT 20%</div>
+  </div>
+  <div class="chan">
+    <article><span class="pct">45%</span><h3>FB + IG (Meta)</h3><ul><li>Geo-targeted ads around dealer radius</li><li>Installment-inquiry chat leads routed into Bot B1</li><li>Retargeting video viewers</li></ul><p class="ai"><b>AI:</b> Multi-variant ad copy · chat lead qualification · per-dealer reporting</p></article>
+    <article><span class="pct">35%</span><h3>TikTok</h3><ul><li>Real rider &amp; daily-commuter clips</li><li>Local creators in dealer provinces</li><li>Rapid creative testing to scale winners</li></ul><p class="ai"><b>AI:</b> First-3-sec hooks · cutdowns from long reviews · comment mining</p></article>
+    <article><span class="pct">20%</span><h3>YouTube</h3><ul><li>1–2 flagship reviews capturing pre-purchase search intent</li><li>Shown to prospective dealers during recruitment pitches</li><li>Repurposed into Shorts</li></ul><p class="ai"><b>AI:</b> Pre-launch spec verification · SEO titles and descriptions</p></article>
+  </div>
+</div></details></section>
+
+<!-- ROADMAP -->
+<section class="block" id="roadmap">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">Build Sequence</p>
+    <h2>6 Months with Decision Gates at Every Phase</h2>
+  </div><span class="cv6-n">4 Phases</span></summary><div class="cv6-b">
+  <div class="road">
+    <article><span class="m">Month 1</span><h3>Build Dealer Pipeline</h3><ul><li>Central Data Hub</li><li>A1 · A2 · A3</li></ul><div class="gate"><span>Gate: 300+ dealer roster &amp; visits on track to sign 6 dealers by Day 90</span></div></article>
+    <article><span class="m">Month 2</span><h3>Feed Buyer Leads</h3><ul><li>A4 · B1 · E1</li><li>Flagship Review Videos</li></ul><div class="gate"><span>Gate: Pilot dealers signed &amp; live lead routing started</span></div></article>
+    <article><span class="m">Month 3</span><h3>Lock Down After-Sales</h3><ul><li>C1 · D1 · B3</li></ul><div class="gate"><span>Gate: Pilot dealers hit sales targets → Approve scale-up</span></div></article>
+    <article><span class="m">Months 4–6</span><h3>Scale &amp; Optimize</h3><ul><li>C2 · C3 · B2</li><li>D2 · F1</li><li>Expand to 12 dealers (Day 180)</li></ul><div class="gate"><span>Gate: Low dealer churn &amp; spare-parts lead time on target</span></div></article>
+  </div>
+</div></details></section>
+
+<!-- BUDGET -->
+<section class="block" id="budget">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">Budget &amp; Team</p>
+    <h2>Start Lean, Automate Later</h2>
+    <p class="muted">Prices from official vendor pricing pages, checked Nov 30, 2026 (USD at 33.7 THB, EUR at ~39 THB). Rates may change — re-verify before payment.</p>
+  </div><span class="cv6-n">9 Items</span></summary><div class="cv6-b">
+  <div class="tbl">
+    <table class="rcard-m">
+      <thead><tr><th>Item</th><th>Pilot Phase</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Item">LINE OA (1 central account)</td><td data-l="Pilot Phase">Basic 1,280 THB (15,000 msgs) · Pro 1,780 THB (35,000 msgs) + VAT</td><td data-l="Notes">Reports indicate free reply messages cap at 25,000/mo from Feb 1, 2027 — verify LINE's official notice first</td></tr>
+        <tr><td data-l="Item">Paid AI (1–2 seats)</td><td data-l="Pilot Phase">Claude Pro ~674 THB · ChatGPT Business ~674–843 THB · Google AI Pro 750 THB / seat</td><td data-l="Notes">Official pricing checked Nov 30, 2026 · Converted at 33.7 THB/USD</td></tr>
+        <tr><td data-l="Item">Automation</td><td data-l="Pilot Phase">n8n Starter ~780 THB · Zapier Pro ~674 THB · Make ~300–360 THB</td><td data-l="Notes">Make pricing from secondary source; unverified on official site</td></tr>
+        <tr><td data-l="Item">Dealer list scraping (A1)</td><td data-l="Pilot Phase">Outscraper first 500 free, then ~100 THB / 1,000 shops · Apify Starter ~640 THB</td><td data-l="Notes">One-time cost during list build, not recurring monthly</td></tr>
+        <tr><td data-l="Item">Dealer CRM</td><td data-l="Pilot Phase">HubSpot / Zoho free tier (2–3 seats) · Zoho Standard ~472 THB/seat</td><td data-l="Notes">Start on free tier</td></tr>
+        <tr><td data-l="Item"><b>Total Software Tools</b></td><td data-l="Pilot Phase"><b>Lean ~2,500–4,000 THB/mo · Full ~8,000–12,000 THB/mo</b></td><td data-l="Notes">Excludes AI API usage, paid media, and influencer fees</td></tr>
+        <tr><td data-l="Item">Role: Systems &amp; Data Ops Lead</td><td data-l="Pilot Phase">1 person</td><td data-l="Notes">Proficient in Make/n8n; no programmer required</td></tr>
+        <tr><td data-l="Item">Role: C1 Content Verification Mechanic</td><td data-l="Pilot Phase">Part-time</td><td data-l="Notes">Must know EV electrical systems</td></tr>
+        <tr><td data-l="Item">Influencer Budget (separate from tools)</td><td data-l="Pilot Phase">Micro 5,000–10,000 · Mid 10,000–30,000 THB/post</td><td data-l="Notes">2024 rate cards; current live rates may be higher</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note"><b>Shortcut:</b> Run manually with Google Sheets + ChatGPT/Claude first; automate only after workflows stabilize to avoid sinking cost before proof.</p>
+</div></details></section>
+
+<!-- GUARDRAILS -->
+<section class="block" id="guardrails">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">Governance &amp; Guardrails</p>
+    <h2>5 Rules Enforced from Day 1</h2>
+  </div><span class="cv6-n">5 Rules</span></summary><div class="cv6-b">
+  <div class="guards">
+    <div class="guard"><span class="gi"><svg class="ic"><use href="#i-shield"/></svg></span><h3>Personal Data (PDPA)</h3><p>Buyers must opt in before data collection; never input customer data into free AI tiers that train on user inputs.</p></div>
+    <div class="guard"><span class="gi"><svg class="ic"><use href="#i-shield"/></svg></span><h3>AI Hallucinations</h3><p>Bots answer strictly from approved company docs; if unknown, reply "Let me connect you with our team" — never guess specs, pricing, or warranty.</p></div>
+    <div class="guard"><span class="gi"><svg class="ic"><use href="#i-shield"/></svg></span><h3>Battery Safety</h3><p>All battery and high-voltage work must be escalated to engineers.</p></div>
+    <div class="guard"><span class="gi"><svg class="ic"><use href="#i-shield"/></svg></span><h3>External Communications</h3><p>Messages to dealers, buyers, and influencers require human review before sending, at least during launch.</p></div>
+    <div class="guard"><span class="gi"><svg class="ic"><use href="#i-shield"/></svg></span><h3>Hard Measurement</h3><p>Every system has defined KPIs; if numbers don't move after 2 months, pause or fix it.</p></div>
+  </div>
+</div></details></section>
+
+<!-- APPENDIX PROMPTS -->
+<section class="block" id="prompts">
+  <details class="cv6" data-cv6="sec"><summary class="cv6-s"><div class="sec-head">
+    <p class="eyebrow">Appendix · For Operations Team</p>
+    <h2>Ready-to-Use AI Prompts</h2>
+  </div><span class="cv6-n">3 Prompts</span></summary><div class="cv6-b">
+
+  <div class="prompt">
+    <div class="prompt-head"><h3>A1 · Score Dealers from Google Maps Data</h3><button type="button" class="copy" id="copy-a1" data-target="p-a1">Copy</button></div>
+<pre id="p-a1">You are an EV motorcycle dealer network development manager in Thailand.
+The shop data below comes from Google Maps (name, rating, review count, 10 review excerpts).
+Score out of 100 using these weights: Mechanics/repair 25 · Location 20 · Rating+volume 15 · Prior EV/Chinese bike sales 15 · Non-exclusive to majors 15 · Display space 10.
+Output a table: Shop Name | Sub-scores | Total | Grade A/B/C | Review Evidence (short quote) | Store-Visit Talking Points.
+If any criterion lacks data, enter "No data" — never guess.
+[Paste shop data]</pre>
+  </div>
+
+  <div class="prompt">
+    <div class="prompt-head"><h3>B1 · Buyer Lead Bot System Prompt</h3><button type="button" class="copy" id="copy-b1" data-target="p-b1">Copy</button></div>
+<pre id="p-b1">You are the chat assistant for EV motorcycle brand [Brand Name].
+Answer strictly from the attached knowledge base (specs, pricing, financing, warranty, dealer list).
+Conversation flow:
+1) Greet briefly and ask one by one: budget · installment or cash · delivery or city commute · district/province.
+2) Recommend up to 2 suitable models with a 1-line rationale each.
+3) Offer a test ride at the nearest dealer and request name &amp; phone (state that details will be shared with the dealer for callback and ask for consent).
+4) Output a 3-line dealer handoff summary: Name/Phone · Model + Budget · Preferred callback window.
+Never: guess unlisted prices/specs · promise discounts · give battery repair advice.
+If unsure: reply "Let me hand you over to our team" and alert staff.</pre>
+  </div>
+
+  <div class="prompt">
+    <div class="prompt-head"><h3>E1 · Pre-Publish Influencer Video Audit</h3><button type="button" class="copy" id="copy-e1" data-target="p-e1">Copy</button></div>
+<pre id="p-e1">Below are the review video transcript and official spec sheet for [Model Name].
+Audit every sentence mentioning numbers or features and output a table:
+Timestamp | Spoken Claim | Official Spec | Match / Mismatch / Overclaim | Suggested Replacement Line.
+Focus on: range per charge · top speed · charge time · battery warranty · water resistance · price/installment.
+If a claim has no matching spec data, enter "Not verifiable" — never guess.
+[Paste transcript]
+[Paste spec table]</pre>
+  </div>
+</div></details></section>
+
+<footer>
+  * All KPIs are baseline target assumptions used to set direction and will be recalibrated after piloting 6 dealers (signed by Day 90) · Budgets, channel splits, and scoring weights are recommended starting defaults · TIS standards and EV incentives must be verified with relevant agencies in the current year.
+</footer>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var el=document.getElementById(btn.getAttribute('data-target'));
+      var text=el.textContent;
+      var done=function(){btn.textContent='Copied';setTimeout(function(){btn.textContent='Copy';},1600);};
+      var fallback=function(){
+        var r=document.createRange();r.selectNodeContents(el);
+        var s=window.getSelection();s.removeAllRanges();s.addRange(r);
+        btn.textContent='Text selected — press Ctrl/Cmd+C';
+      };
+      try{
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,fallback);}
+        else{fallback();}
+      }catch(e){fallback();}
+    });
+  });
+})();
+</script>
+<script id="cv6-js">
+(function(){
+var D='details[data-cv6]';
+function idOf(h){if(!h||h.length<2)return null;try{return decodeURIComponent(h.slice(1))}catch(e){return h.slice(1)}}
+function reveal(t){if(!t)return false;var hit=false,d=t.parentElement;
+ for(;d;d=d.parentElement){if(d.tagName==='DETAILS'&&d.hasAttribute('data-cv6')&&!d.open){d.open=true;hit=true}}
+ var own=null;try{own=t.querySelector(':scope>'+D)}catch(e){}
+ if(own&&!own.open){own.open=true;hit=true}
+ if(t.matches&&t.matches(D)&&!t.open){t.open=true;hit=true}
+ return hit}
+function go(h,scroll){var id=idOf(h);if(!id)return;var t=document.getElementById(id);if(!t)return;
+ if(reveal(t)||scroll){requestAnimationFrame(function(){t.scrollIntoView({block:'start'})})}}
+if(location.hash){var id0=idOf(location.hash),t0=id0&&document.getElementById(id0);
+ if(t0&&reveal(t0)){window.addEventListener('load',function(){var r=t0.getBoundingClientRect();if(r.top<-4||r.top>innerHeight*0.6)t0.scrollIntoView({block:'start',behavior:'instant'})})}}
+window.addEventListener('hashchange',function(){go(location.hash,false)});
+document.addEventListener('click',function(e){
+ var b=e.target.closest&&e.target.closest('[data-cv6-act]');
+ if(b){var o=b.getAttribute('data-cv6-act')==='open';[].forEach.call(document.querySelectorAll(D),function(d){d.open=o});return}
+ var a=e.target.closest&&e.target.closest('a[href*="#"]');if(!a)return;
+ var u;try{u=new URL(a.getAttribute('href'),location.href)}catch(x){return}
+ if(u.origin!==location.origin||u.pathname!==location.pathname||!u.hash)return;
+ var id=idOf(u.hash),t=id&&document.getElementById(id);if(t)reveal(t)},true);
+window.addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll(D),function(d){d.open=true})});
+})();
+</script><!--v8:pjs--><script id="v8-print">(function(){addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll('details:not([open])'),function(d){if(!d.closest('#evnav')){d.setAttribute('open','');d.setAttribute('data-v8p','1')}})});addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details[data-v8p]'),function(d){d.removeAttribute('open');d.removeAttribute('data-v8p')})});function tap(){[].forEach.call(document.querySelectorAll('a,button'),function(a){if(a.closest('#evnav,#frame,.v8bar'))return;var r=a.getBoundingClientRect();if(!r.width||r.height>=30)return;var cs=getComputedStyle(a);if(cs.display==='inline'){a.style.paddingBlock='6px';}else{a.style.minHeight='32px';if(cs.display==='block'||cs.display==='inline-block'){a.style.display=cs.display==='block'?'flex':'inline-flex';a.style.alignItems='center';}}})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',tap);else tap();})();</script><!--/v8:pjs--><!--v8:ix--><script id="v8-ixjs">
+(function(){
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches, D=document;
+function sk(el){return el.closest('#evnav,.v8bar,#frame,script,style,svg,table,#ixsec,noscript')}
+/* ---------- tables ---------- */
+var NUM=/^[−\-+]?\s?[฿$]?\s?\d[\d,]*(\.\d+)?\s?(%|฿|THB|K|M|B|units?|shops?|dealers?|x)?$/i;
+function num(t){t=t.replace(/[\s,฿$%]|THB|units?|shops?|dealers?|x|K|M|B/gi,'').replace('−','-');var v=parseFloat(t);return isNaN(v)?null:v}
+var CH={'A':'A','B':'B','C':'C','High':'C','Medium':'B','Mid':'B','Base':'B','Low':'A','Good':'A','Poor':'C','Bad':'C','Pass':'A','Watch':'B','Fail':'C'};
+var used={};
+[].forEach.call(D.querySelectorAll('table'),function(t){
+ if(t.closest('#frame,.sl'))return; t.classList.add('ixt');
+ var rows=[].slice.call(t.rows); if(!rows.length)return;
+ if(!t.tHead&&rows[0].querySelector('th'))rows[0].classList.add('ixhead');
+ var head=t.tHead?t.tHead.rows[0]:(rows[0].querySelector('th')?rows[0]:null);
+ var body=rows.filter(function(r){return r!==head&&!(t.tHead&&t.tHead.contains(r))});
+ var ncol=Math.max.apply(null,rows.map(function(r){return r.cells.length}));
+ if(ncol>=4)t.classList.add('ixwide');
+ for(var c=0;c<ncol;c++){
+  var cells=body.map(function(r){return r.cells[c]}).filter(Boolean);
+  var nums=cells.filter(function(td){return NUM.test(td.textContent.trim())});
+  if(cells.length&&nums.length>=Math.max(2,cells.length*0.6)){
+   var vals=nums.map(function(td){return num(td.textContent.trim())});
+   var hasNeg=vals.some(function(v){return v<0}), mx=Math.max.apply(null,vals.map(Math.abs));
+   var h=head&&head.cells[c]?head.cells[c].textContent:'';
+   if(head&&head.cells[c])head.cells[c].classList.add('ixn');
+   nums.forEach(function(td,i){td.classList.add('ixn');var v=vals[i];
+    if(v<0)td.classList.add('ixneg');else if(hasNeg&&/profit|net|cash|operating/i.test(h)&&v>0)td.classList.add('ixpos');
+    if(!hasNeg&&mx>0&&nums.length>=3&&!/year|quarter|no\.|#|rank/i.test(h)){td.classList.add('ixbarc');td.style.setProperty('--w',Math.max(4,Math.round(Math.abs(v)/mx*100))+'%')}
+   });
+  } else if(cells.length>=3){
+   var map=cells.map(function(td){var x=td.textContent.trim();return CH[x]?x:null});
+   if(map.filter(Boolean).length>=cells.length*0.6){
+    cells.forEach(function(td,i){var x=map[i];if(!x||td.querySelector('.ixchip'))return;td.innerHTML='<span class="ixchip '+CH[x]+'">'+td.innerHTML+'</span>'});
+    var keys={};map.forEach(function(x){if(x)keys[x]=CH[x]});
+    var leg=D.createElement('div');leg.className='ixleg';leg.setAttribute('aria-hidden','true');
+    leg.innerHTML='Color = Level: '+Object.keys(keys).map(function(k){return '<span class="ixchip '+keys[k]+'">'+k+'</span>'}).join('');
+    var host=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t; if(!host.previousElementSibling||!host.previousElementSibling.classList.contains('ixleg'))host.parentNode.insertBefore(leg,host);
+   }
+  }
+ }
+ body.forEach(function(r){var f=(r.cells[0]&&r.cells[0].textContent||'').trim();if(/^(Total|All|Base|Mid|Ours|We\b|Recommended)/i.test(f)||/Recommended|★/i.test(f))r.classList.add('ixhl')});
+ /* filter chips: first categorical text column with 2–6 values, table ≥8 rows, page has no own filter */
+ if(body.length>=8&&!D.querySelector('main select,main input[type=search],[data-f]')){
+  for(var c2=0;c2<ncol;c2++){var hh=head&&head.cells[c2]?head.cells[c2].textContent.trim():'';
+   if(!/grade|level|region|country|group|category|type|status|stance|origin/i.test(hh))continue;
+   var vs={};body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();if(x&&x.length<=24)vs[x]=(vs[x]||0)+1});
+   var ks=Object.keys(vs);if(ks.length<2||ks.length>6)continue;
+   var bar=D.createElement('div');bar.className='ixflt';bar.setAttribute('role','group');bar.setAttribute('aria-label','Filter by '+hh);
+   ['All'].concat(ks).forEach(function(k,i){var b=D.createElement('button');b.type='button';b.textContent=k+(i?' · '+vs[k]:'');b.setAttribute('aria-pressed',i?'false':'true');
+    b.onclick=function(){[].forEach.call(bar.children,function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+     body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();r.hidden=!(i===0||x===k)})};bar.appendChild(b)});
+   var hst=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t;hst.parentNode.insertBefore(bar,hst);break;}
+ }
+});
+/* ---------- counters ---------- */
+var TOK=/\d[\d,]*(\.\d+)?/g, cs=[];
+var SC=D.querySelector('main')?'main *, header *, .hero *':'body *';[].forEach.call(D.querySelectorAll(SC),function(el){
+ if(el.children.length||sk(el)||/^H[1-4]$/.test(el.tagName)||el.closest('h1,h2,h3,h4,a,button,summary'))return; var t=el.textContent.trim(); var kp=el.closest('.stats,.st,.kpi,.kpis,.kp,.stat,.rs-kpi,.score,.rk,.big,.num'); var fs=parseFloat(getComputedStyle(el).fontSize); if(!t||t.length>26||!(kp?/\d/:/\d\d|\d,\d/).test(t))return;
+ if(kp?fs<16:fs<22)return; if(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/i.test(t))return;
+ if(/^(25|20)\d\d$/.test(t)||/[A-Za-z]\d/.test(t)||/^0\d+$/.test(t))return;
+ el.setAttribute('data-ixfinal',el.textContent);cs.push(el)});
+function fmt(s,p){var dec=(s.split('.')[1]||'').length,v=parseFloat(s.replace(/,/g,''))*p;var o=v.toFixed(dec);if(s.indexOf(',')>-1){var a=o.split('.');a[0]=a[0].replace(/\B(?=(\d{3})+(?!\d))/g,',');o=a.join('.')}return o}
+function run(el){var fin=el.getAttribute('data-ixfinal');if(RM){el.textContent=fin;return}var t0=null,dur=1100;
+ function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=p<1?fin.replace(TOK,function(m){return fmt(m,e)}):fin;if(p<1)requestAnimationFrame(f);else el.setAttribute('data-ixdone','1')}
+ requestAnimationFrame(f)}
+/* ---------- charts & bars ---------- */
+var figs=[].slice.call(D.querySelectorAll('.v8c, .v8fig svg')).filter(function(x){return !x.closest('#frame')});
+var bars=[].slice.call(D.querySelectorAll('[class*=bar][style*="width"]')).filter(function(x){return !x.closest('#frame,#evnav,#ixsec')&&/width:\s*\d/.test(x.getAttribute('style'))});
+if(!RM){figs.forEach(function(f){f.classList.add('ixgrow','ixpre');[].forEach.call(f.querySelectorAll('rect'),function(r){var w=+r.getAttribute('width'),h=+r.getAttribute('height');if(Math.max(w,h)>20&&!r.classList.contains('sf'))r.setAttribute('data-o',w>h?'h':'v')})});bars.forEach(function(b){b.classList.add('ixgoW');b.classList.add('ixpreW')})}
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var x=e.target;io.unobserve(x);
+ if(x.hasAttribute('data-ixfinal'))run(x);else if(x.classList.contains('ixpre')){x.classList.remove('ixpre');x.classList.add('ixgo')}else if(x.classList.contains('ixpreW'))x.classList.remove('ixpreW')})},{threshold:.2}):null;
+cs.concat(figs,bars).forEach(function(x){io?io.observe(x):(x.classList&&x.classList.remove('ixpre','ixpreW'))});
+function finish(){cs.forEach(function(el){el.textContent=el.getAttribute('data-ixfinal')});figs.forEach(function(f){f.classList.remove('ixpre')});bars.forEach(function(b){b.classList.remove('ixpreW')})}
+addEventListener('beforeprint',finish); window.ixFinish=finish;
+/* ---------- section nav + progress ---------- */
+var MS=D.querySelectorAll('main').length===1?D.querySelector('main'):D.body;var hs=[].slice.call(MS.querySelectorAll('h2')).filter(function(h){return !sk(h)&&h.textContent.trim()&&(h.offsetParent!==null||h.closest('details'))});
+if(hs.length>=3&&D.documentElement.scrollHeight>innerHeight*1.6){
+ var nav=D.createElement('nav');nav.id='ixsec';nav.setAttribute('aria-label','On this page');var inn=D.createElement('div');inn.className='ixi';
+ var pr=D.createElement('div');pr.id='ixprog';pr.setAttribute('aria-hidden','true');
+ hs.forEach(function(h,i){if(!h.id)h.id='ixh'+i;h.style.scrollMarginTop='64px';var a=D.createElement('a');a.href='#'+h.id;a.onclick=function(){var d=h.closest('details');if(d&&!d.open)d.open=true};var full=h.textContent.trim().replace(/\s+/g,' ').replace(/^\d+\s*·\s*/,'');a.title=full;var lab=full;if(full.length>34){var cut=full.split(/\s(?:[·(→—–-])\s?|\s\(|:\s/)[0].trim();if(cut.length>=6&&cut.length<=30)lab=cut;else{lab='';try{var sg=new Intl.Segmenter('th',{granularity:'word'});for(var w of sg.segment(full)){if((lab+w.segment).length>28)break;lab+=w.segment}}catch(e){lab=full.slice(0,28)}lab=lab.replace(/[\s·:(]+$/,'')}}a.textContent=lab;inn.appendChild(a)});
+ nav.appendChild(inn);nav.appendChild(pr);setTimeout(function(){if(inn.offsetHeight>100)inn.classList.add('ixsc')},0);var m=D.querySelector('main');if(m)m.parentNode.insertBefore(nav,m);else{var bb=D.querySelector('.v8bar')||D.getElementById('evnav');bb.parentNode.insertBefore(nav,bb.nextSibling)}
+ var as=[].slice.call(inn.children);
+ function upd(){var y=scrollY+90,cur=0;hs.forEach(function(h,i){var r=(h.offsetParent?h:h.closest('details')).getBoundingClientRect();if(r.top+scrollY<=y)cur=i});as.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  var mxs=D.documentElement.scrollHeight-innerHeight;pr.style.width=(mxs>0?Math.min(100,scrollY/mxs*100):0)+'%'}
+ addEventListener('scroll',upd,{passive:true});upd();
+}
+})();
+</script><!--/v8:ix--></body></html>

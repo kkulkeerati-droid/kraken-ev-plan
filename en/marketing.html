@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Funnel &amp; Marketing Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&amp;family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600&amp;display=swap"><style id="evnav-css">
+#evnav{position:relative;z-index:50;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;max-width:100%}
+#evnav .evi{display:flex;align-items:center;gap:10px;max-width:1180px;margin:0 auto;padding:8px 16px;overflow-x:auto;scrollbar-width:none}
+#evnav .evi::-webkit-scrollbar{display:none}
+#evnav a{flex:none;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.2;padding:8px 12px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+#evnav a:hover{color:#fff;border-color:#2F8CFF}
+#evnav a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}
+#evnav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px}
+#evnav a.evb b{color:#B8F23A}
+#evnav a:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}
+</style>
+<style>
+:root{--bg:#F2F5F8;--surface:#FFFFFF;--ink:#0B0F14;--muted:#4B5866;--line:#D3DBE3;--blue:#1F6FE0;--bluebg:#E3EEFD;--lime:#4F7A00;--limebg:#EAF7CF;--amber:#9A5B00;--amberbg:#FCEFD6;color-scheme:light}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0B0F14;--surface:#141B23;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--blue:#4C9BFF;--bluebg:#132538;--lime:#B8F23A;--limebg:#1E2A10;--amber:#F2B65A;--amberbg:#2E2210;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B0F14;--surface:#141B23;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--blue:#4C9BFF;--bluebg:#132538;--lime:#B8F23A;--limebg:#1E2A10;--amber:#F2B65A;--amberbg:#2E2210;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;font-size:16px;line-height:1.65;overflow-wrap:anywhere}
+h1,h2,h3{font-family:Mitr,sans-serif;font-weight:500;line-height:1.3;margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding:32px 16px 56px}
+h1{font-size:clamp(26px,5vw,40px)}
+.lede{color:var(--muted);max-width:70ch;margin:8px 0 0}
+.toc{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.toc a{font-size:14px;text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;color:var(--ink)}
+section.blk{margin-top:44px}
+section.blk>h2{font-size:clamp(22px,4vw,30px)}
+section.blk>p.sub{color:var(--muted);margin:6px 0 18px;max-width:72ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button,.qf button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true],.qf button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.lane{display:grid;gap:10px}
+.stage{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.stage .sh{padding:16px;background:var(--bluebg);border-right:1px solid var(--line)}
+.stage .sh b{display:block;font-family:Mitr,sans-serif;font-weight:500;font-size:20px;color:var(--blue)}
+.stage .sh span{font-size:13px;color:var(--muted)}
+.stage .sb{padding:14px 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px 18px}
+.stage .sb div{font-size:14.5px}
+.stage .sb i{display:block;font-style:normal;font-size:12px;letter-spacing:.03em;color:var(--muted);margin-bottom:2px}
+.stage .sb code{font-family:inherit;background:var(--limebg);color:var(--lime);border-radius:6px;padding:0 6px;font-size:13px;white-space:nowrap}
+.arrow{text-align:center;color:var(--muted);font-size:18px;line-height:1}
+.flywheel{margin-top:14px;padding:14px 16px;border:1px dashed var(--blue);border-radius:12px;background:var(--surface);font-size:14.5px}
+.qf{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.months{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.mo{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.mo header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.mo h3{font-size:20px}
+.mo .ph{font-size:12px;border-radius:999px;padding:2px 10px;background:var(--limebg);color:var(--lime);white-space:nowrap}
+.mo .goal{font-size:14px;color:var(--muted);margin:0 0 8px}
+.mo ul{margin:0;padding-left:18px;font-size:14.5px}
+.mo li{margin:3px 0}
+.mo .ev{margin-top:10px;display:grid;gap:6px}
+.mo .ev a,.mo .ev span{display:block;font-size:13.5px;text-decoration:none;border-radius:8px;padding:6px 10px;background:var(--amberbg);color:var(--amber)}
+.mo .ev a:hover{text-decoration:underline}
+.mo .ev .pol{background:var(--bluebg);color:var(--blue)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--muted);font-weight:600;white-space:nowrap;background:var(--bg)}
+td.nw{white-space:nowrap}
+.gr{display:inline-block;min-width:22px;text-align:center;border-radius:6px;font-size:12px;font-weight:600;padding:1px 6px}
+.gA{background:var(--limebg);color:var(--lime)}.gB{background:var(--bluebg);color:var(--blue)}.gC{background:var(--amberbg);color:var(--amber)}
+.est{font-size:12px;color:var(--amber)}
+.note{margin-top:22px;padding:14px 16px;border-left:4px solid var(--lime);background:var(--surface);border-radius:8px;font-size:14px;color:var(--muted)}
+@media (max-width:560px){.stage{grid-template-columns:1fr}.stage .sh{border-right:0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:baseline}}
+</style>
+<style id="cv6-css">
+details[data-cv6]{min-width:0}
+details[data-cv6]>summary.cv6-s{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;padding:6px 0;min-height:44px;-webkit-tap-highlight-color:transparent;border-radius:10px}
+details[data-cv6]>summary.cv6-s::-webkit-details-marker{display:none}
+details[data-cv6]>summary.cv6-s::marker{content:""}
+details[data-cv6]>summary.cv6-s>:first-child{flex:1 1 auto;min-width:0;margin:0!important}
+details[data-cv6]>summary.cv6-s>.cv6-t{font-weight:600;font-size:1.05em;line-height:1.35;color:var(--ink)}
+details[data-cv6]>summary.cv6-s .cv6-n{flex:none;font-size:13px;line-height:1;padding:6px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--panel,var(--surface,transparent));white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:500;letter-spacing:0;text-transform:none;transition:border-color .15s,color .15s}
+details[data-cv6]>summary.cv6-s::after{content:"";flex:none;width:8px;height:8px;margin:0 8px 4px 4px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s ease}
+details[data-cv6][open]>summary.cv6-s::after{transform:rotate(225deg);margin-bottom:-4px}
+details[data-cv6]>summary.cv6-s:hover .cv6-n{border-color:var(--muted);color:var(--ink)}
+details[data-cv6]>summary.cv6-s:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+details[data-cv6][open]>summary.cv6-s{margin-bottom:12px}
+details[data-cv6]:not([open])>summary.cv6-s>:first-child p:not(.eyebrow):not(.grp){display:none}
+details[data-cv6]>.cv6-b{min-width:0}
+details[data-cv6="card"]>summary.cv6-s{min-height:0;padding:2px 0}
+details[data-cv6="card"][open]>summary.cv6-s{margin-bottom:8px}
+details[data-cv6="card"]>.cv6-b{display:grid;gap:8px}
+details[data-cv6="sub"]{margin-top:18px}
+details[data-cv6="grp"]{margin:40px 0 0}
+details[data-cv6="grp"][open]>summary.cv6-s{margin-bottom:16px}
+details[data-cv6="list"]{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 0}
+details[data-cv6="list"][open]{padding-bottom:12px}
+.cv6-bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin:12px 0 0}
+.cv6-btn{font:inherit;font-size:14px;line-height:1.2;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel,var(--surface,transparent));color:var(--ink);cursor:pointer}
+.cv6-btn:hover{border-color:var(--muted)}
+.cv6-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){details[data-cv6]>summary.cv6-s::after{transition:none}}
+
+section.blk>details[data-cv6]>summary>h2,section.blk>details[data-cv6]>.cv6-b>h2{font-size:clamp(22px,4vw,30px)}
+section.blk>details[data-cv6]>summary>p.sub,section.blk>details[data-cv6]>.cv6-b>p.sub{color:var(--muted);margin:6px 0 18px;max-width:72ch}
+</style><!--ux6--><style id="ux6-css">@media (max-width:640px){a:not([class]),a.go{padding-block:10px}button,summary,select,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]){min-height:40px}a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:40px}.vdots button{position:relative;width:26px;height:40px;min-height:40px;background:none!important;outline:0!important}.vdots button::before{content:"";position:absolute;left:7px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--vline)}.vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}:root{--bg:#F2F5F8;--surface:#FFFFFF;--panel:#FFFFFF;--surface-2:#E8EDF2;--sunk:#EEF2F6;--chip:#E8EDF2;--chipbg:#E8EDF2;--ink:#0B0F14;--muted:#4B5866;--line:#D3DBE3;--lime:#4a7000;--fd:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fb:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fn:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-display:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-body:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-num:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-mono:"IBM Plex Sans Thai Looped",system-ui,sans-serif;}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}}:root[data-theme="dark"]{--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif}h1,h2,h3{font-family:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif}.n,td.n,.num,.kpi b{font-variant-numeric:tabular-nums}thead th:not(#_){font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);background:var(--bg);white-space:nowrap}th,td{overflow-wrap:normal;word-break:normal;min-width:60px}table p,table li{overflow-wrap:normal}.n span[title]{white-space:nowrap}span.dt:not(#_),span.tagm:not(#_){display:inline-block;max-width:100%}.tw,.tablewrap,div.tbl{overflow-x:auto;max-width:100%}.flywheel{border-radius:14px}.tw{border-radius:14px}.note{border-radius:14px}body{overflow-wrap:break-word}p,li{overflow-wrap:anywhere}table p,table li{overflow-wrap:normal}</style><!--/ux6--><!--ux6--><style id="ux6-head">#evnav.ux6nav{position:relative;z-index:1000;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;max-width:100%}#evnav.ux6nav .ux6-in{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;max-width:1180px;margin:0 auto;padding:6px 16px;overflow:visible}#evnav.ux6nav a{flex:none;display:flex;align-items:center;min-height:40px;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.25;padding:8px 12px;border-radius:10px;white-space:nowrap;border:1px solid transparent;background:none}#evnav.ux6nav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px;gap:6px}#evnav.ux6nav a.evb b{color:#B8F23A}#evnav.ux6nav .ux6-gs{display:flex;flex-wrap:wrap;gap:6px}#evnav.ux6nav details{position:relative}#evnav.ux6nav summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid #24303C;color:#C9D4DF;font-size:14px;line-height:1.25;white-space:nowrap;user-select:none}#evnav.ux6nav summary::-webkit-details-marker{display:none}#evnav.ux6nav summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}#evnav.ux6nav details[open]>summary::after{transform:translateY(2px) rotate(-135deg)}#evnav.ux6nav summary:hover,#evnav.ux6nav details[open]>summary{color:#fff;border-color:#2F8CFF}#evnav.ux6nav .cur>summary{background:#B8F23A;border-color:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav a:focus-visible,#evnav.ux6nav summary:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}#evnav.ux6nav .ux6-p{position:absolute;top:calc(100% + 6px);left:0;min-width:230px;display:grid;gap:2px;padding:6px;background:#141B23;border:1px solid #2F8CFF;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.38);z-index:1001}#evnav.ux6nav .ux6-g:last-child .ux6-p{left:auto;right:0}#evnav.ux6nav .ux6-p a{border-radius:8px;padding:10px 12px}#evnav.ux6nav .ux6-p a:hover{background:#1F2A36;color:#fff}#evnav.ux6nav .ux6-p a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav .ux6-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}@media (max-width:640px){#evnav.ux6nav .ux6-in{padding:6px 12px;gap:4px}#evnav.ux6nav .ux6-gs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:4px;padding-bottom:4px}#evnav.ux6nav details{position:static;min-width:0}#evnav.ux6nav summary{justify-content:center;text-align:center;white-space:normal;border-radius:10px;font-size:12.5px;line-height:1.2;padding:6px 4px;min-height:44px;height:100%}#evnav.ux6nav summary::after{display:none}#evnav.ux6nav .ux6-p,#evnav.ux6nav .ux6-g:last-child .ux6-p{top:auto;left:12px;right:12px;min-width:0;margin-top:6px}}</style><!--/ux6--><!--v8:css--><style id="v8-css">
+.v8c{--c1:#1F6FE0;--c2:#3F7A00;--c3:#C2410C;--c4:#6D28D9;--neg:#B42318;--tx:#0B0F14;--mu:#4B5866;--ln:#D3DBE3;--bgc:#FFFFFF;--soft:#EEF3F8;
+ font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;display:block}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}}
+:root[data-theme="dark"] .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}
+.v8c .t{fill:var(--tx)} .v8c .m{fill:var(--mu)} .v8c .g{stroke:var(--ln);stroke-width:1}
+.v8c .b1{fill:var(--c1)} .v8c .b2{fill:var(--c2)} .v8c .b3{fill:var(--c3)} .v8c .b4{fill:var(--c4)} .v8c .bn{fill:var(--neg)}
+.v8c .s1{stroke:var(--c1)} .v8c .s2{stroke:var(--c2)} .v8c .s3{stroke:var(--c3)}
+.v8c .bg{fill:var(--bgc)} .v8c .sf{fill:var(--soft)}
+.v8c text{font-size:13px} .v8c .sm{font-size:12px} .v8c .lg{font-size:16px;font-weight:600} .v8c .xl{font-size:20px;font-weight:600}
+.v8fig{min-width:0;max-width:100%;box-sizing:border-box;margin:20px 0;padding:16px;border:1px solid var(--v8ln,#D3DBE3);border-radius:14px;background:var(--v8bg,#fff);color:var(--v8tx,#0B0F14)}
+.v8dark .v8fig{--v8ln:#D3DBE3;--v8bg:#fff;--v8tx:#0B0F14}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}}
+:root[data-theme="dark"] .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}
+.v8fig h3{font-family:Mitr,sans-serif;font-weight:500;font-size:18px;line-height:1.35;margin:0 0 4px}
+.v8fig .v8sub{margin:0 0 10px;font-size:14px;opacity:.85}
+.v8fig figcaption{font-size:13px;line-height:1.55;margin-top:8px;opacity:.85}
+.v8fig .v8tag{display:inline-block;font-size:12px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-right:6px}
+.v8scroll{max-width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.v8scroll svg{width:100%;height:auto}
+
+.v8bar{background:#FFF4D6;color:#3D2E00;border-bottom:1px solid #E7C66B;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;font-size:13px;line-height:1.4}
+.v8bar .v8bi{max-width:1180px;margin:0 auto;padding:2px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px}
+.v8bar b{font-weight:600;color:#7A1F00}
+.v8bar i{font-style:normal;background:#fff;border:1px dashed #C9A24A;border-radius:6px;padding:0 6px}
+.v8bar a{color:#3D2E00;display:inline-flex;align-items:center;min-height:30px;text-decoration:underline}
+.v8priv{max-width:1180px;margin:14px auto 0;padding:12px 16px;border-radius:12px;border:1px solid #E7A23B;background:#FFF8EC;color:#4A2C00;font-size:14px;line-height:1.6}
+.v8priv b{color:#8A3B00}
+.v8ai{position:absolute;right:10px;bottom:10px;line-height:1.3;font-size:12px;background:rgba(6,9,12,.72);color:#fff;border-radius:999px;padding:3px 10px;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif}
+figure[data-img6]{position:relative}
+.v8wrap{max-width:1180px;min-width:0;width:100%;box-sizing:border-box;margin:0 auto;padding:0 16px}
+@media screen{p a:not([class]),li a:not([class]),td a:not([class]),dd a:not([class]),span a:not([class]),small a:not([class]),figcaption a,.source a,.src a,label a:not([class]),h3 a:not([class]),h4 a:not([class]),div.note a:not([class]){padding-block:4px}
+ a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:28px}
+ .vdots button{position:relative;width:22px;height:28px;min-height:28px;background:none!important;outline:0!important;border:0!important}
+ .vdots button::before{content:"";position:absolute;left:5px;top:8px;width:12px;height:12px;border-radius:50%;background:#9FB0C0}
+ .vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}
+@page{size:A4;margin:12mm 12mm 16mm}
+@media print{
+ #evnav,.ux6nav,.vbar,.vdots,.vhint,.vnote,#prev,#next,.v8noprint,.cs-tools,.filters{display:none!important}
+ html,body{background:#fff!important;color:#111!important}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none!important;animation:none!important;transition:none!important}
+ .v8bar{position:fixed;left:0;right:0;bottom:0;background:#fff!important;border:0;border-top:1px solid #999;color:#333;font-size:8.5pt}
+ .v8bar a{min-height:0}
+ body{padding-bottom:8mm}
+ details::details-content{content-visibility:visible!important;display:block!important;height:auto!important}
+ main > section + section,.wrap > section + section,body > section + section,main > .sec + .sec{break-before:page}
+ h1,h2,h3{break-after:avoid}
+ tr,figure,.v8fig,.card,.box,.st,.kp{break-inside:avoid}
+ .v8scroll{overflow:visible!important}.v8scroll svg{min-width:0!important;max-width:100%!important;width:100%!important}
+ table{font-size:9.5pt}
+ .tw,.tablewrap,div.tbl{overflow:visible!important}
+ a{color:inherit!important}
+ img{max-width:100%!important}
+ .v8sum .v8grid{grid-template-columns:1fr!important}
+}
+</style><!--/v8:css--><!--v8:ixcss--><style id="v8-ix">
+:root{--ixh:#E3ECF6;--ixz:#F6F9FC;--ixbar:rgba(47,140,255,.16);--ixneg:#B3261E;--ixpos:#2E6B00;--ixhl:#FFF6D6;--ixhlb:#E0A800;
+--ixA:#DDF5C4;--ixAt:#1F4D00;--ixB:#FFEFC2;--ixBt:#6B4A00;--ixC:#FFE0DC;--ixCt:#8A1C12;--ixN:#E8EDF2;--ixNt:#26323D}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}}
+:root[data-theme="dark"]{--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}
+body:not(.deckpg) table.ixt{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums}
+body:not(.deckpg) table.ixt thead th,body:not(.deckpg) table.ixt tr.ixhead>*{background:var(--ixh)!important;color:var(--ink,#0B0F14);font-weight:600;position:sticky;top:0;z-index:2;text-align:left;padding:10px 12px;border-bottom:2px solid var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt td{padding:10px 12px;border-bottom:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);vertical-align:top}
+body:not(.deckpg) table.ixt tbody tr:nth-child(even) td{background:var(--ixz)}
+body:not(.deckpg) table.ixt td.ixn,body:not(.deckpg) table.ixt th.ixn{text-align:right;white-space:nowrap}
+body:not(.deckpg) table.ixt td.ixneg{color:var(--ixneg);font-weight:600}
+body:not(.deckpg) table.ixt td.ixpos{color:var(--ixpos);font-weight:600}
+body:not(.deckpg) table.ixt td.ixbarc{background-image:linear-gradient(90deg,var(--ixbar) var(--w),transparent var(--w))!important;background-repeat:no-repeat}
+body:not(.deckpg) table.ixt tr.ixhl td{background:var(--ixhl)!important;font-weight:600}
+body:not(.deckpg) table.ixt tr.ixhl td:first-child{box-shadow:inset 4px 0 0 var(--ixhlb)}
+body:not(.deckpg) table.ixt tbody tr:hover td{filter:brightness(.97)}
+@media (max-width:760px){body:not(.deckpg) table.ixt.ixwide td:first-child,body:not(.deckpg) table.ixt.ixwide th:first-child{position:sticky;left:0;z-index:1;box-shadow:2px 0 0 var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt.ixwide thead th:first-child{z-index:3}}
+.ixchip{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;line-height:1.5;white-space:nowrap}
+.ixchip.A{background:var(--ixA);color:var(--ixAt)}.ixchip.B{background:var(--ixB);color:var(--ixBt)}.ixchip.C{background:var(--ixC);color:var(--ixCt)}.ixchip.N{background:var(--ixN);color:var(--ixNt)}
+.ixchip.A::before{content:"●"}.ixchip.B::before{content:"◐"}.ixchip.C::before{content:"○"}
+.ixleg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 8px;font-size:13px;color:var(--muted,#4B5866)}
+.ixflt{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.ixflt button{min-height:36px;padding:4px 14px;border-radius:999px;border:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);color:var(--ink,#0B0F14);font:inherit;font-size:14px;cursor:pointer}
+.ixflt button[aria-pressed=true]{background:#0B0F14;color:#B8F23A;border-color:#0B0F14}
+.card,.box,.v8fig,.st,.kpi,.cardx{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:hover,.box:hover,.v8fig:hover,.st:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(11,15,20,.12)}
+.card:active,.box:active{transform:translateY(-1px)}
+main>*,main section,main details,main .pbb{min-width:0}
+.tw{overflow-x:auto;max-width:100%}
+#ixsec{contain:inline-size;min-width:0;max-width:100%;position:sticky;top:0;z-index:900;background:color-mix(in srgb,var(--bg,#F2F5F8) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line,#D3DBE3)}
+#ixsec .ixi{display:flex;gap:6px;overflow-x:auto;max-width:1180px;margin:0 auto;padding:6px 16px;scrollbar-width:none}
+#ixsec .ixi::-webkit-scrollbar{display:none}
+@media (min-width:900px){#ixsec .ixi{flex-wrap:wrap;overflow:visible}}
+@media (min-width:900px){#ixsec .ixi.ixsc{flex-wrap:nowrap;overflow-x:auto;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}}
+@media (max-width:899px){#ixsec .ixi{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+#ixsec a{flex:none;display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border-radius:999px;color:var(--muted,#4B5866);text-decoration:none;font-size:14px;white-space:nowrap;border:1px solid transparent}
+#ixsec a.on{background:#0B0F14;color:#B8F23A}
+#ixsec a:focus-visible{outline:3px solid #2F8CFF;outline-offset:2px}
+#ixprog{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,#2F8CFF,#B8F23A)}
+.ixgrow rect[data-o]{transform-box:fill-box;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.ixgrow rect[data-o=v]{transform-origin:50% 100%}.ixgrow rect[data-o=h]{transform-origin:0 50%}
+.ixpre rect[data-o=v]{transform:scaleY(0)}.ixpre rect[data-o=h]{transform:scaleX(0)}
+.ixpre polyline,.ixpre path.v8l{stroke-dasharray:1600;stroke-dashoffset:1600}
+.ixgo polyline,.ixgo path.v8l{stroke-dashoffset:0;transition:stroke-dashoffset 1.4s ease}
+.ixpreW{width:0!important}
+.ixgoW{transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.ixlead{margin:0 0 18px;border-radius:16px;overflow:hidden;position:relative;background:#0B0F14}
+.ixlead img{display:block;width:100%;height:auto;aspect-ratio:21/8;object-fit:cover}
+@media (max-width:640px){.ixlead img{aspect-ratio:16/10}}
+@media (prefers-reduced-motion:reduce){.card,.box,.v8fig,.st{transition:none}.ixpre rect[data-o]{transform:none}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0}.ixpreW{width:auto!important}}
+@media print{#ixsec,#ixprog,.ixflt{display:none!important}.ixpre rect[data-o]{transform:none!important}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0!important}
+body:not(.deckpg) table.ixt thead th{position:static}tr[hidden]{display:table-row!important}}
+</style><!--/v8:ixcss--><!--uxt--><style>
+body:not(.deckpg) table.ixt td.ixbarc,table td.ixbarc{background-size:100% 6px!important;background-position:0 calc(100% - 3px)!important;background-repeat:no-repeat!important}
+table.rcard-all{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-all thead{display:none}
+table.rcard-all tbody{display:grid;gap:10px}
+table.rcard-all tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px 16px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-all td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-all td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-all td:first-child{grid-column:1/-1;font-size:16px}
+table.rcard-all td:first-child::before{display:none}
+table.rcard-all td:empty,table.rcard-all td[data-e]{display:none}
+.tw:has(>table.rcard-all),.tw:has(>table.rcard-m){overflow:visible!important;border:0!important;background:none!important}
+@media (max-width:760px){
+table.rcard-m{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-m thead{display:none}
+table.rcard-m tbody{display:grid;gap:10px}
+table.rcard-m tr{display:grid;grid-template-columns:1fr;gap:6px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-m td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-m td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-m td:first-child{font-size:16px}
+table.rcard-m td:first-child::before{display:none}
+table.rcard-m td:empty,table.rcard-m td[data-e]{display:none}
+.uxhint{display:block!important}
+}
+table.rdense{font-size:13.5px}
+table.rdense th,table.rdense td{padding:8px 7px!important}
+@media (min-width:761px){table.rdense{min-width:0!important;width:100%!important}}
+.mini svg,.mini svg.v8c{min-width:0!important;max-width:100%!important}.mini a,.mini>*{min-width:0}
+.uxhint{display:none;font-size:12.5px;color:var(--muted,#4B5866);margin:4px 0}
+</style><!--/uxt--><!--ux7:start--><link rel="stylesheet" href="../ux7.css" id="ux7-css"><script src="../ux7.js" defer data-page="marketing" id="ux7-js"></script><!--ux7:end--><link rel="stylesheet" href="../assets/fg-brand.css"><script src="../assets/lang-switch.js" defer></script></head>
+<body class="v8dark">
+<!--ux6--><style id="r22-nw">#evnav i.nw{font-style:normal;font-size:10px;font-weight:700;background:#B8F23A;color:#0B0F14;border-radius:999px;padding:1px 6px;margin-left:4px;vertical-align:1px}.r22note{box-sizing:border-box;max-width:100%;background:#FFF4D6;color:#3B2A00;border-bottom:1px solid #E2C877;font:500 13.5px/1.55 "IBM Plex Sans Thai Looped",system-ui,sans-serif;padding:8px 16px}.r22note>div{max-width:1148px;margin:0 auto}.r22note a{color:#0B4FB3;font-weight:600}.r22note b{font-weight:700}</style><nav id="evnav" class="ux6nav" aria-label="Main Menu"><div class="ux6-in"><a class="evb" href="index.html"><b>⚡</b> EV Dealer Network Plan</a><div class="ux6-gs"><details class="ux6-g"><summary>Overview</summary><div class="ux6-p"><a href="index.html">Home</a><a href="proposal.html">Company Proposal <i class="nw">New</i></a><!--v8:navsum--><a href="summary.html">1-Page Summary (Read First)</a><!--/v8:navsum--><!--v8:navceo--><a href="ceo.html">CEO Checklist</a><!--/v8:navceo--><a href="deck.html">Slides</a><a href="plan.html">Full Plan</a><!--v8:navsrc--><a href="sources.html">All Sources</a><!--/v8:navsrc--></div></details><details class="ux6-g cur"><summary>Strategy &amp; Market<span class="ux6-sr"> (Current section)</span></summary><div class="ux6-p"><a href="survey-ev.html">EV Market Survey · KRAKEN <i class="nw">New</i></a><a href="marketing.html" aria-current="page">Funnel + Marketing Plan</a><a href="agency.html">Agency</a><a href="kol.html">KOL 20</a><a href="product.html">Our Models</a><a href="win2027.html">2027 Market Capture Plan</a></div></details><details class="ux6-g"><summary>Dealer Network</summary><div class="ux6-p"><a href="dealers.html">200 Target Dealers</a><a href="terms.html">Dealer Terms</a><a href="competitors.html">Competitors</a><a href="playbook.html">Competitor Playbook</a></div></details><details class="ux6-g"><summary>Business &amp; Finance</summary><div class="ux6-p"><a href="business.html">Rider Rental + Business Plan</a><a href="finance.html">3-Year Financial Forecast</a><a href="risk.html">Risks</a><a href="ask.html">Approval Request</a></div></details></div><!--v8:navreq--><style id="ux6-req-css">#evnav.ux6nav a.ux6-req{box-sizing:border-box;max-width:100%;background:#2F8CFF;color:#fff;font-weight:600;border:2px solid #B8F23A;border-radius:999px;padding:8px 16px;gap:6px;min-height:40px;box-shadow:0 0 0 3px rgba(184,242,58,.30)}#evnav.ux6nav a.ux6-req:hover{background:#1F6FE0;color:#fff}#evnav.ux6nav a.ux6-req[aria-current=page]{background:#B8F23A;color:#0B0F14;border-color:#2F8CFF;box-shadow:0 0 0 3px rgba(47,140,255,.40)}@media (max-width:640px){#evnav.ux6nav a.ux6-req{width:100%;justify-content:center;white-space:normal;text-align:center;min-height:44px;margin:2px 0 4px}}</style><a class="ux6-req" href="data-request.html">Info Needed from Company</a><!--/v8:navreq--></div></nav><script id="ux6-navjs">(function(){var n=document.getElementById("evnav");if(!n)return;var ds=[].slice.call(n.querySelectorAll("details"));function shut(x){ds.forEach(function(d){if(d!==x)d.open=false})}ds.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)shut(d)})});document.addEventListener("click",function(e){if(!n.contains(e.target))shut(null)});document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;ds.forEach(function(d){if(d.open){d.open=false;d.querySelector("summary").focus()}})});n.addEventListener("focusout",function(e){var t=e.relatedTarget;if(t&&!n.contains(t))shut(null)});})();</script><!--/ux6--><!--v8:bar--><!--/v8:bar-->
+<main class="wrap"><!--v8:ixlead--><figure class="ixlead"><img src="../img/funnel-1-rider-sees-review.jpg" alt="Rider watching reviews on a smartphone with an electric motorcycle parked behind" width="1600" height="610" decoding="async"></figure><!--/v8:ixlead-->
+<h1>Full Funnel + Marketing Plan Dec 2026 – Dec 2027</h1>
+<p class="lede">This business requires acquiring two customer groups in parallel: dealerships to become partners, and riders who buy bikes from those shops. Without walk-in buyers, dealers stop selling; without dealers, buyer demand is lost. This page maps both tracks together and ties them to trade expos and government policies.</p><!--img6--><style>.pimg{margin:22px 0 6px;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(10,30,40,.14);background:#1a2a33;line-height:0}.pimg img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.art.pimg{padding:0;max-width:none;background:#1a2a33}@media (max-width:560px){.pimg{border-radius:12px;margin:16px 0 4px}}</style><figure class="pimg" data-img6="marketing"><img src="../img/marketing.jpg" alt="Showroom content shoot with videographer on gimbal and presenter introducing the EV motorcycle" width="1600" height="900" loading="eager" decoding="async"></figure><!--/img6-->
+<nav class="toc" aria-label="On this page"><a href="#funnel">Customer Journey</a><a href="#calendar">13-Month Plan</a><a href="#events">Trade Shows</a><a href="#policy">Gov. Policy</a></nav>
+
+<section class="blk" id="funnel">
+<h2>Dual Customer Journeys</h2>
+<p class="sub">Each stage lists primary channels, AI systems used (codes match the master plan), and metrics to track. Specific KPI targets are set at the Month 1 decision gate using real pilot-dealer data rather than arbitrary guesses.</p>
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-lane="dealer">Dealer Track (B2B)</button>
+<button role="tab" aria-selected="false" data-lane="rider">Rider Track (B2C)</button>
+</div>
+<div class="lane" data-lane="dealer">
+<div class="stage"><div class="sh"><b>1 Discover</b><span>Who should be a dealer</span></div><div class="sb"><div><i>Channels</i>Google Maps · Motorcycle shop FB groups · Trade expo lead lists</div><div><i>AI System</i><code>A1</code> Dealer scoring · <code>A2</code> Competitor intel</div><div><i>Metrics</i>Qualified dealers per province</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>2 Outreach</b><span>Start conversations</span></div><div class="sb"><div><i>Channels</i>Phone · LINE · Shop walk-ins · B2B expo booths</div><div><i>AI System</i><code>A3</code> Outreach drafting assistant (human-sent)</div><div><i>Metrics</i>Reply rate · Meetings booked</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>3 Evaluate</b><span>Address dealer objections</span></div><div class="sb"><div><i>Channels</i>Prospect dealer LINE OA · Showroom/pilot visits · Importer briefings</div><div><i>AI System</i><code>A4</code> LINE bot answering margin, spare parts &amp; warranty queries</div><div><i>Metrics</i>Dealers requesting proposals · Top objections</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>4 Sign</b><span>Onboard as dealer</span></div><div class="sb"><div><i>Requirements</i>Clear margins · Minimum stock · Spare parts &amp; battery warranty (internal terms)</div><div><i>AI System</i>Competitor offer comparison from <code>A2</code></div><div><i>Metrics</i>Signed dealers · Time from first contact to signing</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>5 Launch</b><span>Feed Buyer Leads</span></div><div class="sb"><div><i>Channels</i>Hyperlocal ads · Provincial rider KOLs · Ready-to-post dealer content</div><div><i>AI System</i><code>B1</code> Lead-routing bot · <code>B2</code> Content engine · <code>B3</code> Sales staff training</div><div><i>Metrics</i>Leads routed to dealers · Monthly unit sales per dealer</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>6 Retain</b><span>Prevent dealer churn</span></div><div class="sb"><div><i>Channels</i>Field visits · Quarterly dealer meetings · Factory trips</div><div><i>AI System</i><code>D1</code> Sales-drop alerts · <code>D2</code> Field-visit assistant · <code>C1–C3</code> Tech, claims &amp; parts</div><div><i>Metrics</i>Reordering dealers · Claim resolution time</div></div></div>
+</div>
+<div class="lane" data-lane="rider" hidden>
+<div class="stage"><div class="sh"><b>1 Aware</b><span>First brand impression</span></div><div class="sb"><div><i>Channels</i>TikTok rider KOLs · FB/IG Reels · Motor expo booths</div><div><i>AI System</i><code>E1</code> KOL vetting &amp; briefing · <code>B2</code> Video production</div><div><i>Metrics</i>Views · Cost per 1,000 reach (CPM)</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>2 Interest</b><span>Is it worth it?</span></div><div class="sb"><div><i>Core content</i>Monthly electricity vs. fuel cost · Battery safety · Service locations</div><div><i>AI System</i><code>B1</code> 24/7 FB/LINE chat bot</div><div><i>Metrics</i>Inbound chats · Cost per chat</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>3 Test Ride</b><span>Visit the showroom</span></div><div class="sb"><div><i>Channels</i>Book test ride at nearest dealer · Booth test rides</div><div><i>AI System</i><code>B1</code> Locate nearest dealer and route customer contact</div><div><i>Metrics</i>Test rides booked · Actual show-ups</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>4 Purchase</b><span>Close at dealership</span></div><div class="sb"><div><i>Closing levers</i>EV subsidy eligibility (if model qualifies) · Financing · Battery warranty</div><div><i>AI System</i><code>B3</code> Sales scripts for dealer staff</div><div><i>Metrics</i>Post-test-ride close rate</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>5 Ownership</b><span>After-Sales</span></div><div class="sb"><div><i>Channels</i>After-sales LINE OA · Dealer service centers</div><div><i>AI System</i><code>C1</code> Mechanic assistant · <code>C2</code> Claims analytics · <code>C3</code> Spare Parts Forecasting</div><div><i>Metrics</i>Claims per 100 units · Parts lead time</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>6 Advocacy</b><span>Reviews &amp; referrals</span></div><div class="sb"><div><i>Channels</i>Dealer Google Maps reviews · Real owner clips · Referral codes</div><div><i>AI System</i><code>E1</code> Social listening</div><div><i>Metrics</i>New reviews per dealer · Referral-driven sales</div></div></div>
+</div>
+<p class="flywheel"><b>The Flywheel Connecting Both Tracks</b> Routing real buyers to dealers is why new shops sign on, and having more dealers makes provincial ads more cost-effective. Proven unit sales per dealer from pilot shops are therefore the single strongest proof point when recruiting the next wave.</p>
+</section>
+
+<!--v8:gantt--><figure class="v8fig" id="v8-gantt"><h3>13 Months: Sign 6 dealers by Day 90 (1–3 live selling), then scale to 12 dealers post-Day 180 gate</h3><p class="v8sub">Plan Phases &amp; Key Milestones Dec 2026 – Dec 2027</p><div class="v8scroll"><svg class="v8c " viewbox="0 0 900 282" style="min-width:900px;max-width:1440px" role="img" aria-labelledby="v8t6 v8d6" xmlns="http://www.w3.org/2000/svg"><title id="v8t6">13-Month Plan: Dec 2026 – Dec 2027</title><desc id="v8d6">System Setup Dec 26–Jan · Pilot 1–3 Dealers Feb–Apr · Lead Feeding May–Jul · New Provinces Aug–Sep · Year-End Push Oct–Dec 27 · Gates: Mar Day 90 Gate · Motor Show · Jun Day 180 Gate · TFBO · Dec 27 Motor Expo · Year-End Review</desc><text class="m sm" x="236.2" y="26" text-anchor="middle">Dec '26</text><text class="m sm" x="288.7" y="26" text-anchor="middle">Jan</text><text class="m sm" x="341.2" y="26" text-anchor="middle">Feb</text><text class="m sm" x="393.6" y="26" text-anchor="middle">Mar</text><text class="m sm" x="446.1" y="26" text-anchor="middle">Apr</text><text class="m sm" x="498.5" y="26" text-anchor="middle">May</text><text class="m sm" x="551.0" y="26" text-anchor="middle">Jun</text><text class="m sm" x="603.5" y="26" text-anchor="middle">Jul</text><text class="m sm" x="655.9" y="26" text-anchor="middle">Aug</text><text class="m sm" x="708.4" y="26" text-anchor="middle">Sep</text><text class="m sm" x="760.8" y="26" text-anchor="middle">Oct</text><text class="m sm" x="813.3" y="26" text-anchor="middle">Nov</text><text class="m sm" x="865.8" y="26" text-anchor="middle">Dec '27</text><line class="g" x1="210.0" x2="210.0" y1="36" y2="232"/><line class="g" x1="262.5" x2="262.5" y1="36" y2="232"/><line class="g" x1="314.9" x2="314.9" y1="36" y2="232"/><line class="g" x1="367.4" x2="367.4" y1="36" y2="232"/><line class="g" x1="419.8" x2="419.8" y1="36" y2="232"/><line class="g" x1="472.3" x2="472.3" y1="36" y2="232"/><line class="g" x1="524.8" x2="524.8" y1="36" y2="232"/><line class="g" x1="577.2" x2="577.2" y1="36" y2="232"/><line class="g" x1="629.7" x2="629.7" y1="36" y2="232"/><line class="g" x1="682.2" x2="682.2" y1="36" y2="232"/><line class="g" x1="734.6" x2="734.6" y1="36" y2="232"/><line class="g" x1="787.1" x2="787.1" y1="36" y2="232"/><line class="g" x1="839.5" x2="839.5" y1="36" y2="232"/><line class="g" x1="892.0" x2="892.0" y1="36" y2="232"/><text class="t" x="200" y="61.0" text-anchor="end" font-weight="600">Plan Phase</text><rect class="b4" x="212.0" y="43" width="100.9" height="26" rx="5"/><text x="262.5" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">System Setup</text><rect class="b1" x="316.9" y="43" width="153.4" height="26" rx="5"/><text x="393.6" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">Pilot 1–3 Dealers</text><rect class="b2" x="474.3" y="43" width="153.4" height="26" rx="5"/><text x="551.0" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">Feed Buyer Leads</text><rect class="b3" x="631.7" y="43" width="100.9" height="26" rx="5"/><text x="682.2" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">Expand New Provinces</text><rect class="b1" x="736.6" y="43" width="153.4" height="26" rx="5"/><text x="813.3" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">Year-End Sales Push</text><text class="t sm" x="200" y="92.0" text-anchor="end">Dealer DB + Outreach</text><rect class="sf" x="212.0" y="80" width="520.6" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="124.0" text-anchor="end">LINE OA Lead Routing</text><rect class="sf" x="212.0" y="112" width="678.0" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="156.0" text-anchor="end">Rider KOLs (Wave 1 · Wave 2)</text><rect class="sf" x="264.5" y="144" width="415.7" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="188.0" text-anchor="end">TIS Battery Certificates</text><rect class="sf" x="264.5" y="176" width="258.3" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="220.0" text-anchor="end">After-Sales: Techs + Claims</text><rect class="sf" x="579.2" y="208" width="310.8" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><path class="b3" d="M393.6 235 l7 7 l-7 7 l-7 -7z"/><text class="t sm" x="393.6" y="266" text-anchor="middle">Day-90 Gate · Motor Show</text><path class="b3" d="M551.0 235 l7 7 l-7 7 l-7 -7z"/><text class="t sm" x="551.0" y="266" text-anchor="middle">Day-180 Gate · TFBO</text><path class="b3" d="M865.8 235 l7 7 l-7 7 l-7 -7z"/><text class="t sm" x="855.8" y="266" text-anchor="end">Motor Expo · Year Review</text></svg></div><figcaption>Source: Monthly plan on this page · 90 / 180-day decision gates per approval brief · Some 2027 trade expo dates are TBA</figcaption></figure><!--/v8:gantt--><section class="blk" id="calendar">
+<details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>13-Month Marketing Plan</h2><span class="cv6-n">13 Months</span></summary><div class="cv6-b">
+<p class="sub">Divided into 5 phases: Setup → Pilot → Lead Routing → Scale → Year-End Push. Each month aligns with trade expos (orange) and policies or seasonal events (blue). Expo and policy data researched Nov 30, 2026; unannounced dates follow prior-year windows and must be reconfirmed with organizers.</p>
+<div class="qf" role="group" aria-label="Filter by phase">
+<button aria-pressed="true" data-q="all">All</button><button aria-pressed="false" data-q="q0">Dec 2026</button><button aria-pressed="false" data-q="q1">Jan–Mar</button><button aria-pressed="false" data-q="q2">Apr–Jun</button><button aria-pressed="false" data-q="q3">Jul–Sep</button><button aria-pressed="false" data-q="q4">Oct–Dec</button>
+</div>
+<div class="months"><article class="mo" data-q="q0"><header><h3>Dec 2026</h3><span class="ph">System Setup</span></header><p class="goal">Prepare dealer database and lead-capture channels before spending ad budget</p><ul><li>Score motorcycle shops from Google Maps across the first 3–5 provinces (A1)</li><li>Launch LINE OA + customer chatbot (B1) and install ad attribution tracking</li><li>Shortlist first 3 rider KOLs from the Top 20 list and request quotes</li><li>Use 12.12 for small-budget test ads to benchmark cost per chat</li></ul><div class="ev"><a href="https://www.motorexpo.co.th/en/show_information/concept" target="_blank" rel="noopener">🎪 Thailand International Motor Expo 2026 · Dec 2, 2026</a><span class="pol">🏛 Track Excise Dept. draft revisions to EV 3/3.5 terms</span><span class="pol">📅 12.12 Online Shopping Day</span></div></article><article class="mo" data-q="q1"><header><h3>Jan 2027</h3><span class="ph">System Setup</span></header><p class="goal">Secure pilot dealers willing to hold serious talks</p><ul><li>Contact high-scoring shops (A3) with human-sent outreach</li><li>First video batch &quot;Monthly electricity vs. fuel cost&quot; using latest fuel prices</li><li>Submit battery test results for TIS certification ahead of May</li></ul><div class="ev"><span class="pol">🏛 Battery TIS standard may take effect around May 2027 — start certification prep</span></div></article><article class="mo" data-q="q1"><header><h3>Feb 2027</h3><span class="ph">Pilot</span></header><p class="goal">Go live with 1–3 pilot dealerships</p><ul><li>Meet pilot dealers to finalize margins, stock, and claims terms</li><li>3 rider KOLs publish videos; run hyperlocal ads around pilot shops</li><li>Bot routes buyers to nearest dealer (B1); begin tracking unit sales per shop</li></ul><div class="ev"><span class="pol">📅 Chinese New Year Feb 6, 2027 (calendar estimate, unconfirmed)</span></div></article><article class="mo" data-q="q1"><header><h3>Mar 2027</h3><span class="ph">Pilot</span></header><p class="goal">Prove real per-dealer sales numbers ahead of Motor Show</p><ul><li>Decision gate: Set KPI targets from real pilot-dealer performance</li><li>Motor Show: Run joint test-ride zone with dealers or meet prospect dealers</li><li>Capture test-ride leads and route them to nearest local dealers</li></ul><div class="ev"><a href="https://www.showsbee.com/fairs/73334-Smart-Delivery-Expo-2027.html" target="_blank" rel="noopener">🎪 Smart Delivery Expo 2027 / Smart Retail Expo 2027 · Mar 3, 2027</a><a href="https://cantonfair.net/event/53989-evcharge-live-thailand-2027-bangkok" target="_blank" rel="noopener">🎪 EVCharge Live Thailand 2027 · Mar 4, 2027</a><a href="https://www.nationthailand.com/business/automobile/40064727" target="_blank" rel="noopener">🎪 48th Bangkok International Motor Show · Mar 22, 2027</a></div></article><article class="mo" data-q="q2"><header><h3>Apr 2027</h3><span class="ph">Pilot</span></header><p class="goal">Convert Motor Show leads into closed sales</p><ul><li>Follow up with test-ride leads within 7 days via LINE OA</li><li>Songkran campaign: short-distance trips or city commuting (never overpromise range)</li><li>Pitch Phase 2 dealers using proven pilot-shop numbers</li></ul><div class="ev"><span class="pol">📅 Songkran Apr 13–15 (traditional dates; official public holidays TBA)</span></div></article><article class="mo" data-q="q2"><header><h3>May 2027</h3><span class="ph">Feed Buyer Leads</span></header><p class="goal">Phase 2 dealers launch sales and receive system-routed leads</p><ul><li>Back-to-school content: student commuting bikes (avoid exaggerated safety claims)</li><li>Train dealer sales staff with closing scripts (B3)</li><li>Once battery standard is mandatory, pivot messaging to &quot;TIS-certified battery&quot;</li></ul><div class="ev"><span class="pol">🏛 Battery TIS enforcement expected this month (pending Cabinet approval)</span><span class="pol">📅 Back to School (2027 dates TBA)</span></div></article><article class="mo" data-q="q2"><header><h3>Jun 2027</h3><span class="ph">Feed Buyer Leads</span></header><p class="goal">Recruit new dealers via franchise expo</p><ul><li>Exhibit at TFBO &quot;Open an EV Motorcycle Dealership&quot; backed by real pilot-dealer metrics</li><li>Prospect dealer LINE bot (A4) handles post-expo inquiries</li><li>Rainy-season content: waterproofing and battery safety</li></ul><div class="ev"><a href="https://expolume.com/expo/thailand-franchise-and-business-opportunities-tfbo/" target="_blank" rel="noopener">🎪 Thailand Franchise &amp; Business Opportunities · Jun 10, 2027</a><span class="pol">📅 Rainy Season Begins Jun–Oct</span></div></article><article class="mo" data-q="q3"><header><h3>Jul 2027</h3><span class="ph">Feed Buyer Leads</span></header><p class="goal">Close TFBO dealer leads and source charging partners</p><ul><li>Attend ASIA Sustainable Energy Week to meet charging partners</li><li>Launch after-sales systems: mechanic assistant &amp; claims analytics (C1–C2)</li><li>Mid-year review: flag underperforming dealers with D1 alerts</li></ul><div class="ev"><a href="https://asew-expo.com/enewsletter/2027/02/ASE2027_02_EN.html" target="_blank" rel="noopener">🎪 ASIA Sustainable Energy Week 2027 · Jul 7, 2027</a><a href="https://www.autospinn.com/2026/07/fast-auto-show-2026-150279" target="_blank" rel="noopener">🎪 FAST Auto Show Thailand 2027 · Date TBA</a></div></article><article class="mo" data-q="q3"><header><h3>Aug 2027</h3><span class="ph">Scale</span></header><p class="goal">Expand into new provinces with high dealer scores</p><ul><li>Run Round 2 dealer scoring in new provinces (A1)</li><li>BIG Motor Sale: booth booking promo with local dealer pickup if network is ready</li><li>Round 2 KOLs: re-hire proven top performers from Round 1</li></ul><div class="ev"><a href="https://www.sanook.com/auto/100595/" target="_blank" rel="noopener">🎪 BIG Motor Sale 2027 · Date TBA</a></div></article><article class="mo" data-q="q3"><header><h3>Sep 2027</h3><span class="ph">Scale</span></header><p class="goal">Book year-end expo space and retain existing dealers</p><ul><li>Contact Motor Expo organizers for booth space and pricing (handled by company)</li><li>Quarterly dealer meeting to share sales results and content</li><li>Forecast spare parts demand ahead of year-end peak (C3)</li></ul><div class="ev"><span class="pol">🏛 Track status of &quot;"Kon La Khan Plus"&quot; — if approved, update pricing messaging</span></div></article><article class="mo" data-q="q4"><header><h3>Oct 2027</h3><span class="ph">Year-End Push</span></header><p class="goal">Drive year-end sales via daily operating cost and service</p><ul><li>KRAKEN is CBU-imported and ineligible for EV 3.5 · Do NOT use &quot;"claim subsidy before year-end"&quot;</li><li>Produce real-owner review videos from pilot dealerships</li><li>Prepare inventory and team for year-end expo</li></ul><div class="ev"><span class="pol">🏛 EV 3.5 motorcycles: sell by Dec 31, 2027, register by Jan 31, 2028 (EV Board resolution Jul 30, 2025) · Local production only</span><span class="pol">📅 End of Rainy Season</span></div></article><article class="mo" data-q="q4"><header><h3>Nov 2027</h3><span class="ph">Year-End Push</span></header><p class="goal">Leverage online shopping day to drive chats to dealers</p><ul><li>11.11 campaign routing chats to nearest local dealers (B1)</li><li>Rehearse booth operations and test-ride flow for Motor Expo</li><li>Prepare preliminary full-year summary for shareholders</li></ul><div class="ev"><span class="pol">📅 11.11 Online Shopping Day</span></div></article><article class="mo" data-q="q4"><header><h3>Dec 2027</h3><span class="ph">Year-End Push</span></header><p class="goal">Close annual targets and plan for 2028</p><ul><li>Motor Expo 2027 to close year-end bookings</li><li>12.12 campaign</li><li>Review full-year results vs. targets and decide 2028 expansion</li></ul><div class="ev"><a href="https://www.showsbee.com/fairs/105598-Thailand-Motor-Expo-2027.html" target="_blank" rel="noopener">🎪 Thailand International Motor Expo 2027 · Date TBA</a><span class="pol">🏛 Dec 31, 2027: final sale date for EV 3.5 eligible models (EV Board resolution Jul 30, 2025)</span><span class="pol">📅 12.12 Online Shopping Day</span></div></article></div>
+</div></details></section>
+
+<section class="blk" id="events">
+<details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>Key Trade Expos to Target</h2><span class="cv6-n">9 Expos</span></summary><div class="cv6-b">
+<p class="sub">No expo publishes booth rates publicly—request quotes directly from organizers · No standalone motorcycle expo or 2027 regional motor shows found</p>
+<div class="tw"><table class="rcard-m"><thead><tr><th>Expo</th><th>Date</th><th>Venue</th><th>Best For</th><th>Action Plan</th><th>Source</th></tr></thead><tbody><tr><td data-l="Expo"><b>Thailand International Motor Expo 2026 (43rd)</b></td><td class="nw" data-l="Date">Dec 2, 2026 – Dec 13, 2026</td><td data-l="Venue">IMPACT Challenger Halls 1-3, Muang Thong Thani, Nonthaburi</td><td data-l="Best For">Consumer (B2C) — EV &amp; ICE car/motorcycle bookings</td><td data-l="Action Plan">Audit rival EV motorcycle booths (pricing, promos, financing) and collect exhibiting dealer contacts; skip renting a booth as the show has started</td><td class="nw" data-l="Source"><span class="gr gA">A</span> <a href="https://www.motorexpo.co.th/en/show_information/concept" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Expo"><b>Smart Delivery Expo 2027 / Smart Retail Expo 2027</b></td><td class="nw" data-l="Date">Mar 3, 2027 – Mar 5, 2027<br><span class="est">TBA · Estimated from prior year</span></td><td data-l="Venue">BITEC Bangna</td><td data-l="Best For">B2B — Delivery operators/fleets (commercial EV motorcycle buyers)</td><td data-l="Action Plan">Source corporate fleets and delivery riders—all-day riders who see the clearest fuel savings</td><td class="nw" data-l="Source"><span class="gr gC">C</span> <a href="https://www.showsbee.com/fairs/73334-Smart-Delivery-Expo-2027.html" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Expo"><b>EVCharge Live Thailand 2027 (co-located Solar &amp; Storage Live Thailand)</b></td><td class="nw" data-l="Date">Mar 4, 2027 – Mar 5, 2027</td><td data-l="Venue">BITEC Bangna, Bangkok</td><td data-l="Best For">B2B — EV charging/energy infrastructure (EV-related but car/infra focused)</td><td data-l="Action Plan">Source charging partners for dealers and track infrastructure trends</td><td class="nw" data-l="Source"><span class="gr gC">C</span> <a href="https://cantonfair.net/event/53989-evcharge-live-thailand-2027-bangkok" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Expo"><b>48th Bangkok International Motor Show (Motor Show 2027)</b></td><td class="nw" data-l="Date">Mar 22, 2027 – Apr 4, 2027<br><span class="est">TBA · Estimated from prior year</span></td><td data-l="Venue">IMPACT Challenger Halls 1-3 (+ IMPACT Forum per some sources), Muang Thong Thani</td><td data-l="Best For">Consumer (B2C) — Biggest show of the year; pre-Songkran window</td><td data-l="Action Plan">Biggest pre-Songkran show: if pilot dealers are ready, co-host a booth/test-ride zone; otherwise meet exhibiting dealers</td><td class="nw" data-l="Source"><span class="gr gB">B</span> <a href="https://www.nationthailand.com/business/automobile/40064727" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Expo"><b>Thailand Franchise &amp; Business Opportunities (TFBO) 2027 — 23rd Edition</b></td><td class="nw" data-l="Date">Jun 10, 2027 – Jun 13, 2027<br><span class="est">TBA · Estimated from prior year</span></td><td data-l="Venue">BITEC Bangna</td><td data-l="Best For">B2B/B2C — Franchises &amp; aspiring business owners: direct dealer recruitment channel</td><td data-l="Action Plan">Most direct dealer-recruitment channel (visitors want to open businesses); exhibit a booth &quot;Open an EV Motorcycle Dealership&quot; with proven pilot-dealer numbers</td><td class="nw" data-l="Source"><span class="gr gC">C</span> <a href="https://expolume.com/expo/thailand-franchise-and-business-opportunities-tfbo/" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Expo"><b>ASIA Sustainable Energy Week 2027 (formerly ASEAN Sustainable Energy Week / ASE)</b></td><td class="nw" data-l="Date">Jul 7, 2027 – Jul 9, 2027</td><td data-l="Venue">Queen Sirikit National Convention Center (QSNCC), Bangkok</td><td data-l="Best For">B2B — Energy/batteries/charging/battery swap; for sourcing suppliers &amp; partners, not end consumers</td><td data-l="Action Plan">B2B show to find charging or battery-swap partners and meet EV-interested dealers</td><td class="nw" data-l="Source"><span class="gr gC">C</span> <a href="https://asew-expo.com/enewsletter/2027/02/ASE2027_02_EN.html" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Expo"><b>Thailand International Motor Expo 2027 (44th)</b></td><td class="nw" data-l="Date"><br><span class="est">TBA · Estimated from prior year</span></td><td data-l="Venue">IMPACT Challenger (traditional) · TBA — prior year held Dec 2–13, 2026 </td><td data-l="Best For">consumer (B2C)</td><td data-l="Action Plan">Year-end closing show for bookings (KRAKEN is ineligible for EV 3.5, so sell on daily cost &amp; service); book space by mid-year</td><td class="nw" data-l="Source"><span class="gr gC">C</span> <a href="https://www.showsbee.com/fairs/105598-Thailand-Motor-Expo-2027.html" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Expo"><b>BIG Motor Sale 2027</b></td><td class="nw" data-l="Date"><br><span class="est">TBA · Estimated from prior year</span></td><td data-l="Venue">BITEC Bangna (2026) · TBA — prior year held Aug 21–30, 2026 </td><td data-l="Best For">Consumer (B2C) — Cars + ~30 motorcycle brands</td><td data-l="Action Plan">Retail sales show: once Bangkok dealer coverage is ready, run booth-booking promos with nearest-dealer pickup</td><td class="nw" data-l="Source"><span class="gr gB">B</span> <a href="https://www.sanook.com/auto/100595/" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Expo"><b>FAST Auto Show Thailand 2027</b></td><td class="nw" data-l="Date"><br><span class="est">TBA · Estimated from prior year</span></td><td data-l="Venue">BITEC Bangna (2026) · TBA — prior year held Jul 1–5, 2026 </td><td data-l="Best For">Consumer (B2C) — Focuses on 13 new car brands + used cars; no evidence of motorcycles</td><td data-l="Action Plan">Car-focused; attend for market intelligence only, do not exhibit</td><td class="nw" data-l="Source"><span class="gr gB">B</span> <a href="https://www.autospinn.com/2026/07/fast-auto-show-2026-150279" target="_blank" rel="noopener">Open</a></td></tr></tbody></table></div>
+</div></details></section>
+
+<section class="blk" id="policy">
+<details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>Government Policies Affecting the Plan</h2><span class="cv6-n">10 items</span></summary><div class="cv6-b">
+<p class="sub">Re-verify with relevant agencies before using in ads as terms can change. Grade A = official agency, B = media, C = unverified.</p>
+<div class="tw"><table class="rcard-m"><thead><tr><th>Topic</th><th>Key Details</th><th>Impact on Plan</th><th>Source</th></tr></thead><tbody><tr><td data-l="Topic"><b>EV 3.5 — Electric Motorcycle Subsidy</b></td><td data-l="Key Details">Cabinet criteria (Dec 2023): retail price ≤ THB 150,000 + battery ≥ 3 kWh → THB 10,000/unit over 4 years (Jan 2, 2024 – 2027) &#x27;locally produced units only&#x27;. Excise Dept. notification sets a flat THB 10,000/unit (vs. up to THB 18,000 under EV 3.0) · Krungsri Research cites a lower-bound range below THB 10,000, contradicting the notification. EV 3.5 motorcycle timeline: sell by Dec 31, 2027, register by Jan 31, 2028 (EV Board resolution Jul 30, 2025).</td><td data-l="Impact on Plan">KRAKEN is CBU-imported and ineligible for EV 3.5 (first requirement is domestic production regardless of price or battery · Excise Dept. Release No. 3/2024) · Do NOT use &quot;"claim subsidy before year-end"&quot; · If the company plans local assembly in Thailand, units must be sold by Dec 31, 2027</td><td class="nw" data-l="Source"><span class="gr gB">B</span> <a href="https://www.infoquest.co.th/2023/360245" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Topic"><b>EV 3.5 — CBU Imported Electric Motorcycles</b></td><td data-l="Key Details">Motorcycles qualify for EV 3.5 only if locally produced; there is no CBU-import-with-offset-production track · The import-and-offset track applies to passenger cars only (Excise Dept. Release No. 3/2024 · Excise Dept. Notification Dec 28, 2023).</td><td data-l="Impact on Plan">As a CBU import, KRAKEN does not qualify · Locally produced rivals get state subsidies, so we must compete on daily operating cost, service, and spare parts</td><td class="nw" data-l="Source"><span class="gr gB">B</span> <a href="https://www.krungsri.com/en/research/research-intelligence/electric-motorcycle-2026" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Topic"><b>New Electric Motorcycle Subsidy Scheme MTC EV++ / &#x27;"Kon La Khan Plus"&#x27; (Proposal, not yet approved · Unconfirmed · Check morning news on meeting day Dec 5)</b></td><td data-l="Key Details"><b>Dec 1–2, 2026 news: up to 17,000 THB/unit · budget ~6,000–7,000M THB · 200,000–400,000 units · locally manufactured under EV 3.0/3.5 only · pending Cabinet approval · <a href="https://www.thansettakij.com/economy/675181" target="_blank" rel="noopener">Thansettakij</a> (Dec 3) reports the Loan Screening Committee approved it · PM to announce launch on Dec 4 · Finance Ministry to submit to Cabinet on Dec 8 · If approved, effective Jan 1, 2027 · Re-check morning of Dec 5</b> (<a href="https://www.thansettakij.com/economy/675016" target="_blank" rel="noopener">Thansettakij Dec 1, 2026</a> · <a href="https://www.dailynews.co.th/news/6406511/" target="_blank" rel="noopener">Daily News Dec 2, 2026</a>) · Daily News: subsidy per unit depends on motor size and price tier · Funded from the THB 200,000M loan framework under the 2026 Energy Crisis Emergency Loan Decree · Subsidizes new BEV motorcycle buyers with no trade-in required · Earlier conflicting Nov press figures are superseded. Mechanism (Thai PBS Nov 10): dealer logs sale + VIN → manufacturer fronts subsidy → claims from Excise Dept. → GSB disburses. Status as of Dec 3, 2026: no Cabinet resolution yet · Media expects rollout Jan 1, 2027 (Daily News).</td><td data-l="Impact on Plan">Biggest risk: if approved, locally built bikes receive state discounts while Chinese CBU imports likely will not (inferred from press). Prepare alternative value props such as battery warranty and local service centers · Never advertise this subsidy until officially gazetted</td><td class="nw" data-l="Source"><span class="gr gB">B</span> <a href="https://www.thaipbs.or.th/news/content/572463" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Topic"><b>Excise Tax / Import Duty on Electric Motorcycles</b></td><td data-l="Key Details">Import duty HS 8711.60.93 (CBU): 60% general · 50% with Form E (ACFTA) (Customs tariff system checked Dec 3, 2026) · Confirm actual rate from customs declaration. Excise tax from Jan 1, 2026: 0% (&lt;48V) · 1% (≥48V meeting Director-General criteria) · 10% (other cases) — whether imports fall under 1% or 10% is [unconfirmed] · Total tax load ~62% (at 1% excise) or ~80% (at 10%) of CIF with Form E (incl. creditable 7% VAT · excl. VAT ~52% / 69%). Under EV 3.5, imported motorcycles get no rate reduction. (Cars: Cabinet on Nov 3, 2026 raised CBU BEV/REEV excise for non-participants from 10% to 35% effective Jan 1, 2027 — cars only, not motorcycles.)</td><td data-l="Impact on Plan">Import duty is known (60% / 50%), but 1% vs. 10% excise remains unconfirmed—a ~18 percentage-point gap on CIF (incl. VAT; ~17 pts excl. VAT) · Obtain actual customs entry and tax receipts from Batch 1 before setting 2027 pricing · The 35% rate applies to cars only, not motorcycles</td><td class="nw" data-l="Source"><span class="gr gC">C</span> <a href="https://www.infoquest.co.th/2023/360245" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Topic"><b>TIS 2952-2561 (2018) Standard (EV Motorcycle Batteries) + Mandatory Control Plan</b></td><td data-l="Key Details">Industry Minister proposed to Cabinet making EV car/motorcycle batteries controlled products, expected to take effect May 2027 (pending Cabinet approval). TIS 2952-2561 (2018) references UN R100 and UN R136 (vibration, shock, overcharge, short-circuit, external fire tests). TISI Board previously approved EV battery control in Apr 2023 targeting 2024, but no formal enactment has appeared.</td><td data-l="Impact on Plan">If enforced around May 2027, imported bikes will require battery certification. Complete lab testing before Q2, then leverage &quot;TIS-certified battery&quot; as a selling point</td><td class="nw" data-l="Source"><span class="gr gB">B</span> <a href="https://www.naewna.com/n/?p=134110" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Topic"><b>BOI — Investment Promotion for Electric Motorcycles</b></td><td data-l="Key Details">BOI reported THB 3,100M across 18 promoted projects in other EV segments (e-buses/e-motorcycles); BOI Announcement No. 4/2026 (Automotive) applies to applications from the first business day of 2026 through the last business day of 2027. Yadea received a BOI promotion certificate to set up a Thai plant.</td><td data-l="Impact on Plan">Not yet confirmed whether it covers motorcycles; keep on file if local assembly in Thailand is considered</td><td class="nw" data-l="Source"><span class="gr gC">C</span> <a href="https://www.boi.go.th/th/measure_EV" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Topic"><b>EV 3 / EV 3.5 Term Revisions (Draft Notification Public Hearing Oct 22–29, 2026)</b></td><td data-l="Key Details">EV Board on Sep 10, 2026 approved EV 3/EV 3.5 revisions; Excise Dept. held public hearings on 3 drafts. Thansettakij (Nov 9, 2026) covered pickup trucks (renaming PCU inverter → Integrated inverter, etc.) with no mention of motorcycles. Daily News cited a Dec 5, 2026 deadline for EV 3 subsidy claims · For EV 3.5 motorcycles, the Jul 30, 2025 EV Board resolution applies: sell by Dec 31, 2027, register by Jan 31, 2028.</td><td data-l="Impact on Plan">EV 3/3.5 conditions may shift; monitor Excise Dept. notifications monthly</td><td class="nw" data-l="Source"><span class="gr gB">B</span> <a href="https://www.thansettakij.com/economy/673300" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Topic"><b>Fuel Prices / Energy Policy (2026 Energy Crisis Context)</b></td><td data-l="Key Details">Effective Nov 19, 2026: Gasohol 95 = THB 38.14/L (-0.70), Gasohol 91 = 37.77, E20 = 30.10, E85 = 30.63, Diesel B7 = 39.99. Oil Fuel Fund deficit estimated at ~THB 108,864M. Prices dropped several times in Nov (Nov 5, 6, 11, 19) due to soft global demand, IEA Q4 glut forecast, and recovering Hormuz exports, though US–Iran tensions keep volatility high.</td><td data-l="Impact on Plan">With fuel prices easing, the &quot;electricity is cheaper than petrol&quot; angle still works, but recalculate with current pump prices every time</td><td class="nw" data-l="Source"><span class="gr gB">B</span> <a href="https://www.bangkokbiznews.com/economics/1261377" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Topic"><b>Thailand E-Motorcycle Market (Context) + Battery-Swap Standards</b></td><td data-l="Key Details">New e-motorcycle registrations in 2025 = 23,971 units (DLT cited in Krungsri · FTI series = 24,163) (1.3% of all new registrations; 2023 = 21,904 / 1.1%); cumulative 2022–2025 = 80,752 units; Bangkok &amp; Vicinity 46.5%; Thai e-motorcycle production in 2025 = 6,012 units (0.3% of all motorcycle output · FTI cited in Krungsri). State infrastructure investment &gt;THB 6.9B (2022–2025) → 555 swap cabinets + 20,080 charging stations. Thailand still lacks a unified battery safety/connector/protocol standard → cross-brand swapping is limited. Batteries represent 30–50% of bike cost.</td><td data-l="Impact on Plan">Market is still small (1.3% of new registrations), but Jan–Oct 2026 hit 24,251 new units (+29.8% YoY), already surpassing full-year 2025 (FTI via M Report Nov 24, 2026) · Every dealer relationship must be built from scratch</td><td class="nw" data-l="Source"><span class="gr gB">B</span> <a href="https://www.krungsri.com/en/research/research-intelligence/electric-motorcycle-2026" target="_blank" rel="noopener">Open</a></td></tr><tr><td data-l="Topic"><b>Shopping Tax Deduction (Easy E-Receipt / Shop Dee Mee Khuen / &#x27;Thai Plus&#x27;) 2027</b></td><td data-l="Key Details">No 2027 tax-year measure found in this search. Prior reference: Easy E-Receipt 2.0 (purchases Jan 16–Feb 28, 2025 for 2025 tax year; one source cites THB 50,000, another THB 30,000 — conflicting). Motorcycles/vehicles are typically excluded (unverified).</td><td data-l="Impact on Plan">No active scheme; do not reference in ads</td><td class="nw" data-l="Source"><span class="gr gC">C</span> <a href="https://policywatch.thaipbs.or.th/article/government-109" target="_blank" rel="noopener">Open</a></td></tr></tbody></table></div>
+<p class="note">Still missing or unconfirmed: official organizer page for 48th Bangkok Motor Show (date 22 vs. 24) · Booth/space rates for all expos (Motor Expo, Motor Show, BMS, TFBO, ASEW) · 2027 dates for Motor Expo, Big Motor Sale, FAST Auto Show · OSMEP Smart SME Expo / SME Expo 2027 · Regional motor shows (Khon Kaen, Chiang Mai, Hat Yai) 2026–2027 · Dedicated motorcycle expos (Bangkok Motorcycle Show / Motorcycle Festival) and EV-specific expos · Actual organizers of TFBO 2027 and FAST Auto Show · EV Asia 2027 · Actual excise rate on imported EV motorcycles (1% vs. 10%) for 2026–2027 · Price cap and &#x27;confirmed&#x27; per-unit subsidy for MTC EV++ (Dec 1–2, 2026 press: up to THB 17,000/unit by motor size &amp; price · no official gazette yet) · Full Excise Dept. notification text for EV 3.5 motorcycles (end date follows Jul 30, 2025 EV Board resolution) · Cabinet status of mandatory EV battery TIS (expected May 2027); TISI/Royal Gazette not checked · Mandatory battery-swap standard in Thailand · 2027 Easy E-Receipt / Shop Dee Mee Khuen /&#x27;Thai Plus&#x27; tax deduction · State/BMA EV transition schemes for delivery/motorcycle-taxi riders · Official 2027 public &amp; Songkran holidays (pending Cabinet); 2027 school calendar · 2027 Chinese New Year &amp; 11.11/12.12 campaigns · 2027 fuel price forecast sources; Chinese brand share in Thai e-motorcycles · Impact Speed Fest 2027 (2026 held Jul 17–19)</p>
+</div></details></section>
+</main>
+<script>
+(function(){
+var tabs=[].slice.call(document.querySelectorAll('.tabs button')),lanes=[].slice.call(document.querySelectorAll('.lane'));
+tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===t)});lanes.forEach(function(l){l.hidden=l.getAttribute('data-lane')!==t.getAttribute('data-lane')})})});
+var qb=[].slice.call(document.querySelectorAll('.qf button')),mos=[].slice.call(document.querySelectorAll('.mo'));
+qb.forEach(function(b){b.addEventListener('click',function(){var q=b.getAttribute('data-q');qb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});mos.forEach(function(m){m.hidden=!(q==='all'||m.getAttribute('data-q')===q)})})});
+})();
+</script>
+<script id="cv6-js">
+(function(){
+var D='details[data-cv6]';
+function idOf(h){if(!h||h.length<2)return null;try{return decodeURIComponent(h.slice(1))}catch(e){return h.slice(1)}}
+function reveal(t){if(!t)return false;var hit=false,d=t.parentElement;
+ for(;d;d=d.parentElement){if(d.tagName==='DETAILS'&&d.hasAttribute('data-cv6')&&!d.open){d.open=true;hit=true}}
+ var own=null;try{own=t.querySelector(':scope>'+D)}catch(e){}
+ if(own&&!own.open){own.open=true;hit=true}
+ if(t.matches&&t.matches(D)&&!t.open){t.open=true;hit=true}
+ return hit}
+function go(h,scroll){var id=idOf(h);if(!id)return;var t=document.getElementById(id);if(!t)return;
+ if(reveal(t)||scroll){requestAnimationFrame(function(){t.scrollIntoView({block:'start'})})}}
+if(location.hash){var id0=idOf(location.hash),t0=id0&&document.getElementById(id0);
+ if(t0&&reveal(t0)){window.addEventListener('load',function(){var r=t0.getBoundingClientRect();if(r.top<-4||r.top>innerHeight*0.6)t0.scrollIntoView({block:'start',behavior:'instant'})})}}
+window.addEventListener('hashchange',function(){go(location.hash,false)});
+document.addEventListener('click',function(e){
+ var b=e.target.closest&&e.target.closest('[data-cv6-act]');
+ if(b){var o=b.getAttribute('data-cv6-act')==='open';[].forEach.call(document.querySelectorAll(D),function(d){d.open=o});return}
+ var a=e.target.closest&&e.target.closest('a[href*="#"]');if(!a)return;
+ var u;try{u=new URL(a.getAttribute('href'),location.href)}catch(x){return}
+ if(u.origin!==location.origin||u.pathname!==location.pathname||!u.hash)return;
+ var id=idOf(u.hash),t=id&&document.getElementById(id);if(t)reveal(t)},true);
+window.addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll(D),function(d){d.open=true})});
+})();
+</script><!--v8:pjs--><script id="v8-print">(function(){addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll('details:not([open])'),function(d){if(!d.closest('#evnav')){d.setAttribute('open','');d.setAttribute('data-v8p','1')}})});addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details[data-v8p]'),function(d){d.removeAttribute('open');d.removeAttribute('data-v8p')})});function tap(){[].forEach.call(document.querySelectorAll('a,button'),function(a){if(a.closest('#evnav,#frame,.v8bar'))return;var r=a.getBoundingClientRect();if(!r.width||r.height>=30)return;var cs=getComputedStyle(a);if(cs.display==='inline'){a.style.paddingBlock='6px';}else{a.style.minHeight='32px';if(cs.display==='block'||cs.display==='inline-block'){a.style.display=cs.display==='block'?'flex':'inline-flex';a.style.alignItems='center';}}})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',tap);else tap();})();</script><!--/v8:pjs--><!--v8:ix--><script id="v8-ixjs">
+(function(){
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches, D=document;
+function sk(el){return el.closest('#evnav,.v8bar,#frame,script,style,svg,table,#ixsec,noscript')}
+/* ---------- tables ---------- */
+var NUM=/^[−\-+]?\s?[฿$]?\s?\d[\d,]*(\.\d+)?\s?(%|฿|THB|K|M|B|units?|shops?|dealers?|x)?$/i;
+function num(t){t=t.replace(/[\s,฿$%]|THB|units?|shops?|dealers?|x|K|M|B/gi,'').replace('−','-');var v=parseFloat(t);return isNaN(v)?null:v}
+var CH={'A':'A','B':'B','C':'C','High':'C','Medium':'B','Mid':'B','Base':'B','Low':'A','Good':'A','Poor':'C','Bad':'C','Pass':'A','Watch':'B','Fail':'C'};
+var used={};
+[].forEach.call(D.querySelectorAll('table'),function(t){
+ if(t.closest('#frame,.sl'))return; t.classList.add('ixt');
+ var rows=[].slice.call(t.rows); if(!rows.length)return;
+ if(!t.tHead&&rows[0].querySelector('th'))rows[0].classList.add('ixhead');
+ var head=t.tHead?t.tHead.rows[0]:(rows[0].querySelector('th')?rows[0]:null);
+ var body=rows.filter(function(r){return r!==head&&!(t.tHead&&t.tHead.contains(r))});
+ var ncol=Math.max.apply(null,rows.map(function(r){return r.cells.length}));
+ if(ncol>=4)t.classList.add('ixwide');
+ for(var c=0;c<ncol;c++){
+  var cells=body.map(function(r){return r.cells[c]}).filter(Boolean);
+  var nums=cells.filter(function(td){return NUM.test(td.textContent.trim())});
+  if(cells.length&&nums.length>=Math.max(2,cells.length*0.6)){
+   var vals=nums.map(function(td){return num(td.textContent.trim())});
+   var hasNeg=vals.some(function(v){return v<0}), mx=Math.max.apply(null,vals.map(Math.abs));
+   var h=head&&head.cells[c]?head.cells[c].textContent:'';
+   if(head&&head.cells[c])head.cells[c].classList.add('ixn');
+   nums.forEach(function(td,i){td.classList.add('ixn');var v=vals[i];
+    if(v<0)td.classList.add('ixneg');else if(hasNeg&&/profit|net|cash|operating/i.test(h)&&v>0)td.classList.add('ixpos');
+    if(!hasNeg&&mx>0&&nums.length>=3&&!/year|quarter|no\.|#|rank/i.test(h)){td.classList.add('ixbarc');td.style.setProperty('--w',Math.max(4,Math.round(Math.abs(v)/mx*100))+'%')}
+   });
+  } else if(cells.length>=3){
+   var map=cells.map(function(td){var x=td.textContent.trim();return CH[x]?x:null});
+   if(map.filter(Boolean).length>=cells.length*0.6){
+    cells.forEach(function(td,i){var x=map[i];if(!x||td.querySelector('.ixchip'))return;td.innerHTML='<span class="ixchip '+CH[x]+'">'+td.innerHTML+'</span>'});
+    var keys={};map.forEach(function(x){if(x)keys[x]=CH[x]});
+    var leg=D.createElement('div');leg.className='ixleg';leg.setAttribute('aria-hidden','true');
+    leg.innerHTML='Color = Level: '+Object.keys(keys).map(function(k){return '<span class="ixchip '+keys[k]+'">'+k+'</span>'}).join('');
+    var host=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t; if(!host.previousElementSibling||!host.previousElementSibling.classList.contains('ixleg'))host.parentNode.insertBefore(leg,host);
+   }
+  }
+ }
+ body.forEach(function(r){var f=(r.cells[0]&&r.cells[0].textContent||'').trim();if(/^(Total|All|Base|Mid|Ours|We\b|Recommended)/i.test(f)||/Recommended|★/i.test(f))r.classList.add('ixhl')});
+ /* filter chips: first categorical text column with 2–6 values, table ≥8 rows, page has no own filter */
+ if(body.length>=8&&!D.querySelector('main select,main input[type=search],[data-f]')){
+  for(var c2=0;c2<ncol;c2++){var hh=head&&head.cells[c2]?head.cells[c2].textContent.trim():'';
+   if(!/grade|level|region|country|group|category|type|status|stance|origin/i.test(hh))continue;
+   var vs={};body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();if(x&&x.length<=24)vs[x]=(vs[x]||0)+1});
+   var ks=Object.keys(vs);if(ks.length<2||ks.length>6)continue;
+   var bar=D.createElement('div');bar.className='ixflt';bar.setAttribute('role','group');bar.setAttribute('aria-label','Filter by '+hh);
+   ['All'].concat(ks).forEach(function(k,i){var b=D.createElement('button');b.type='button';b.textContent=k+(i?' · '+vs[k]:'');b.setAttribute('aria-pressed',i?'false':'true');
+    b.onclick=function(){[].forEach.call(bar.children,function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+     body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();r.hidden=!(i===0||x===k)})};bar.appendChild(b)});
+   var hst=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t;hst.parentNode.insertBefore(bar,hst);break;}
+ }
+});
+/* ---------- counters ---------- */
+var TOK=/\d[\d,]*(\.\d+)?/g, cs=[];
+var SC=D.querySelector('main')?'main *, header *, .hero *':'body *';[].forEach.call(D.querySelectorAll(SC),function(el){
+ if(el.children.length||sk(el)||/^H[1-4]$/.test(el.tagName)||el.closest('h1,h2,h3,h4,a,button,summary'))return; var t=el.textContent.trim(); var kp=el.closest('.stats,.st,.kpi,.kpis,.kp,.stat,.rs-kpi,.score,.rk,.big,.num'); var fs=parseFloat(getComputedStyle(el).fontSize); if(!t||t.length>26||!(kp?/\d/:/\d\d|\d,\d/).test(t))return;
+ if(kp?fs<16:fs<22)return; if(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/i.test(t))return;
+ if(/^(25|20)\d\d$/.test(t)||/[A-Za-z]\d/.test(t)||/^0\d+$/.test(t))return;
+ el.setAttribute('data-ixfinal',el.textContent);cs.push(el)});
+function fmt(s,p){var dec=(s.split('.')[1]||'').length,v=parseFloat(s.replace(/,/g,''))*p;var o=v.toFixed(dec);if(s.indexOf(',')>-1){var a=o.split('.');a[0]=a[0].replace(/\B(?=(\d{3})+(?!\d))/g,',');o=a.join('.')}return o}
+function run(el){var fin=el.getAttribute('data-ixfinal');if(RM){el.textContent=fin;return}var t0=null,dur=1100;
+ function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=p<1?fin.replace(TOK,function(m){return fmt(m,e)}):fin;if(p<1)requestAnimationFrame(f);else el.setAttribute('data-ixdone','1')}
+ requestAnimationFrame(f)}
+/* ---------- charts & bars ---------- */
+var figs=[].slice.call(D.querySelectorAll('.v8c, .v8fig svg')).filter(function(x){return !x.closest('#frame')});
+var bars=[].slice.call(D.querySelectorAll('[class*=bar][style*="width"]')).filter(function(x){return !x.closest('#frame,#evnav,#ixsec')&&/width:\s*\d/.test(x.getAttribute('style'))});
+if(!RM){figs.forEach(function(f){f.classList.add('ixgrow','ixpre');[].forEach.call(f.querySelectorAll('rect'),function(r){var w=+r.getAttribute('width'),h=+r.getAttribute('height');if(Math.max(w,h)>20&&!r.classList.contains('sf'))r.setAttribute('data-o',w>h?'h':'v')})});bars.forEach(function(b){b.classList.add('ixgoW');b.classList.add('ixpreW')})}
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var x=e.target;io.unobserve(x);
+ if(x.hasAttribute('data-ixfinal'))run(x);else if(x.classList.contains('ixpre')){x.classList.remove('ixpre');x.classList.add('ixgo')}else if(x.classList.contains('ixpreW'))x.classList.remove('ixpreW')})},{threshold:.2}):null;
+cs.concat(figs,bars).forEach(function(x){io?io.observe(x):(x.classList&&x.classList.remove('ixpre','ixpreW'))});
+function finish(){cs.forEach(function(el){el.textContent=el.getAttribute('data-ixfinal')});figs.forEach(function(f){f.classList.remove('ixpre')});bars.forEach(function(b){b.classList.remove('ixpreW')})}
+addEventListener('beforeprint',finish); window.ixFinish=finish;
+/* ---------- section nav + progress ---------- */
+var MS=D.querySelectorAll('main').length===1?D.querySelector('main'):D.body;var hs=[].slice.call(MS.querySelectorAll('h2')).filter(function(h){return !sk(h)&&h.textContent.trim()&&(h.offsetParent!==null||h.closest('details'))});
+if(hs.length>=3&&D.documentElement.scrollHeight>innerHeight*1.6){
+ var nav=D.createElement('nav');nav.id='ixsec';nav.setAttribute('aria-label','On this page');var inn=D.createElement('div');inn.className='ixi';
+ var pr=D.createElement('div');pr.id='ixprog';pr.setAttribute('aria-hidden','true');
+ hs.forEach(function(h,i){if(!h.id)h.id='ixh'+i;h.style.scrollMarginTop='64px';var a=D.createElement('a');a.href='#'+h.id;a.onclick=function(){var d=h.closest('details');if(d&&!d.open)d.open=true};var full=h.textContent.trim().replace(/\s+/g,' ').replace(/^\d+\s*·\s*/,'');a.title=full;var lab=full;if(full.length>34){var cut=full.split(/\s(?:[·(→—–-])\s?|\s\(|:\s/)[0].trim();if(cut.length>=6&&cut.length<=30)lab=cut;else{lab='';try{var sg=new Intl.Segmenter('th',{granularity:'word'});for(var w of sg.segment(full)){if((lab+w.segment).length>28)break;lab+=w.segment}}catch(e){lab=full.slice(0,28)}lab=lab.replace(/[\s·:(]+$/,'')}}a.textContent=lab;inn.appendChild(a)});
+ nav.appendChild(inn);nav.appendChild(pr);setTimeout(function(){if(inn.offsetHeight>100)inn.classList.add('ixsc')},0);var m=D.querySelector('main');if(m)m.parentNode.insertBefore(nav,m);else{var bb=D.querySelector('.v8bar')||D.getElementById('evnav');bb.parentNode.insertBefore(nav,bb.nextSibling)}
+ var as=[].slice.call(inn.children);
+ function upd(){var y=scrollY+90,cur=0;hs.forEach(function(h,i){var r=(h.offsetParent?h:h.closest('details')).getBoundingClientRect();if(r.top+scrollY<=y)cur=i});as.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  var mxs=D.documentElement.scrollHeight-innerHeight;pr.style.width=(mxs>0?Math.min(100,scrollY/mxs*100):0)+'%'}
+ addEventListener('scroll',upd,{passive:true});upd();
+}
+})();
+</script><!--/v8:ix--></body>
+</html>

@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Funnel และแผนตลาด</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600&display=swap"><style id="evnav-css">
+#evnav{position:relative;z-index:50;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;max-width:100%}
+#evnav .evi{display:flex;align-items:center;gap:10px;max-width:1180px;margin:0 auto;padding:8px 16px;overflow-x:auto;scrollbar-width:none}
+#evnav .evi::-webkit-scrollbar{display:none}
+#evnav a{flex:none;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.2;padding:8px 12px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+#evnav a:hover{color:#fff;border-color:#2F8CFF}
+#evnav a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}
+#evnav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px}
+#evnav a.evb b{color:#B8F23A}
+#evnav a:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}
+</style>
+<style>
+:root{--bg:#F2F5F8;--surface:#FFFFFF;--ink:#0B0F14;--muted:#4B5866;--line:#D3DBE3;--blue:#1F6FE0;--bluebg:#E3EEFD;--lime:#4F7A00;--limebg:#EAF7CF;--amber:#9A5B00;--amberbg:#FCEFD6;color-scheme:light}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0B0F14;--surface:#141B23;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--blue:#4C9BFF;--bluebg:#132538;--lime:#B8F23A;--limebg:#1E2A10;--amber:#F2B65A;--amberbg:#2E2210;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B0F14;--surface:#141B23;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--blue:#4C9BFF;--bluebg:#132538;--lime:#B8F23A;--limebg:#1E2A10;--amber:#F2B65A;--amberbg:#2E2210;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;font-size:16px;line-height:1.65;overflow-wrap:anywhere}
+h1,h2,h3{font-family:Mitr,sans-serif;font-weight:500;line-height:1.3;margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding:32px 16px 56px}
+h1{font-size:clamp(26px,5vw,40px)}
+.lede{color:var(--muted);max-width:70ch;margin:8px 0 0}
+.toc{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.toc a{font-size:14px;text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;color:var(--ink)}
+section.blk{margin-top:44px}
+section.blk>h2{font-size:clamp(22px,4vw,30px)}
+section.blk>p.sub{color:var(--muted);margin:6px 0 18px;max-width:72ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button,.qf button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true],.qf button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.lane{display:grid;gap:10px}
+.stage{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.stage .sh{padding:16px;background:var(--bluebg);border-right:1px solid var(--line)}
+.stage .sh b{display:block;font-family:Mitr,sans-serif;font-weight:500;font-size:20px;color:var(--blue)}
+.stage .sh span{font-size:13px;color:var(--muted)}
+.stage .sb{padding:14px 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px 18px}
+.stage .sb div{font-size:14.5px}
+.stage .sb i{display:block;font-style:normal;font-size:12px;letter-spacing:.03em;color:var(--muted);margin-bottom:2px}
+.stage .sb code{font-family:inherit;background:var(--limebg);color:var(--lime);border-radius:6px;padding:0 6px;font-size:13px;white-space:nowrap}
+.arrow{text-align:center;color:var(--muted);font-size:18px;line-height:1}
+.flywheel{margin-top:14px;padding:14px 16px;border:1px dashed var(--blue);border-radius:12px;background:var(--surface);font-size:14.5px}
+.qf{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.months{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.mo{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.mo header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.mo h3{font-size:20px}
+.mo .ph{font-size:12px;border-radius:999px;padding:2px 10px;background:var(--limebg);color:var(--lime);white-space:nowrap}
+.mo .goal{font-size:14px;color:var(--muted);margin:0 0 8px}
+.mo ul{margin:0;padding-left:18px;font-size:14.5px}
+.mo li{margin:3px 0}
+.mo .ev{margin-top:10px;display:grid;gap:6px}
+.mo .ev a,.mo .ev span{display:block;font-size:13.5px;text-decoration:none;border-radius:8px;padding:6px 10px;background:var(--amberbg);color:var(--amber)}
+.mo .ev a:hover{text-decoration:underline}
+.mo .ev .pol{background:var(--bluebg);color:var(--blue)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--muted);font-weight:600;white-space:nowrap;background:var(--bg)}
+td.nw{white-space:nowrap}
+.gr{display:inline-block;min-width:22px;text-align:center;border-radius:6px;font-size:12px;font-weight:600;padding:1px 6px}
+.gA{background:var(--limebg);color:var(--lime)}.gB{background:var(--bluebg);color:var(--blue)}.gC{background:var(--amberbg);color:var(--amber)}
+.est{font-size:12px;color:var(--amber)}
+.note{margin-top:22px;padding:14px 16px;border-left:4px solid var(--lime);background:var(--surface);border-radius:8px;font-size:14px;color:var(--muted)}
+@media (max-width:560px){.stage{grid-template-columns:1fr}.stage .sh{border-right:0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:baseline}}
+</style>
+<style id="cv6-css">
+details[data-cv6]{min-width:0}
+details[data-cv6]>summary.cv6-s{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;padding:6px 0;min-height:44px;-webkit-tap-highlight-color:transparent;border-radius:10px}
+details[data-cv6]>summary.cv6-s::-webkit-details-marker{display:none}
+details[data-cv6]>summary.cv6-s::marker{content:""}
+details[data-cv6]>summary.cv6-s>:first-child{flex:1 1 auto;min-width:0;margin:0!important}
+details[data-cv6]>summary.cv6-s>.cv6-t{font-weight:600;font-size:1.05em;line-height:1.35;color:var(--ink)}
+details[data-cv6]>summary.cv6-s .cv6-n{flex:none;font-size:13px;line-height:1;padding:6px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--panel,var(--surface,transparent));white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:500;letter-spacing:0;text-transform:none;transition:border-color .15s,color .15s}
+details[data-cv6]>summary.cv6-s::after{content:"";flex:none;width:8px;height:8px;margin:0 8px 4px 4px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s ease}
+details[data-cv6][open]>summary.cv6-s::after{transform:rotate(225deg);margin-bottom:-4px}
+details[data-cv6]>summary.cv6-s:hover .cv6-n{border-color:var(--muted);color:var(--ink)}
+details[data-cv6]>summary.cv6-s:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+details[data-cv6][open]>summary.cv6-s{margin-bottom:12px}
+details[data-cv6]:not([open])>summary.cv6-s>:first-child p:not(.eyebrow):not(.grp){display:none}
+details[data-cv6]>.cv6-b{min-width:0}
+details[data-cv6="card"]>summary.cv6-s{min-height:0;padding:2px 0}
+details[data-cv6="card"][open]>summary.cv6-s{margin-bottom:8px}
+details[data-cv6="card"]>.cv6-b{display:grid;gap:8px}
+details[data-cv6="sub"]{margin-top:18px}
+details[data-cv6="grp"]{margin:40px 0 0}
+details[data-cv6="grp"][open]>summary.cv6-s{margin-bottom:16px}
+details[data-cv6="list"]{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 0}
+details[data-cv6="list"][open]{padding-bottom:12px}
+.cv6-bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin:12px 0 0}
+.cv6-btn{font:inherit;font-size:14px;line-height:1.2;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel,var(--surface,transparent));color:var(--ink);cursor:pointer}
+.cv6-btn:hover{border-color:var(--muted)}
+.cv6-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){details[data-cv6]>summary.cv6-s::after{transition:none}}
+
+section.blk>details[data-cv6]>summary>h2,section.blk>details[data-cv6]>.cv6-b>h2{font-size:clamp(22px,4vw,30px)}
+section.blk>details[data-cv6]>summary>p.sub,section.blk>details[data-cv6]>.cv6-b>p.sub{color:var(--muted);margin:6px 0 18px;max-width:72ch}
+</style><!--ux6--><style id="ux6-css">@media (max-width:640px){a:not([class]),a.go{padding-block:10px}button,summary,select,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]){min-height:40px}a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:40px}.vdots button{position:relative;width:26px;height:40px;min-height:40px;background:none!important;outline:0!important}.vdots button::before{content:"";position:absolute;left:7px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--vline)}.vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}:root{--bg:#F2F5F8;--surface:#FFFFFF;--panel:#FFFFFF;--surface-2:#E8EDF2;--sunk:#EEF2F6;--chip:#E8EDF2;--chipbg:#E8EDF2;--ink:#0B0F14;--muted:#4B5866;--line:#D3DBE3;--lime:#4a7000;--fd:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fb:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fn:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-display:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-body:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-num:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-mono:"IBM Plex Sans Thai Looped",system-ui,sans-serif;}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}}:root[data-theme="dark"]{--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif}h1,h2,h3{font-family:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif}.n,td.n,.num,.kpi b{font-variant-numeric:tabular-nums}thead th:not(#_){font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);background:var(--bg);white-space:nowrap}th,td{overflow-wrap:normal;word-break:normal;min-width:60px}table p,table li{overflow-wrap:normal}.n span[title]{white-space:nowrap}span.dt:not(#_),span.tagm:not(#_){display:inline-block;max-width:100%}.tw,.tablewrap,div.tbl{overflow-x:auto;max-width:100%}.flywheel{border-radius:14px}.tw{border-radius:14px}.note{border-radius:14px}body{overflow-wrap:break-word}p,li{overflow-wrap:anywhere}table p,table li{overflow-wrap:normal}</style><!--/ux6--><!--ux6--><style id="ux6-head">#evnav.ux6nav{position:relative;z-index:1000;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;max-width:100%}#evnav.ux6nav .ux6-in{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;max-width:1180px;margin:0 auto;padding:6px 16px;overflow:visible}#evnav.ux6nav a{flex:none;display:flex;align-items:center;min-height:40px;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.25;padding:8px 12px;border-radius:10px;white-space:nowrap;border:1px solid transparent;background:none}#evnav.ux6nav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px;gap:6px}#evnav.ux6nav a.evb b{color:#B8F23A}#evnav.ux6nav .ux6-gs{display:flex;flex-wrap:wrap;gap:6px}#evnav.ux6nav details{position:relative}#evnav.ux6nav summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid #24303C;color:#C9D4DF;font-size:14px;line-height:1.25;white-space:nowrap;user-select:none}#evnav.ux6nav summary::-webkit-details-marker{display:none}#evnav.ux6nav summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}#evnav.ux6nav details[open]>summary::after{transform:translateY(2px) rotate(-135deg)}#evnav.ux6nav summary:hover,#evnav.ux6nav details[open]>summary{color:#fff;border-color:#2F8CFF}#evnav.ux6nav .cur>summary{background:#B8F23A;border-color:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav a:focus-visible,#evnav.ux6nav summary:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}#evnav.ux6nav .ux6-p{position:absolute;top:calc(100% + 6px);left:0;min-width:230px;display:grid;gap:2px;padding:6px;background:#141B23;border:1px solid #2F8CFF;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.38);z-index:1001}#evnav.ux6nav .ux6-g:last-child .ux6-p{left:auto;right:0}#evnav.ux6nav .ux6-p a{border-radius:8px;padding:10px 12px}#evnav.ux6nav .ux6-p a:hover{background:#1F2A36;color:#fff}#evnav.ux6nav .ux6-p a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav .ux6-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}@media (max-width:640px){#evnav.ux6nav .ux6-in{padding:6px 12px;gap:4px}#evnav.ux6nav .ux6-gs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:4px;padding-bottom:4px}#evnav.ux6nav details{position:static;min-width:0}#evnav.ux6nav summary{justify-content:center;text-align:center;white-space:normal;border-radius:10px;font-size:12.5px;line-height:1.2;padding:6px 4px;min-height:44px;height:100%}#evnav.ux6nav summary::after{display:none}#evnav.ux6nav .ux6-p,#evnav.ux6nav .ux6-g:last-child .ux6-p{top:auto;left:12px;right:12px;min-width:0;margin-top:6px}}</style><!--/ux6--><!--v8:css--><style id="v8-css">
+.v8c{--c1:#1F6FE0;--c2:#3F7A00;--c3:#C2410C;--c4:#6D28D9;--neg:#B42318;--tx:#0B0F14;--mu:#4B5866;--ln:#D3DBE3;--bgc:#FFFFFF;--soft:#EEF3F8;
+ font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;display:block}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}}
+:root[data-theme="dark"] .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}
+.v8c .t{fill:var(--tx)} .v8c .m{fill:var(--mu)} .v8c .g{stroke:var(--ln);stroke-width:1}
+.v8c .b1{fill:var(--c1)} .v8c .b2{fill:var(--c2)} .v8c .b3{fill:var(--c3)} .v8c .b4{fill:var(--c4)} .v8c .bn{fill:var(--neg)}
+.v8c .s1{stroke:var(--c1)} .v8c .s2{stroke:var(--c2)} .v8c .s3{stroke:var(--c3)}
+.v8c .bg{fill:var(--bgc)} .v8c .sf{fill:var(--soft)}
+.v8c text{font-size:13px} .v8c .sm{font-size:12px} .v8c .lg{font-size:16px;font-weight:600} .v8c .xl{font-size:20px;font-weight:600}
+.v8fig{min-width:0;max-width:100%;box-sizing:border-box;margin:20px 0;padding:16px;border:1px solid var(--v8ln,#D3DBE3);border-radius:14px;background:var(--v8bg,#fff);color:var(--v8tx,#0B0F14)}
+.v8dark .v8fig{--v8ln:#D3DBE3;--v8bg:#fff;--v8tx:#0B0F14}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}}
+:root[data-theme="dark"] .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}
+.v8fig h3{font-family:Mitr,sans-serif;font-weight:500;font-size:18px;line-height:1.35;margin:0 0 4px}
+.v8fig .v8sub{margin:0 0 10px;font-size:14px;opacity:.85}
+.v8fig figcaption{font-size:13px;line-height:1.55;margin-top:8px;opacity:.85}
+.v8fig .v8tag{display:inline-block;font-size:12px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-right:6px}
+.v8scroll{max-width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.v8scroll svg{width:100%;height:auto}
+
+.v8bar{background:#FFF4D6;color:#3D2E00;border-bottom:1px solid #E7C66B;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;font-size:13px;line-height:1.4}
+.v8bar .v8bi{max-width:1180px;margin:0 auto;padding:2px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px}
+.v8bar b{font-weight:600;color:#7A1F00}
+.v8bar i{font-style:normal;background:#fff;border:1px dashed #C9A24A;border-radius:6px;padding:0 6px}
+.v8bar a{color:#3D2E00;display:inline-flex;align-items:center;min-height:30px;text-decoration:underline}
+.v8priv{max-width:1180px;margin:14px auto 0;padding:12px 16px;border-radius:12px;border:1px solid #E7A23B;background:#FFF8EC;color:#4A2C00;font-size:14px;line-height:1.6}
+.v8priv b{color:#8A3B00}
+.v8ai{position:absolute;right:10px;bottom:10px;line-height:1.3;font-size:12px;background:rgba(6,9,12,.72);color:#fff;border-radius:999px;padding:3px 10px;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif}
+figure[data-img6]{position:relative}
+.v8wrap{max-width:1180px;min-width:0;width:100%;box-sizing:border-box;margin:0 auto;padding:0 16px}
+@media screen{p a:not([class]),li a:not([class]),td a:not([class]),dd a:not([class]),span a:not([class]),small a:not([class]),figcaption a,.source a,.src a,label a:not([class]),h3 a:not([class]),h4 a:not([class]),div.note a:not([class]){padding-block:4px}
+ a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:28px}
+ .vdots button{position:relative;width:22px;height:28px;min-height:28px;background:none!important;outline:0!important;border:0!important}
+ .vdots button::before{content:"";position:absolute;left:5px;top:8px;width:12px;height:12px;border-radius:50%;background:#9FB0C0}
+ .vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}
+@page{size:A4;margin:12mm 12mm 16mm}
+@media print{
+ #evnav,.ux6nav,.vbar,.vdots,.vhint,.vnote,#prev,#next,.v8noprint,.cs-tools,.filters{display:none!important}
+ html,body{background:#fff!important;color:#111!important}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none!important;animation:none!important;transition:none!important}
+ .v8bar{position:fixed;left:0;right:0;bottom:0;background:#fff!important;border:0;border-top:1px solid #999;color:#333;font-size:8.5pt}
+ .v8bar a{min-height:0}
+ body{padding-bottom:8mm}
+ details::details-content{content-visibility:visible!important;display:block!important;height:auto!important}
+ main > section + section,.wrap > section + section,body > section + section,main > .sec + .sec{break-before:page}
+ h1,h2,h3{break-after:avoid}
+ tr,figure,.v8fig,.card,.box,.st,.kp{break-inside:avoid}
+ .v8scroll{overflow:visible!important}.v8scroll svg{min-width:0!important;max-width:100%!important;width:100%!important}
+ table{font-size:9.5pt}
+ .tw,.tablewrap,div.tbl{overflow:visible!important}
+ a{color:inherit!important}
+ img{max-width:100%!important}
+ .v8sum .v8grid{grid-template-columns:1fr!important}
+}
+</style><!--/v8:css--><!--v8:ixcss--><style id="v8-ix">
+:root{--ixh:#E3ECF6;--ixz:#F6F9FC;--ixbar:rgba(47,140,255,.16);--ixneg:#B3261E;--ixpos:#2E6B00;--ixhl:#FFF6D6;--ixhlb:#E0A800;
+--ixA:#DDF5C4;--ixAt:#1F4D00;--ixB:#FFEFC2;--ixBt:#6B4A00;--ixC:#FFE0DC;--ixCt:#8A1C12;--ixN:#E8EDF2;--ixNt:#26323D}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}}
+:root[data-theme="dark"]{--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}
+body:not(.deckpg) table.ixt{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums}
+body:not(.deckpg) table.ixt thead th,body:not(.deckpg) table.ixt tr.ixhead>*{background:var(--ixh)!important;color:var(--ink,#0B0F14);font-weight:600;position:sticky;top:0;z-index:2;text-align:left;padding:10px 12px;border-bottom:2px solid var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt td{padding:10px 12px;border-bottom:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);vertical-align:top}
+body:not(.deckpg) table.ixt tbody tr:nth-child(even) td{background:var(--ixz)}
+body:not(.deckpg) table.ixt td.ixn,body:not(.deckpg) table.ixt th.ixn{text-align:right;white-space:nowrap}
+body:not(.deckpg) table.ixt td.ixneg{color:var(--ixneg);font-weight:600}
+body:not(.deckpg) table.ixt td.ixpos{color:var(--ixpos);font-weight:600}
+body:not(.deckpg) table.ixt td.ixbarc{background-image:linear-gradient(90deg,var(--ixbar) var(--w),transparent var(--w))!important;background-repeat:no-repeat}
+body:not(.deckpg) table.ixt tr.ixhl td{background:var(--ixhl)!important;font-weight:600}
+body:not(.deckpg) table.ixt tr.ixhl td:first-child{box-shadow:inset 4px 0 0 var(--ixhlb)}
+body:not(.deckpg) table.ixt tbody tr:hover td{filter:brightness(.97)}
+@media (max-width:760px){body:not(.deckpg) table.ixt.ixwide td:first-child,body:not(.deckpg) table.ixt.ixwide th:first-child{position:sticky;left:0;z-index:1;box-shadow:2px 0 0 var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt.ixwide thead th:first-child{z-index:3}}
+.ixchip{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;line-height:1.5;white-space:nowrap}
+.ixchip.A{background:var(--ixA);color:var(--ixAt)}.ixchip.B{background:var(--ixB);color:var(--ixBt)}.ixchip.C{background:var(--ixC);color:var(--ixCt)}.ixchip.N{background:var(--ixN);color:var(--ixNt)}
+.ixchip.A::before{content:"●"}.ixchip.B::before{content:"◐"}.ixchip.C::before{content:"○"}
+.ixleg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 8px;font-size:13px;color:var(--muted,#4B5866)}
+.ixflt{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.ixflt button{min-height:36px;padding:4px 14px;border-radius:999px;border:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);color:var(--ink,#0B0F14);font:inherit;font-size:14px;cursor:pointer}
+.ixflt button[aria-pressed=true]{background:#0B0F14;color:#B8F23A;border-color:#0B0F14}
+.card,.box,.v8fig,.st,.kpi,.cardx{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:hover,.box:hover,.v8fig:hover,.st:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(11,15,20,.12)}
+.card:active,.box:active{transform:translateY(-1px)}
+main>*,main section,main details,main .pbb{min-width:0}
+.tw{overflow-x:auto;max-width:100%}
+#ixsec{contain:inline-size;min-width:0;max-width:100%;position:sticky;top:0;z-index:900;background:color-mix(in srgb,var(--bg,#F2F5F8) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line,#D3DBE3)}
+#ixsec .ixi{display:flex;gap:6px;overflow-x:auto;max-width:1180px;margin:0 auto;padding:6px 16px;scrollbar-width:none}
+#ixsec .ixi::-webkit-scrollbar{display:none}
+@media (min-width:900px){#ixsec .ixi{flex-wrap:wrap;overflow:visible}}
+@media (min-width:900px){#ixsec .ixi.ixsc{flex-wrap:nowrap;overflow-x:auto;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}}
+@media (max-width:899px){#ixsec .ixi{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+#ixsec a{flex:none;display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border-radius:999px;color:var(--muted,#4B5866);text-decoration:none;font-size:14px;white-space:nowrap;border:1px solid transparent}
+#ixsec a.on{background:#0B0F14;color:#B8F23A}
+#ixsec a:focus-visible{outline:3px solid #2F8CFF;outline-offset:2px}
+#ixprog{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,#2F8CFF,#B8F23A)}
+.ixgrow rect[data-o]{transform-box:fill-box;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.ixgrow rect[data-o=v]{transform-origin:50% 100%}.ixgrow rect[data-o=h]{transform-origin:0 50%}
+.ixpre rect[data-o=v]{transform:scaleY(0)}.ixpre rect[data-o=h]{transform:scaleX(0)}
+.ixpre polyline,.ixpre path.v8l{stroke-dasharray:1600;stroke-dashoffset:1600}
+.ixgo polyline,.ixgo path.v8l{stroke-dashoffset:0;transition:stroke-dashoffset 1.4s ease}
+.ixpreW{width:0!important}
+.ixgoW{transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.ixlead{margin:0 0 18px;border-radius:16px;overflow:hidden;position:relative;background:#0B0F14}
+.ixlead img{display:block;width:100%;height:auto;aspect-ratio:21/8;object-fit:cover}
+@media (max-width:640px){.ixlead img{aspect-ratio:16/10}}
+@media (prefers-reduced-motion:reduce){.card,.box,.v8fig,.st{transition:none}.ixpre rect[data-o]{transform:none}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0}.ixpreW{width:auto!important}}
+@media print{#ixsec,#ixprog,.ixflt{display:none!important}.ixpre rect[data-o]{transform:none!important}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0!important}
+body:not(.deckpg) table.ixt thead th{position:static}tr[hidden]{display:table-row!important}}
+</style><!--/v8:ixcss--><!--uxt--><style>
+body:not(.deckpg) table.ixt td.ixbarc,table td.ixbarc{background-size:100% 6px!important;background-position:0 calc(100% - 3px)!important;background-repeat:no-repeat!important}
+table.rcard-all{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-all thead{display:none}
+table.rcard-all tbody{display:grid;gap:10px}
+table.rcard-all tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px 16px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-all td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-all td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-all td:first-child{grid-column:1/-1;font-size:16px}
+table.rcard-all td:first-child::before{display:none}
+table.rcard-all td:empty,table.rcard-all td[data-e]{display:none}
+.tw:has(>table.rcard-all),.tw:has(>table.rcard-m){overflow:visible!important;border:0!important;background:none!important}
+@media (max-width:760px){
+table.rcard-m{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-m thead{display:none}
+table.rcard-m tbody{display:grid;gap:10px}
+table.rcard-m tr{display:grid;grid-template-columns:1fr;gap:6px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-m td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-m td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-m td:first-child{font-size:16px}
+table.rcard-m td:first-child::before{display:none}
+table.rcard-m td:empty,table.rcard-m td[data-e]{display:none}
+.uxhint{display:block!important}
+}
+table.rdense{font-size:13.5px}
+table.rdense th,table.rdense td{padding:8px 7px!important}
+@media (min-width:761px){table.rdense{min-width:0!important;width:100%!important}}
+.mini svg,.mini svg.v8c{min-width:0!important;max-width:100%!important}.mini a,.mini>*{min-width:0}
+.uxhint{display:none;font-size:12.5px;color:var(--muted,#4B5866);margin:4px 0}
+</style><!--/uxt--><!--ux7:start--><link rel="stylesheet" href="ux7.css" id="ux7-css"><script src="ux7.js" defer data-page="marketing" id="ux7-js"></script><!--ux7:end-->
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/fg-brand.css" id="fg-brand-css">
+<script src="assets/lang-switch.js" defer id="fg-lang-js"></script>
+</head>
+<body class="v8dark">
+<!--ux6--><style id="r22-nw">#evnav i.nw{font-style:normal;font-size:10px;font-weight:700;background:#B8F23A;color:#0B0F14;border-radius:999px;padding:1px 6px;margin-left:4px;vertical-align:1px}.r22note{box-sizing:border-box;max-width:100%;background:#FFF4D6;color:#3B2A00;border-bottom:1px solid #E2C877;font:500 13.5px/1.55 "IBM Plex Sans Thai Looped",system-ui,sans-serif;padding:8px 16px}.r22note>div{max-width:1148px;margin:0 auto}.r22note a{color:#0B4FB3;font-weight:600}.r22note b{font-weight:700}</style><nav id="evnav" class="ux6nav" aria-label="เมนูหลัก"><div class="ux6-in"><a class="evb" href="index.html"><b>⚡</b> แผนเครือข่ายตัวแทน EV</a><div class="ux6-gs"><details class="ux6-g"><summary>ภาพรวม</summary><div class="ux6-p"><a href="index.html">หน้าแรก</a><a href="proposal.html">ข้อเสนอสำหรับบริษัท <i class="nw">ใหม่</i></a><!--v8:navsum--><a href="summary.html">สรุป 1 หน้า (อ่านก่อน)</a><!--/v8:navsum--><!--v8:navceo--><a href="ceo.html">เช็กลิสต์ CEO</a><!--/v8:navceo--><a href="deck.html">สไลด์</a><a href="plan.html">แผนเต็ม</a><!--v8:navsrc--><a href="sources.html">แหล่งที่มาทั้งหมด</a><!--/v8:navsrc--></div></details><details class="ux6-g cur"><summary>แผนและตลาด<span class="ux6-sr"> (กลุ่มของหน้านี้)</span></summary><div class="ux6-p"><a href="survey-ev.html">สำรวจตลาด EV · KRAKEN <i class="nw">ใหม่</i></a><a href="marketing.html" aria-current="page">Funnel + แผนตลาด</a><a href="agency.html">Agency</a><a href="kol.html">KOL 20</a><a href="product.html">รุ่นรถของเรา</a><a href="win2027.html">แผนชิงตลาด 2027</a></div></details><details class="ux6-g"><summary>เครือข่ายร้าน</summary><div class="ux6-p"><a href="dealers.html">ร้านตัวแทน 200</a><a href="terms.html">เงื่อนไขตัวแทน</a><a href="competitors.html">คู่แข่ง</a><a href="playbook.html">Playbook คู่แข่ง</a></div></details><details class="ux6-g"><summary>ธุรกิจและการเงิน</summary><div class="ux6-p"><a href="business.html">เช่าไรเดอร์ + แผนธุรกิจ</a><a href="finance.html">ประมาณการเงิน 3 ปี</a><a href="risk.html">ความเสี่ยง</a><a href="ask.html">ขออนุมัติ</a></div></details></div><!--v8:navreq--><style id="ux6-req-css">#evnav.ux6nav a.ux6-req{box-sizing:border-box;max-width:100%;background:#2F8CFF;color:#fff;font-weight:600;border:2px solid #B8F23A;border-radius:999px;padding:8px 16px;gap:6px;min-height:40px;box-shadow:0 0 0 3px rgba(184,242,58,.30)}#evnav.ux6nav a.ux6-req:hover{background:#1F6FE0;color:#fff}#evnav.ux6nav a.ux6-req[aria-current=page]{background:#B8F23A;color:#0B0F14;border-color:#2F8CFF;box-shadow:0 0 0 3px rgba(47,140,255,.40)}@media (max-width:640px){#evnav.ux6nav a.ux6-req{width:100%;justify-content:center;white-space:normal;text-align:center;min-height:44px;margin:2px 0 4px}}</style><a class="ux6-req" href="data-request.html">ขอข้อมูลจากบริษัท</a><!--/v8:navreq--></div></nav><script id="ux6-navjs">(function(){var n=document.getElementById("evnav");if(!n)return;var ds=[].slice.call(n.querySelectorAll("details"));function shut(x){ds.forEach(function(d){if(d!==x)d.open=false})}ds.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)shut(d)})});document.addEventListener("click",function(e){if(!n.contains(e.target))shut(null)});document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;ds.forEach(function(d){if(d.open){d.open=false;d.querySelector("summary").focus()}})});n.addEventListener("focusout",function(e){var t=e.relatedTarget;if(t&&!n.contains(t))shut(null)});})();</script><!--/ux6--><!--v8:bar--><!--/v8:bar-->
+<main class="wrap"><!--v8:ixlead--><figure class="ixlead"><img src="img/funnel-1-rider-sees-review.jpg" alt="ผู้ขับขี่ดูรีวิวบนมือถือ โดยมีมอเตอร์ไซค์ไฟฟ้าจอดอยู่ด้านหลัง" width="1600" height="610" decoding="async"></figure><!--/v8:ixlead-->
+<h1>Full Funnel + แผนการตลาด ธ.ค. 2569 – ธ.ค. 2570</h1>
+<p class="lede">ธุรกิจนี้มีลูกค้า 2 กลุ่มที่ต้องดึงไปพร้อมกัน คือร้านที่จะมาเป็นตัวแทนจำหน่าย กับคนที่จะซื้อรถจากร้าน ถ้าร้านไม่มีลูกค้าเดินเข้ามา ร้านก็เลิกขาย ถ้ามีลูกค้าแต่ไม่มีร้านให้ไปซื้อ ยอดก็หายไปเช่นกัน หน้านี้จึงวางทั้งสองสายไว้ด้วยกัน แล้วผูกเข้ากับปฏิทินงานแสดงสินค้าและนโยบายรัฐ</p><!--img6--><style>.pimg{margin:22px 0 6px;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(10,30,40,.14);background:#1a2a33;line-height:0}.pimg img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.art.pimg{padding:0;max-width:none;background:#1a2a33}@media (max-width:560px){.pimg{border-radius:12px;margin:16px 0 4px}}</style><figure class="pimg" data-img6="marketing"><img src="img/marketing.jpg" alt="ถ่ายคอนเทนต์ในโชว์รูม ช่างภาพถือกิมบอล พรีเซนเตอร์แนะนำรถ" width="1600" height="900" loading="eager" decoding="async"></figure><!--/img6-->
+<nav class="toc" aria-label="ในหน้านี้"><a href="#funnel">เส้นทางลูกค้า</a><a href="#calendar">แผน 13 เดือน</a><a href="#events">งานแสดงสินค้า</a><a href="#policy">นโยบายรัฐ</a></nav>
+
+<section class="blk" id="funnel">
+<h2>เส้นทางลูกค้า 2 สาย</h2>
+<p class="sub">แต่ละขั้นมีช่องทางหลัก ระบบ AI ที่ใช้ (รหัสตรงกับแผนเต็ม) และตัวที่ต้องวัด ตัวเลขเป้าของแต่ละตัวให้ตั้งที่ด่านตัดสินใจเดือนที่ 1 จากข้อมูลจริงของร้านนำร่อง ไม่ตั้งลอย ๆ ก่อนมีข้อมูล</p>
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-lane="dealer">สายร้านตัวแทน (B2B)</button>
+<button role="tab" aria-selected="false" data-lane="rider">สายคนซื้อรถ (B2C)</button>
+</div>
+<div class="lane" data-lane="dealer">
+<div class="stage"><div class="sh"><b>1 หาร้าน</b><span>ใครควรเป็นตัวแทน</span></div><div class="sb"><div><i>ช่องทาง</i>Google Maps · กลุ่ม FB ร้านมอไซค์ · รายชื่อจากงานแสดงสินค้า</div><div><i>ระบบ AI</i><code>A1</code> ให้คะแนนร้าน · <code>A2</code> ข่าวกรองคู่แข่ง</div><div><i>วัด</i>จำนวนร้านที่ผ่านเกณฑ์ ต่อจังหวัด</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>2 ทักร้าน</b><span>เปิดบทสนทนา</span></div><div class="sb"><div><i>ช่องทาง</i>โทร · LINE · เดินเข้าร้าน · บูธงาน B2B</div><div><i>ระบบ AI</i><code>A3</code> ผู้ช่วยร่างข้อความติดต่อ (คนกดส่งเอง)</div><div><i>วัด</i>อัตราตอบกลับ · นัดคุยได้กี่ร้าน</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>3 ประเมิน</b><span>ร้านตอบข้อกังวล</span></div><div class="sb"><div><i>ช่องทาง</i>LINE OA ว่าที่ตัวแทน · ทริปดูโชว์รูม/ร้านนำร่อง · ประชุมผู้นำเข้า</div><div><i>ระบบ AI</i><code>A4</code> บอท LINE ตอบเรื่องมาร์จิ้น อะไหล่ เคลม</div><div><i>วัด</i>ร้านที่ขอข้อเสนอ · ข้อกังวลที่ถามบ่อย</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>4 เซ็นสัญญา</b><span>เป็นตัวแทน</span></div><div class="sb"><div><i>สิ่งที่ต้องมี</i>มาร์จิ้นชัด · สต็อกขั้นต่ำ · อะไหล่และรับประกันแบต (ข้อมูลภายในบริษัท)</div><div><i>ระบบ AI</i>สรุปข้อเสนอเทียบคู่แข่งจาก <code>A2</code></div><div><i>วัด</i>ร้านที่เซ็น · ระยะเวลาตั้งแต่ทักถึงเซ็น</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>5 เปิดขาย</b><span>ส่งลูกค้าให้ร้าน</span></div><div class="sb"><div><i>ช่องทาง</i>แอดเฉพาะพื้นที่ร้าน · KOL ไรเดอร์ในจังหวัด · คอนเทนต์ให้ร้านโพสต์</div><div><i>ระบบ AI</i><code>B1</code> บอทส่งลูกค้าให้ร้าน · <code>B2</code> ผลิตคอนเทนต์ · <code>B3</code> ฝึกพนักงานขาย</div><div><i>วัด</i>ลูกค้าที่ส่งให้ร้าน · ยอดขายต่อร้านต่อเดือน</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>6 รักษาร้าน</b><span>ไม่ให้เลิกขาย</span></div><div class="sb"><div><i>ช่องทาง</i>เยี่ยมร้าน · ประชุมตัวแทนรายไตรมาส · ทริปโรงงาน</div><div><i>ระบบ AI</i><code>D1</code> เตือนร้านที่ยอดตก · <code>D2</code> ผู้ช่วยเยี่ยมร้าน · <code>C1–C3</code> ช่าง เคลม อะไหล่</div><div><i>วัด</i>ร้านที่ยังสั่งซ้ำ · เวลาปิดเคลม</div></div></div>
+</div>
+<div class="lane" data-lane="rider" hidden>
+<div class="stage"><div class="sh"><b>1 รู้จัก</b><span>เห็นแบรนด์ครั้งแรก</span></div><div class="sb"><div><i>ช่องทาง</i>TikTok KOL ไรเดอร์ · FB/IG Reels · บูธงานแสดงรถ</div><div><i>ระบบ AI</i><code>E1</code> คัดและบรีฟ KOL · <code>B2</code> ผลิตคลิป</div><div><i>วัด</i>ยอดวิว · ค่าเข้าถึงต่อ 1,000 คน</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>2 สนใจ</b><span>คิดว่าคุ้มไหม</span></div><div class="sb"><div><i>เนื้อหาหลัก</i>ค่าไฟเทียบค่าน้ำมันต่อเดือน · แบตปลอดภัยไหม · ซ่อมที่ไหน</div><div><i>ระบบ AI</i><code>B1</code> บอทตอบแชท FB/LINE ตลอด 24 ชม.</div><div><i>วัด</i>คนทักแชท · ค่าใช้จ่ายต่อแชท</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>3 ลองขี่</b><span>ไปถึงร้าน</span></div><div class="sb"><div><i>ช่องทาง</i>นัดทดลองขี่ที่ร้านใกล้บ้าน · ทดลองขี่ที่บูธ</div><div><i>ระบบ AI</i><code>B1</code> หาร้านใกล้สุดแล้วส่งชื่อลูกค้าให้ร้าน</div><div><i>วัด</i>นัดทดลองขี่ · มาจริงกี่คน</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>4 ซื้อ</b><span>ปิดที่ร้าน</span></div><div class="sb"><div><i>สิ่งที่ช่วยปิด</i>เงื่อนไขเงินอุดหนุน EV (ถ้ารุ่นเข้าเกณฑ์) · ผ่อน · รับประกันแบต</div><div><i>ระบบ AI</i><code>B3</code> บทขายให้พนักงานร้าน</div><div><i>วัด</i>อัตราปิดการขายหลังทดลองขี่</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>5 ใช้งาน</b><span>หลังการขาย</span></div><div class="sb"><div><i>ช่องทาง</i>LINE OA หลังการขาย · ศูนย์บริการร้าน</div><div><i>ระบบ AI</i><code>C1</code> ผู้ช่วยช่าง · <code>C2</code> วิเคราะห์เคลม · <code>C3</code> พยากรณ์อะไหล่</div><div><i>วัด</i>เคลมต่อ 100 คัน · เวลารออะไหล่</div></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="stage"><div class="sh"><b>6 บอกต่อ</b><span>รีวิวและพาเพื่อนมา</span></div><div class="sb"><div><i>ช่องทาง</i>รีวิว Google Maps ของร้าน · คลิปผู้ใช้จริง · โค้ดแนะนำเพื่อน</div><div><i>ระบบ AI</i><code>E1</code> ฟังเสียงลูกค้าบนโซเชียล</div><div><i>วัด</i>รีวิวใหม่ต่อร้าน · ยอดซื้อจากโค้ดแนะนำ</div></div></div>
+</div>
+<p class="flywheel"><b>วงล้อที่ทำให้สองสายหมุนพร้อมกัน</b> ลูกค้าที่ส่งให้ร้านคือเหตุผลที่ร้านใหม่ยอมเซ็น และร้านที่เพิ่มขึ้นทำให้แอดในจังหวัดนั้นคุ้มขึ้น ตัวเลขยอดขายต่อร้านจากร้านนำร่องจึงเป็นของสำคัญที่สุดที่ต้องเอาไปโชว์ตอนชวนร้านถัดไป</p>
+</section>
+
+<!--v8:gantt--><figure class="v8fig" id="v8-gantt"><h3>13 เดือน: เซ็น 6 ร้านในวันที่ 90 (ขายจริง 1–3 ร้าน) แล้วขยายเป็น 12 ร้านหลังด่าน 180 วัน</h3><p class="v8sub">ช่วงของแผนและงานหลัก ธ.ค. 2569 – ธ.ค. 2570</p><div class="v8scroll"><svg class="v8c " viewBox="0 0 900 282" style="min-width:900px;max-width:1440px" role="img" aria-labelledby="v8t6 v8d6" xmlns="http://www.w3.org/2000/svg"><title id="v8t6">แผน 13 เดือน ธ.ค. 2569 – ธ.ค. 2570</title><desc id="v8d6">ตั้งระบบ ธ.ค.69–ม.ค. · นำร่อง 1–3 ร้าน ก.พ.–เม.ย. · ส่งลูกค้าให้ร้าน พ.ค.–ก.ค. · ขยายจังหวัดใหม่ ส.ค.–ก.ย. · เร่งยอดปลายปี ต.ค.–ธ.ค.70 · ด่าน: มี.ค. ด่าน 90 วัน · Motor Show · มิ.ย. ด่าน 180 วัน · TFBO · ธ.ค.70 Motor Expo · สรุปปี</desc><text class="m sm" x="236.2" y="26" text-anchor="middle">ธ.ค.69</text><text class="m sm" x="288.7" y="26" text-anchor="middle">ม.ค.</text><text class="m sm" x="341.2" y="26" text-anchor="middle">ก.พ.</text><text class="m sm" x="393.6" y="26" text-anchor="middle">มี.ค.</text><text class="m sm" x="446.1" y="26" text-anchor="middle">เม.ย.</text><text class="m sm" x="498.5" y="26" text-anchor="middle">พ.ค.</text><text class="m sm" x="551.0" y="26" text-anchor="middle">มิ.ย.</text><text class="m sm" x="603.5" y="26" text-anchor="middle">ก.ค.</text><text class="m sm" x="655.9" y="26" text-anchor="middle">ส.ค.</text><text class="m sm" x="708.4" y="26" text-anchor="middle">ก.ย.</text><text class="m sm" x="760.8" y="26" text-anchor="middle">ต.ค.</text><text class="m sm" x="813.3" y="26" text-anchor="middle">พ.ย.</text><text class="m sm" x="865.8" y="26" text-anchor="middle">ธ.ค.70</text><line class="g" x1="210.0" x2="210.0" y1="36" y2="232"/><line class="g" x1="262.5" x2="262.5" y1="36" y2="232"/><line class="g" x1="314.9" x2="314.9" y1="36" y2="232"/><line class="g" x1="367.4" x2="367.4" y1="36" y2="232"/><line class="g" x1="419.8" x2="419.8" y1="36" y2="232"/><line class="g" x1="472.3" x2="472.3" y1="36" y2="232"/><line class="g" x1="524.8" x2="524.8" y1="36" y2="232"/><line class="g" x1="577.2" x2="577.2" y1="36" y2="232"/><line class="g" x1="629.7" x2="629.7" y1="36" y2="232"/><line class="g" x1="682.2" x2="682.2" y1="36" y2="232"/><line class="g" x1="734.6" x2="734.6" y1="36" y2="232"/><line class="g" x1="787.1" x2="787.1" y1="36" y2="232"/><line class="g" x1="839.5" x2="839.5" y1="36" y2="232"/><line class="g" x1="892.0" x2="892.0" y1="36" y2="232"/><text class="t" x="200" y="61.0" text-anchor="end" font-weight="600">ช่วงของแผน</text><rect class="b4" x="212.0" y="43" width="100.9" height="26" rx="5"/><text x="262.5" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">ตั้งระบบ</text><rect class="b1" x="316.9" y="43" width="153.4" height="26" rx="5"/><text x="393.6" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">นำร่อง 1–3 ร้าน</text><rect class="b2" x="474.3" y="43" width="153.4" height="26" rx="5"/><text x="551.0" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">ส่งลูกค้าให้ร้าน</text><rect class="b3" x="631.7" y="43" width="100.9" height="26" rx="5"/><text x="682.2" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">ขยายจังหวัดใหม่</text><rect class="b1" x="736.6" y="43" width="153.4" height="26" rx="5"/><text x="813.3" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">เร่งยอดปลายปี</text><text class="t sm" x="200" y="92.0" text-anchor="end">ฐานข้อมูลร้าน + ทักร้าน</text><rect class="sf" x="212.0" y="80" width="520.6" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="124.0" text-anchor="end">LINE OA ส่งลูกค้าให้ร้าน</text><rect class="sf" x="212.0" y="112" width="678.0" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="156.0" text-anchor="end">KOL ไรเดอร์ (รอบ 1 · รอบ 2)</text><rect class="sf" x="264.5" y="144" width="415.7" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="188.0" text-anchor="end">ใบรับรองแบต มอก.</text><rect class="sf" x="264.5" y="176" width="258.3" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="220.0" text-anchor="end">หลังการขาย: ช่าง + เคลม</text><rect class="sf" x="579.2" y="208" width="310.8" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><path class="b3" d="M393.6 235 l7 7 l-7 7 l-7 -7z"/><text class="t sm" x="393.6" y="266" text-anchor="middle">ด่าน 90 วัน · Motor Show</text><path class="b3" d="M551.0 235 l7 7 l-7 7 l-7 -7z"/><text class="t sm" x="551.0" y="266" text-anchor="middle">ด่าน 180 วัน · TFBO</text><path class="b3" d="M865.8 235 l7 7 l-7 7 l-7 -7z"/><text class="t sm" x="855.8" y="266" text-anchor="end">Motor Expo · สรุปปี</text></svg></div><figcaption>ที่มา: แผนรายเดือนในหน้านี้ · ด่านตัดสินใจ 90 / 180 วัน ตามหน้าขออนุมัติ · วันงานแสดงสินค้าปี 2570 บางงานยังไม่ประกาศ</figcaption></figure><!--/v8:gantt--><section class="blk" id="calendar">
+<details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>แผนการตลาด 13 เดือน</h2><span class="cv6-n">13 เดือน</span></summary><div class="cv6-b">
+<p class="sub">แบ่ง 5 ช่วง: ตั้งระบบ → นำร่อง → ส่งลูกค้าให้ร้าน → ขยาย → เร่งปลายปี แต่ละเดือนผูกกับงานแสดงสินค้า (สีส้ม) และนโยบายหรือช่วงเทศกาล (สีฟ้า) ข้อมูลงานและนโยบายค้นเมื่อ 30 พ.ย. 2569 วันงานที่ยังไม่ประกาศใช้ช่วงเดียวกับปีก่อน ต้องเช็กกับผู้จัดอีกครั้ง</p>
+<div class="qf" role="group" aria-label="กรองตามช่วง">
+<button aria-pressed="true" data-q="all">ทั้งหมด</button><button aria-pressed="false" data-q="q0">ธ.ค. 69</button><button aria-pressed="false" data-q="q1">ม.ค.–มี.ค.</button><button aria-pressed="false" data-q="q2">เม.ย.–มิ.ย.</button><button aria-pressed="false" data-q="q3">ก.ค.–ก.ย.</button><button aria-pressed="false" data-q="q4">ต.ค.–ธ.ค.</button>
+</div>
+<div class="months"><article class="mo" data-q="q0"><header><h3>ธ.ค. 2569</h3><span class="ph">ตั้งระบบ</span></header><p class="goal">เตรียมฐานข้อมูลร้านและช่องทางรับลูกค้าให้พร้อมก่อนใช้งบแอด</p><ul><li>ให้คะแนนร้านมอไซค์จาก Google Maps 3–5 จังหวัดแรก (A1)</li><li>เปิด LINE OA + บอทตอบลูกค้า (B1) และติดตั้งตัววัดผลแอด</li><li>คัด KOL ไรเดอร์ 3 คนแรกจากลิสต์ 20 คน ขอใบเสนอราคา</li><li>ใช้ 12.12 ทดลองแอดงบเล็กเพื่อวัดค่าแชท</li></ul><div class="ev"><a href="https://www.motorexpo.co.th/en/show_information/concept" target="_blank" rel="noopener">🎪 Thailand International Motor Expo 2026 · 2 ธ.ค. 69</a><span class="pol">🏛 ตามร่างปรับเงื่อนไข EV3/3.5 ของกรมสรรพสามิต</span><span class="pol">📅 12.12 วันช้อปออนไลน์</span></div></article><article class="mo" data-q="q1"><header><h3>ม.ค. 2570</h3><span class="ph">ตั้งระบบ</span></header><p class="goal">ได้ร้านนำร่องที่ตกลงคุยจริง</p><ul><li>ทักร้านที่คะแนนสูง (A3) โดยคนเป็นผู้กดส่งเอง</li><li>คลิปชุดแรก &quot;ค่าไฟเทียบค่าน้ำมันต่อเดือน&quot; จากราคาน้ำมันล่าสุด</li><li>ส่งผลทดสอบแบตไปขอรับรองตามมาตรฐาน มอก. ให้ทันก่อน พ.ค.</li></ul><div class="ev"><span class="pol">🏛 มอก. แบตอาจบังคับใช้ราว พ.ค. 2570 — เริ่มเตรียมใบรับรอง</span></div></article><article class="mo" data-q="q1"><header><h3>ก.พ. 2570</h3><span class="ph">นำร่อง</span></header><p class="goal">เปิดขายจริงที่ร้านนำร่อง 1–3 ร้าน</p><ul><li>ประชุมร้านนำร่อง ตกลงมาร์จิ้น สต็อก และเคลม</li><li>KOL ไรเดอร์ 3 คนลงคลิป ใช้แอดดันเฉพาะพื้นที่ร้าน</li><li>บอทส่งลูกค้าให้ร้านใกล้สุด (B1) เริ่มวัดยอดต่อร้าน</li></ul><div class="ev"><span class="pol">📅 ตรุษจีน 6 ก.พ. 2570 (คำนวณจากปฏิทิน ยังไม่ยืนยัน)</span></div></article><article class="mo" data-q="q1"><header><h3>มี.ค. 2570</h3><span class="ph">นำร่อง</span></header><p class="goal">มีตัวเลขยอดต่อร้านจริงก่อนงาน Motor Show</p><ul><li>ด่านตัดสินใจ: ตั้งเป้า KPI จากข้อมูลจริงของร้านนำร่อง</li><li>งาน Motor Show: ทำจุดทดลองขี่กับร้าน หรือไปนัดร้านตัวแทน</li><li>เก็บรายชื่อคนทดลองขี่ แล้วส่งต่อให้ร้านใกล้บ้าน</li></ul><div class="ev"><a href="https://www.showsbee.com/fairs/73334-Smart-Delivery-Expo-2027.html" target="_blank" rel="noopener">🎪 Smart Delivery Expo 2027 / Smart Retail Expo 2027 · 3 มี.ค. 70</a><a href="https://cantonfair.net/event/53989-evcharge-live-thailand-2027-bangkok" target="_blank" rel="noopener">🎪 EVCharge Live Thailand 2027 · 4 มี.ค. 70</a><a href="https://www.nationthailand.com/business/automobile/40064727" target="_blank" rel="noopener">🎪 Bangkok International Motor Show ครั้งที่ 48 · 22 มี.ค. 70</a></div></article><article class="mo" data-q="q2"><header><h3>เม.ย. 2570</h3><span class="ph">นำร่อง</span></header><p class="goal">เปลี่ยนรายชื่อจาก Motor Show เป็นยอดซื้อ</p><ul><li>ตามรายชื่อทดลองขี่ภายใน 7 วันผ่าน LINE OA</li><li>แคมเปญช่วงสงกรานต์ ขี่กลับบ้านใกล้ ๆ หรือใช้ในเมือง (อย่าสัญญาระยะทางเกินสเปก)</li><li>ทักร้านเฟส 2 โดยใช้ตัวเลขร้านนำร่อง</li></ul><div class="ev"><span class="pol">📅 สงกรานต์ 13–15 เม.ย. (วันประเพณี วันหยุดทางการยังไม่ประกาศ)</span></div></article><article class="mo" data-q="q2"><header><h3>พ.ค. 2570</h3><span class="ph">ส่งลูกค้าให้ร้าน</span></header><p class="goal">ร้านเฟส 2 เปิดขายและได้ลูกค้าจากระบบ</p><ul><li>คอนเทนต์เปิดเทอม รถรับส่งนักเรียน/นักศึกษา (เลี่ยงคำเคลมความปลอดภัยเกินจริง)</li><li>ฝึกพนักงานร้านด้วยบทขาย (B3)</li><li>ถ้ามาตรฐานแบตบังคับใช้แล้ว เปลี่ยนคอนเทนต์เป็น &quot;แบตผ่านมาตรฐาน&quot;</li></ul><div class="ev"><span class="pol">🏛 คาดว่า มอก. แบตบังคับใช้เดือนนี้ (ยังไม่ผ่าน ครม.)</span><span class="pol">📅 เปิดเทอม (ปี 2570 ยังไม่ประกาศวัน)</span></div></article><article class="mo" data-q="q2"><header><h3>มิ.ย. 2570</h3><span class="ph">ส่งลูกค้าให้ร้าน</span></header><p class="goal">ได้ร้านตัวแทนใหม่จากงานแฟรนไชส์</p><ul><li>ออกบูธ TFBO &quot;เปิดร้านมอไซค์ EV&quot; ใช้ตัวเลขจริงของร้านนำร่อง</li><li>บอท LINE ว่าที่ตัวแทน (A4) ตอบคำถามหลังงาน</li><li>คอนเทนต์หน้าฝน: กันน้ำและความปลอดภัยแบต</li></ul><div class="ev"><a href="https://expolume.com/expo/thailand-franchise-and-business-opportunities-tfbo/" target="_blank" rel="noopener">🎪 Thailand Franchise &amp; Business Opportunities · 10 มิ.ย. 70</a><span class="pol">📅 เริ่มหน้าฝน มิ.ย.–ต.ค.</span></div></article><article class="mo" data-q="q3"><header><h3>ก.ค. 2570</h3><span class="ph">ส่งลูกค้าให้ร้าน</span></header><p class="goal">ปิดดีลร้านจาก TFBO และหาพาร์ตเนอร์จุดชาร์จ</p><ul><li>ไปงาน ASIA Sustainable Energy Week นัดพาร์ตเนอร์จุดชาร์จ</li><li>เปิดระบบหลังการขาย ได้แก่ ผู้ช่วยช่างและวิเคราะห์เคลม (C1–C2)</li><li>ทบทวนครึ่งปี: ร้านไหนยอดตก เตือนด้วย D1</li></ul><div class="ev"><a href="https://asew-expo.com/enewsletter/2027/02/ASE2027_02_EN.html" target="_blank" rel="noopener">🎪 ASIA Sustainable Energy Week 2027 · 7 ก.ค. 70</a><a href="https://www.autospinn.com/2026/07/fast-auto-show-2026-150279" target="_blank" rel="noopener">🎪 FAST Auto Show Thailand 2027 · ยังไม่ประกาศวัน</a></div></article><article class="mo" data-q="q3"><header><h3>ส.ค. 2570</h3><span class="ph">ขยาย</span></header><p class="goal">ขยายไปจังหวัดใหม่ที่คะแนนร้านสูง</p><ul><li>ให้คะแนนร้านรอบ 2 ในจังหวัดใหม่ (A1)</li><li>BIG Motor Sale: โปรจองที่บูธแล้วรับรถที่ร้าน ถ้าเครือข่ายพร้อม</li><li>KOL รอบ 2 เลือกคนที่ได้ผลจริงจากรอบแรก</li></ul><div class="ev"><a href="https://www.sanook.com/auto/100595/" target="_blank" rel="noopener">🎪 BIG Motor Sale 2027 · ยังไม่ประกาศวัน</a></div></article><article class="mo" data-q="q3"><header><h3>ก.ย. 2570</h3><span class="ph">ขยาย</span></header><p class="goal">จองพื้นที่งานปลายปีและดูแลร้านเดิม</p><ul><li>ติดต่อผู้จัด Motor Expo เรื่องพื้นที่และราคาบูธ (บริษัทเป็นผู้ติดต่อ)</li><li>ประชุมตัวแทนรายไตรมาส แชร์ยอดและคอนเทนต์</li><li>พยากรณ์อะไหล่ก่อนช่วงขายปลายปี (C3)</li></ul><div class="ev"><span class="pol">🏛 ตามผลข้อเสนอ &quot;คนละคัน พลัส&quot; ถ้าอนุมัติ ให้ปรับข้อความราคา</span></div></article><article class="mo" data-q="q4"><header><h3>ต.ค. 2570</h3><span class="ph">เร่งปลายปี</span></header><p class="goal">เร่งยอดปลายปีด้วยต้นทุนต่อวันและบริการ</p><ul><li>KRAKEN นำเข้าทั้งคัน ไม่ได้สิทธิ EV 3.5 · ห้ามใช้ข้อความ &quot;ใช้สิทธิ์ก่อนสิ้นปี&quot;</li><li>ทำคลิปรีวิวผู้ใช้จริงจากร้านนำร่อง</li><li>เตรียมสต็อกและทีมสำหรับงานปลายปี</li></ul><div class="ev"><span class="pol">🏛 EV 3.5 มอเตอร์ไซค์: ขายภายใน 31 ธ.ค. 2570 จดทะเบียนภายใน 31 ม.ค. 2571 (มติบอร์ดอีวี 30 ก.ค. 2568) · ใช้กับรถผลิตในไทยเท่านั้น</span><span class="pol">📅 ปลายหน้าฝน</span></div></article><article class="mo" data-q="q4"><header><h3>พ.ย. 2570</h3><span class="ph">เร่งปลายปี</span></header><p class="goal">ใช้วันช้อปออนไลน์ดันแชทเข้าร้าน</p><ul><li>แคมเปญ 11.11 ส่งแชทให้ร้านใกล้บ้าน (B1)</li><li>ซ้อมบูธและคนทดลองขี่สำหรับ Motor Expo</li><li>สรุปตัวเลขทั้งปีให้ผู้ถือหุ้นเบื้องต้น</li></ul><div class="ev"><span class="pol">📅 11.11 วันช้อปออนไลน์</span></div></article><article class="mo" data-q="q4"><header><h3>ธ.ค. 2570</h3><span class="ph">เร่งปลายปี</span></header><p class="goal">ปิดยอดปีและวางแผนปี 2571</p><ul><li>Motor Expo 2027 ปิดยอดจองปลายปี</li><li>แคมเปญ 12.12</li><li>สรุปผลทั้งปีเทียบเป้า แล้วตัดสินใจขยายปี 2571</li></ul><div class="ev"><a href="https://www.showsbee.com/fairs/105598-Thailand-Motor-Expo-2027.html" target="_blank" rel="noopener">🎪 Thailand International Motor Expo 2027 · ยังไม่ประกาศวัน</a><span class="pol">🏛 31 ธ.ค. 2570 วันสุดท้ายที่รถเข้าเงื่อนไข EV 3.5 ขายได้ (มติบอร์ดอีวี 30 ก.ค. 2568)</span><span class="pol">📅 12.12 วันช้อปออนไลน์</span></div></article></div>
+</div></details></section>
+
+<section class="blk" id="events">
+<details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>งานแสดงสินค้าที่ควรไป</h2><span class="cv6-n">9 งาน</span></summary><div class="cv6-b">
+<p class="sub">ไม่มีงานไหนเปิดเผยราคาบูธ ต้องขอใบเสนอราคาจากผู้จัดเอง · ไม่เจองานแสดงมอเตอร์ไซค์โดยเฉพาะ และไม่เจองานมอเตอร์โชว์ภูมิภาคปี 2570</p>
+<div class="tw"><table class="rcard-m"><thead><tr><th>งาน</th><th>วันที่</th><th>สถานที่</th><th>เหมาะกับ</th><th>ไปทำอะไร</th><th>แหล่ง</th></tr></thead><tbody><tr><td data-l="งาน"><b>Thailand International Motor Expo 2026 (ครั้งที่ 43)</b></td><td class=nw data-l="วันที่">2 ธ.ค. 69 – 13 ธ.ค. 69</td><td data-l="สถานที่">IMPACT Challenger Halls 1-3, เมืองทองธานี นนทบุรี</td><td data-l="เหมาะกับ">consumer (B2C) — จองรถ/มอเตอร์ไซค์ทั้ง EV และสันดาป</td><td data-l="ไปทำอะไร">เดินสำรวจบูธมอไซค์ EV คู่แข่ง จดราคา โปร และเงื่อนไขผ่อน เก็บรายชื่อร้านตัวแทนที่มาออกงาน ไม่ต้องเช่าบูธ เพราะงานเริ่มแล้ว</td><td class=nw data-l="แหล่ง"><span class="gr gA">A</span> <a href="https://www.motorexpo.co.th/en/show_information/concept" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="งาน"><b>Smart Delivery Expo 2027 / Smart Retail Expo 2027</b></td><td class=nw data-l="วันที่">3 มี.ค. 70 – 5 มี.ค. 70<br><span class="est">ยังไม่ประกาศ · ประมาณจากปีก่อน</span></td><td data-l="สถานที่">BITEC บางนา</td><td data-l="เหมาะกับ">B2B — ผู้ประกอบการ/ฟลีทส่งของ (กลุ่มลูกค้ามอเตอร์ไซค์ไฟฟ้าเชิงพาณิชย์)</td><td data-l="ไปทำอะไร">หาลูกค้าองค์กร เช่น ฟลีทส่งของและไรเดอร์ ซึ่งเป็นกลุ่มที่ขี่ทั้งวันและเห็นผลประหยัดชัดที่สุด</td><td class=nw data-l="แหล่ง"><span class="gr gC">C</span> <a href="https://www.showsbee.com/fairs/73334-Smart-Delivery-Expo-2027.html" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="งาน"><b>EVCharge Live Thailand 2027 (co-located Solar &amp; Storage Live Thailand)</b></td><td class=nw data-l="วันที่">4 มี.ค. 70 – 5 มี.ค. 70</td><td data-l="สถานที่">BITEC บางนา กรุงเทพฯ</td><td data-l="เหมาะกับ">B2B — สถานีชาร์จ EV/พลังงาน (เกี่ยวกับ EV แต่เน้นรถยนต์/โครงสร้างพื้นฐาน)</td><td data-l="ไปทำอะไร">หาพาร์ตเนอร์จุดชาร์จให้ร้านตัวแทน และอ่านทิศทางโครงสร้างพื้นฐาน</td><td class=nw data-l="แหล่ง"><span class="gr gC">C</span> <a href="https://cantonfair.net/event/53989-evcharge-live-thailand-2027-bangkok" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="งาน"><b>Bangkok International Motor Show ครั้งที่ 48 (Motor Show 2027)</b></td><td class=nw data-l="วันที่">22 มี.ค. 70 – 4 เม.ย. 70<br><span class="est">ยังไม่ประกาศ · ประมาณจากปีก่อน</span></td><td data-l="สถานที่">IMPACT Challenger Hall 1-3 (+ IMPACT Forum ตามบางแหล่ง), เมืองทองธานี</td><td data-l="เหมาะกับ">consumer (B2C) — งานใหญ่สุดของปี; ช่วงก่อนสงกรานต์</td><td data-l="ไปทำอะไร">งานใหญ่สุดก่อนสงกรานต์ ถ้ามีร้านนำร่องแล้ว ให้ทำบูธร่วมกับร้านหรือจุดทดลองขี่ ถ้ายังไม่พร้อม ให้ไปนัดคุยร้านตัวแทนที่มางาน</td><td class=nw data-l="แหล่ง"><span class="gr gB">B</span> <a href="https://www.nationthailand.com/business/automobile/40064727" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="งาน"><b>Thailand Franchise &amp; Business Opportunities (TFBO) 2027 — ครั้งที่ 23</b></td><td class=nw data-l="วันที่">10 มิ.ย. 70 – 13 มิ.ย. 70<br><span class="est">ยังไม่ประกาศ · ประมาณจากปีก่อน</span></td><td data-l="สถานที่">BITEC บางนา</td><td data-l="เหมาะกับ">B2B/B2C — แฟรนไชส์/ผู้อยากเปิดร้าน: ช่องทางสรรหาดีลเลอร์/ร้านพาร์ทเนอร์</td><td data-l="ไปทำอะไร">ช่องทางหาร้านตัวแทนที่ตรงที่สุด คนที่มาคือคนอยากเปิดธุรกิจ ควรออกบูธ &quot;เปิดร้านมอไซค์ EV&quot; พร้อมตัวเลขจากร้านนำร่อง</td><td class=nw data-l="แหล่ง"><span class="gr gC">C</span> <a href="https://expolume.com/expo/thailand-franchise-and-business-opportunities-tfbo/" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="งาน"><b>ASIA Sustainable Energy Week 2027 (เดิม ASEAN Sustainable Energy Week / ASE)</b></td><td class=nw data-l="วันที่">7 ก.ค. 70 – 9 ก.ค. 70</td><td data-l="สถานที่">Queen Sirikit National Convention Center (QSNCC) กรุงเทพฯ</td><td data-l="เหมาะกับ">B2B — พลังงาน/แบตเตอรี่/สถานีชาร์จ/สลับแบต; ใช้หา supplier และ partner ไม่ใช่หาลูกค้าปลายทาง</td><td data-l="ไปทำอะไร">งาน B2B ใช้หาพาร์ตเนอร์จุดชาร์จหรือสลับแบต และนัดคุยกับร้านที่สนใจ EV</td><td class=nw data-l="แหล่ง"><span class="gr gC">C</span> <a href="https://asew-expo.com/enewsletter/2027/02/ASE2027_02_EN.html" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="งาน"><b>Thailand International Motor Expo 2027 (ครั้งที่ 44)</b></td><td class=nw data-l="วันที่"><br><span class="est">ยังไม่ประกาศ · ประมาณจากปีก่อน</span></td><td data-l="สถานที่">IMPACT Challenger (ตามธรรมเนียม) · ยังไม่ประกาศ — ปีก่อนจัด 2-13 ธ.ค. 2569 </td><td data-l="เหมาะกับ">consumer (B2C)</td><td data-l="ไปทำอะไร">งานปิดปี ใช้ปิดยอดจองปลายปี (KRAKEN ไม่ได้สิทธิ EV 3.5 จึงขายด้วยต้นทุนต่อวันและบริการ) ควรจองพื้นที่ล่วงหน้าราวกลางปี</td><td class=nw data-l="แหล่ง"><span class="gr gC">C</span> <a href="https://www.showsbee.com/fairs/105598-Thailand-Motor-Expo-2027.html" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="งาน"><b>BIG Motor Sale 2027</b></td><td class=nw data-l="วันที่"><br><span class="est">ยังไม่ประกาศ · ประมาณจากปีก่อน</span></td><td data-l="สถานที่">BITEC บางนา (ปี 2569) · ยังไม่ประกาศ — ปีก่อนจัด 21-30 ส.ค. 2569 </td><td data-l="เหมาะกับ">consumer (B2C) — รถยนต์ + มอเตอร์ไซค์ ~30 แบรนด์</td><td data-l="ไปทำอะไร">งานขายปลีก ถ้าเครือข่ายครอบคลุมกรุงเทพฯ แล้ว ให้ทำโปรจองที่บูธแล้วรับรถที่ร้านใกล้บ้าน</td><td class=nw data-l="แหล่ง"><span class="gr gB">B</span> <a href="https://www.sanook.com/auto/100595/" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="งาน"><b>FAST Auto Show Thailand 2027</b></td><td class=nw data-l="วันที่"><br><span class="est">ยังไม่ประกาศ · ประมาณจากปีก่อน</span></td><td data-l="สถานที่">BITEC บางนา (ปี 2569) · ยังไม่ประกาศ — ปีก่อนจัด 1-5 ก.ค. 2569 </td><td data-l="เหมาะกับ">consumer (B2C) — เน้นรถยนต์ใหม่ 13 แบรนด์ + รถมือสอง; ไม่พบหลักฐานว่ามีมอเตอร์ไซค์</td><td data-l="ไปทำอะไร">เน้นรถยนต์ ใช้สำรวจตลาดอย่างเดียว ไม่แนะนำให้ลงบูธ</td><td class=nw data-l="แหล่ง"><span class="gr gB">B</span> <a href="https://www.autospinn.com/2026/07/fast-auto-show-2026-150279" target="_blank" rel="noopener">เปิด</a></td></tr></tbody></table></div>
+</div></details></section>
+
+<section class="blk" id="policy">
+<details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>นโยบายรัฐที่กระทบแผน</h2><span class="cv6-n">10 ข้อ</span></summary><div class="cv6-b">
+<p class="sub">ข้อมูลที่ต้องเช็กกับหน่วยงานอีกครั้งก่อนใช้ในโฆษณา เพราะเงื่อนไขเปลี่ยนได้ เกรด A คือหน่วยงานทางการ B คือสื่อ C คือยังยืนยันไม่ได้</p>
+<div class="tw"><table class="rcard-m"><thead><tr><th>เรื่อง</th><th>สาระสำคัญ</th><th>ผลต่อแผน</th><th>แหล่ง</th></tr></thead><tbody><tr><td data-l="เรื่อง"><b>EV 3.5 — เงินอุดหนุนรถจักรยานยนต์ไฟฟ้า</b></td><td data-l="สาระสำคัญ">คุณสมบัติตาม ครม. ธ.ค. 2566: ราคาไม่เกิน 150,000 บาท + แบตเตอรี่ ≥ 3 kWh → 10,000 บาท/คัน ตลอด 4 ปี (2 ม.ค. 2567 – 2570) &#x27;เฉพาะส่วนที่ผลิตในประเทศ&#x27;. ประกาศกรมสรรพสามิตกำหนด 10,000 บาท/คัน อัตราเดียว (EV 3.0 เดิมสูงสุด 18,000) · บทวิจัยกรุงศรีเขียนเป็นช่วงที่เริ่มต่ำกว่า 10,000 ซึ่งไม่ตรงกับประกาศ. มาตรการระยะ EV 3.5 มอเตอร์ไซค์: ขายภายใน 31 ธ.ค. 2570 จดทะเบียนภายใน 31 ม.ค. 2571 (มติบอร์ดอีวี 30 ก.ค. 2568).</td><td data-l="ผลต่อแผน">KRAKEN นำเข้าทั้งคัน ไม่ได้สิทธิ EV 3.5 (เกณฑ์ข้อแรกคือผลิตในประเทศ ไม่ว่าราคาหรือแบตเท่าไร · ข่าวกรมสรรพสามิต 3/2567) · ห้ามใช้ข้อความ &quot;ใช้สิทธิ์ก่อนสิ้นปี&quot; · ถ้าบริษัทมีแผนประกอบในไทย ต้องขายให้ทัน 31 ธ.ค. 2570</td><td class=nw data-l="แหล่ง"><span class="gr gB">B</span> <a href="https://www.infoquest.co.th/2023/360245" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="เรื่อง"><b>EV 3.5 — รถนำเข้าทั้งคัน (มอเตอร์ไซค์)</b></td><td data-l="สาระสำคัญ">มอเตอร์ไซค์ได้สิทธิ EV 3.5 เฉพาะรถที่ผลิตในประเทศ ไม่มีช่องนำเข้าทั้งคันแล้วผลิตชดเชยภายหลัง · เงื่อนไขนำเข้าแล้วผลิตชดเชยเป็นของรถยนต์ (ข่าวกรมสรรพสามิต 3/2567 · ประกาศกรมสรรพสามิต 28 ธ.ค. 2566).</td><td data-l="ผลต่อแผน">KRAKEN นำเข้าทั้งคันจึงไม่ได้สิทธิ · คู่แข่งที่ผลิตในไทยได้ส่วนลดจากรัฐ เราต้องขายด้วยต้นทุนต่อวัน บริการ และอะไหล่แทน</td><td class=nw data-l="แหล่ง"><span class="gr gB">B</span> <a href="https://www.krungsri.com/en/research/research-intelligence/electric-motorcycle-2026" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="เรื่อง"><b>โครงการอุดหนุนซื้อมอเตอร์ไซค์ไฟฟ้าใหม่ MTC EV++ / &#x27;คนละคัน พลัส&#x27; (ข้อเสนอ ยังไม่อนุมัติ · ยังไม่ยืนยัน · ตรวจข่าวเช้าวันประชุม 5 ธ.ค.)</b></td><td data-l="สาระสำคัญ"><b>ข่าว 1–2 ธ.ค. 2569: สูงสุด 17,000 บาท/คัน · งบราว 6,000–7,000 ล้านบาท · 200,000–400,000 คัน · เฉพาะรถผลิตในไทยภายใต้ EV 3.0/3.5 · ยังรอ ครม. · <a href="https://www.thansettakij.com/economy/675181" target="_blank" rel="noopener">ฐานเศรษฐกิจ</a> (3 ธ.ค.) รายงานว่าคณะกรรมการกลั่นกรองเงินกู้เห็นชอบแล้ว · นายกฯ จะแถลงเปิดตัว 4 ธ.ค. · คลังเตรียมเสนอ ครม. 8 ธ.ค. · ถ้าผ่านเริ่ม 1 ม.ค. 2570 · เปิดเช็กเช้า 5 ธ.ค.</b> (<a href="https://www.thansettakij.com/economy/675016" target="_blank" rel="noopener">ฐานเศรษฐกิจ 1 ธ.ค. 2569</a> · <a href="https://www.dailynews.co.th/news/6406511/" target="_blank" rel="noopener">เดลินิวส์ 2 ธ.ค. 2569</a>) · เดลินิวส์: ยอดต่อคันขึ้นกับขนาดมอเตอร์และระดับราคา · ใช้เงินกู้ในกรอบ 200,000 ล้านบาทตาม พ.ร.ก.กู้เงินแก้วิกฤตพลังงาน 2569 · อุดหนุนผู้ซื้อมอเตอร์ไซค์ไฟฟ้า BEV คันใหม่ ไม่ต้องแลกรถเก่า · ตัวเลขข่าว พ.ย. ที่เคยขัดกันใช้ไม่ได้แล้ว. กลไก (Thai PBS 10 พ.ย.): ดีลเลอร์บันทึกขาย+VIN เข้าระบบ → ผู้ผลิตออกเงินสนับสนุนก่อน → ยื่นเบิกกรมสรรพสามิต → ออมสินจ่าย. สถานะ ณ 3 ธ.ค. 2569: ยังไม่พบมติ ครม. · ข่าวคาดเริ่มใช้สิทธิ์ 1 ม.ค. 2570 (เดลินิวส์).</td><td data-l="ผลต่อแผน">ความเสี่ยงใหญ่สุด ถ้าอนุมัติ รถที่ผลิตในไทยจะได้ส่วนลดจากรัฐ ส่วนรถนำเข้าจีนน่าจะไม่ได้ (เป็นการอนุมานจากข่าว) ต้องเตรียมจุดขายอื่น เช่น รับประกันแบตและศูนย์ซ่อมใกล้บ้าน · ห้ามโฆษณาเงินอุดหนุนนี้จนกว่าจะมีประกาศ</td><td class=nw data-l="แหล่ง"><span class="gr gB">B</span> <a href="https://www.thaipbs.or.th/news/content/572463" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="เรื่อง"><b>ภาษีสรรพสามิต/อากรขาเข้า รถจักรยานยนต์ไฟฟ้า</b></td><td data-l="สาระสำคัญ">อากรขาเข้าพิกัด 8711.60.93 (รถทั้งคัน): 60% ทั่วไป · 50% เมื่อมี Form E (ACFTA) (ระบบพิกัดกรมศุลกากร ค้น 3 ธ.ค. 2569) · อัตราที่บริษัทจ่ายจริงต้องยืนยันจากใบขนสินค้า. สรรพสามิตตั้งแต่ 1 ม.ค. 2569: 0% (ต่ำกว่า 48 โวลต์) · 1% (48 โวลต์ขึ้นไปตามหลักเกณฑ์ที่อธิบดีประกาศ) · 10% (กรณีอื่น) — รถนำเข้าจะเป็น 1% หรือ 10% 〔ยังไม่ยืนยัน〕 · ภาษีรวมราว 62% (สรรพสามิต 1%) หรือราว 80% (10%) ของราคา CIF เมื่อมี Form E (รวม VAT 7% ที่บริษัทเครดิตได้ · ไม่รวม VAT ราว 52% / 69%). ภายใต้ EV 3.5 มอเตอร์ไซค์นำเข้าไม่ได้ลดอัตรา. (รถยนต์: ครม. 3 พ.ย. 2569 ปรับสรรพสามิต BEV/REEV นำเข้า CBU ที่ไม่เข้าร่วมมาตรการ จาก 10% เป็น 35% ตั้งแต่ 1 ม.ค. 2570 — ใช้กับรถยนต์ ไม่ใช่มอเตอร์ไซค์)</td><td data-l="ผลต่อแผน">อากรรู้แล้ว (60% / 50%) แต่สรรพสามิต 1% หรือ 10% ยังไม่ยืนยัน ต่างกันราว 18 จุด % ของ CIF (รวม VAT · ไม่รวม VAT ราว 17 จุด) · ขอใบขนสินค้าและใบเสร็จจริงของล็อตแรกก่อนตั้งราคาปี 2570 · อัตรา 35% เป็นของรถยนต์ ไม่ใช่มอเตอร์ไซค์</td><td class=nw data-l="แหล่ง"><span class="gr gC">C</span> <a href="https://www.infoquest.co.th/2023/360245" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="เรื่อง"><b>มาตรฐาน มอก. 2952-2561 (แบตเตอรี่รถจักรยานยนต์ไฟฟ้า) + แผนบังคับเป็นสินค้าควบคุม</b></td><td data-l="สาระสำคัญ">รมว.อุตสาหกรรมเสนอ ครม. ให้แบตเตอรี่รถยนต์ไฟฟ้า/รถจักรยานยนต์ไฟฟ้าเป็นสินค้าควบคุม คาดมีผล พ.ค. 2570 (ต้องรอมติ ครม.). มอก. 2952-2561 อ้างอิง UN R100 และ UN R136 (ทดสอบสั่นสะเทือน กระแทก ชาร์จเกิน ลัดวงจร ทนไฟภายนอก). บอร์ด สมอ. เคยเห็นชอบเรื่องควบคุมแบตเตอรี่ EV ตั้งแต่ เม.ย. 2566 ตั้งเป้า 2567 แต่ยังไม่ปรากฏว่าประกาศ.</td><td data-l="ผลต่อแผน">ถ้าบังคับใช้ราว พ.ค. 2570 รถที่นำเข้าต้องมีใบรับรองแบต ควรเตรียมผลทดสอบให้เสร็จก่อนไตรมาส 2 แล้วค่อยใช้ &quot;แบตผ่านมาตรฐาน&quot; เป็นจุดขาย</td><td class=nw data-l="แหล่ง"><span class="gr gB">B</span> <a href="https://www.naewna.com/n/?p=134110" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="เรื่อง"><b>BOI — ส่งเสริมการลงทุนรถจักรยานยนต์ไฟฟ้า</b></td><td data-l="สาระสำคัญ">BOI รายงานยอดส่งเสริมกลุ่ม EV อื่น (รถบัสไฟฟ้า/มอเตอร์ไซค์ไฟฟ้า) 3,100 ล้านบาท 18 โครงการ; ประกาศ คณะกรรมการส่งเสริมการลงทุน ที่ 4/2569 (ยานยนต์) ใช้กับคำขอตั้งแต่วันทำการแรก 2569 ถึงวันทำการสุดท้าย 2570. ยาเดีย (Yadea) ได้บัตรส่งเสริม BOI ตั้งฐานผลิตในไทย.</td><td data-l="ผลต่อแผน">ยังไม่ยืนยันว่าครอบคลุมมอเตอร์ไซค์ เปิดดูไว้ถ้ามีแผนประกอบในไทย</td><td class=nw data-l="แหล่ง"><span class="gr gC">C</span> <a href="https://www.boi.go.th/th/measure_EV" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="เรื่อง"><b>EV3/EV3.5 ปรับเงื่อนไข (ร่างประกาศ รับฟังความเห็น 22–29 ต.ค. 2569)</b></td><td data-l="สาระสำคัญ">บอร์ด EV 10 ก.ย. 2569 เห็นชอบปรับเงื่อนไข EV3/EV3.5; กรมสรรพสามิตรับฟังความเห็น 3 ฉบับ. บทความ Thansettakij 9 พ.ย. 2569 พูดถึงรถกระบะ (เปลี่ยนชื่อ PCU inverter→Integrated inverter ฯลฯ) ไม่กล่าวถึงมอเตอร์ไซค์. ข่าว Daily News อ้างเส้นตายยื่นขอเงินอุดหนุน EV3 ภายใน 5 ธ.ค. 2569 · ส่วน EV 3.5 มอเตอร์ไซค์ใช้ตามมติบอร์ดอีวี 30 ก.ค. 2568: ขายภายใน 31 ธ.ค. 2570 จดทะเบียนภายใน 31 ม.ค. 2571.</td><td data-l="ผลต่อแผน">เงื่อนไข EV3/3.5 อาจเปลี่ยน ให้ตามประกาศกรมสรรพสามิตทุกเดือน</td><td class=nw data-l="แหล่ง"><span class="gr gB">B</span> <a href="https://www.thansettakij.com/economy/673300" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="เรื่อง"><b>ราคาน้ำมัน/นโยบายเชื้อเพลิง (บริบทวิกฤตพลังงาน 2569)</b></td><td data-l="สาระสำคัญ">มีผล 19 พ.ย. 2569: แก๊สโซฮอล์ 95 = 38.14 บาท/ลิตร (ลด 0.70), แก๊สโซฮอล์ 91 = 37.77, E20 = 30.10, E85 = 30.63, ดีเซล B7 = 39.99. กองทุนน้ำมันคาดฐานะติดลบ ~108,864 ล้านบาท. ราคาน้ำมันลดหลายครั้งช่วง พ.ย. (5, 6, 11, 19 พ.ย.) เพราะตลาดโลกอ่อน/IEA คาดน้ำมันล้น Q4/Hormuz ส่งออกฟื้น แต่ความตึงเครียดสหรัฐ-อิหร่านยังอยู่ และบทความระบุว่าผันผวนสูง.</td><td data-l="ผลต่อแผน">ราคาน้ำมันกำลังลง ข้อความ &quot;ค่าไฟถูกกว่าน้ำมัน&quot; ยังใช้ได้ แต่ต้องคำนวณจากราคาล่าสุดทุกครั้ง</td><td class=nw data-l="แหล่ง"><span class="gr gB">B</span> <a href="https://www.bangkokbiznews.com/economics/1261377" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="เรื่อง"><b>ตลาด e-motorcycle ไทย (บริบท) + มาตรฐานแบตสลับ</b></td><td data-l="สาระสำคัญ">ทะเบียนใหม่ e-motorcycle ปี 2568 = 23,971 คัน (กรมการขนส่งทางบก อ้างใน Krungsri · ชุด ส.อ.ท. = 24,163) (1.3% ของจดทะเบียนใหม่ทั้งหมด; 2566 = 21,904 / 1.1%); สะสม 2565–2568 = 80,752 คัน; กทม.+ปริมณฑล 46.5%; ยอดผลิตมอเตอร์ไซค์ไฟฟ้าในไทยปี 2568 = 6,012 คัน (0.3% ของยอดผลิตมอเตอร์ไซค์ทุกประเภท · ส.อ.ท. อ้างใน Krungsri). รัฐลงทุนโครงสร้างพื้นฐาน &gt;6.9 พันล้านบาท (2565–2568) → ตู้สลับแบต 555 แห่ง + สถานีชาร์จ 20,080 แห่ง. ไทยยังไม่มีมาตรฐานกลางเรื่องความปลอดภัยแบต/ขั้วต่อ/โปรโตคอล → สลับข้ามแบรนด์จำกัด. แบตคิด 30–50% ของราคา.</td><td data-l="ผลต่อแผน">ตลาดยังเล็ก (1.3% ของรถจดใหม่) แต่ ม.ค.–ต.ค. 2569 จดใหม่ 24,251 คัน โต 29.8% และแซงยอดทั้งปี 2568 แล้ว (ส.อ.ท. ผ่าน M Report 24 พ.ย. 2569) · ทุกร้านตัวแทนคือฐานที่ต้องสร้างเอง</td><td class=nw data-l="แหล่ง"><span class="gr gB">B</span> <a href="https://www.krungsri.com/en/research/research-intelligence/electric-motorcycle-2026" target="_blank" rel="noopener">เปิด</a></td></tr><tr><td data-l="เรื่อง"><b>ลดหย่อนภาษีช้อปปิ้ง (Easy E-Receipt / ช้อปดีมีคืน / &#x27;Thai Plus&#x27;) ปี 2570</b></td><td data-l="สาระสำคัญ">ไม่พบประกาศมาตรการปีภาษี 2570 ในการค้นครั้งนี้. ย้อนหลัง: Easy E-Receipt 2.0 ซื้อ 16 ม.ค.–28 ก.พ. 2568 ลดหย่อนปีภาษี 2568 (แหล่งหนึ่ง 50,000 บาท อีกแหล่ง 30,000 — ขัดกัน). รถจักรยานยนต์/ยานพาหนะมักไม่อยู่ในสินค้าที่ลดหย่อนได้ (ไม่ได้ตรวจ).</td><td data-l="ผลต่อแผน">ยังไม่มีมาตรการ ห้ามอ้างในโฆษณา</td><td class=nw data-l="แหล่ง"><span class="gr gC">C</span> <a href="https://policywatch.thaipbs.or.th/article/government-109" target="_blank" rel="noopener">เปิด</a></td></tr></tbody></table></div>
+<p class="note">ยังหาไม่เจอหรือยังยืนยันไม่ได้: ประกาศ/หน้าอย่างเป็นทางการของผู้จัด Bangkok Motor Show ครั้งที่ 48 (วันที่ยืนยัน 22 vs 24  · ราคาบูธ/ค่าเช่าพื้นที่ของทุกงาน (Motor Expo, Motor Show, BMS, TFBO, ASEW) · วันจัด Motor Expo 2570, Big Motor Sale 2570, FAST Auto Show 2570 · งาน Smart SME Expo / SME Expo ของ สสว. ปี 2570 · งานมอเตอร์โชว์ภูมิภาค (ขอนแก่น เชียงใหม่ หาดใหญ่) ปี 2569–2570 · งานมอเตอร์ไซค์โดยเฉพาะ (Bangkok Motorcycle Show / Motorcycle Festival) และงาน EV Expo สำหร · ผู้จัดที่แท้จริงของ TFBO 2570 และ FAST Auto Show · EV Asia 2027 · อัตราสรรพสามิตที่ใช้จริงกับรถจักรยานยนต์ไฟฟ้านำเข้า (1% หรือ 10%) ปี 2569–2570 · ราคาเพดานและยอดอุดหนุนต่อคันที่ &#x27;แน่นอน&#x27; ของ MTC EV++ (ข่าว 1–2 ธ.ค. 2569: สูงสุด 17,000 บาท/คัน ตามขนาดมอเตอร์และราคา · ยังไม่มีประกาศ) แ · ตัวประกาศกรมสรรพสามิตฉบับเต็มของ EV 3.5 ฝั่งมอเตอร์ไซค์ (วันสิ้นสุดใช้มติบอร์ดอีวี 30 ก.ค. 2568) · สถานะ ครม. ของการบังคับ มอก. แบตเตอรี่ EV (คาด พ.ค. 2570); ไม่ได้ตรวจ สมอ./ราชกิจจาฯ · มาตรฐานแบตเตอรี่สลับ (battery swap) ที่บังคับใช้ในไทย · มาตรการลดหย่อนภาษี Easy E-Receipt/ช้อปดีมีคืน/&#x27;Thai Plus&#x27; ปี 2570 · โครงการรัฐ/กทม. ให้ไรเดอร์/วินมอเตอร์ไซค์เปลี่ยนเป็นไฟฟ้า · วันหยุดราชการและวันสงกรานต์ทางการ 2570 (ยังไม่มีมติ ครม.); ปฏิทินการศึกษา 2570 · ตรุษจีน 2570 และแคมเปญ 11.11/12.12 ปี 2570 · แหล่งพยากรณ์ราคาน้ำมันปี 2570; ส่วนแบ่งตลาดแบรนด์จีนใน e-motorcycle ไทย · Impact Speed Fest 2027 (2569 จัด 17–19 ก.ค.</p>
+</div></details></section>
+</main>
+<script>
+(function(){
+var tabs=[].slice.call(document.querySelectorAll('.tabs button')),lanes=[].slice.call(document.querySelectorAll('.lane'));
+tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===t)});lanes.forEach(function(l){l.hidden=l.getAttribute('data-lane')!==t.getAttribute('data-lane')})})});
+var qb=[].slice.call(document.querySelectorAll('.qf button')),mos=[].slice.call(document.querySelectorAll('.mo'));
+qb.forEach(function(b){b.addEventListener('click',function(){var q=b.getAttribute('data-q');qb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});mos.forEach(function(m){m.hidden=!(q==='all'||m.getAttribute('data-q')===q)})})});
+})();
+</script>
+<script id="cv6-js">
+(function(){
+var D='details[data-cv6]';
+function idOf(h){if(!h||h.length<2)return null;try{return decodeURIComponent(h.slice(1))}catch(e){return h.slice(1)}}
+function reveal(t){if(!t)return false;var hit=false,d=t.parentElement;
+ for(;d;d=d.parentElement){if(d.tagName==='DETAILS'&&d.hasAttribute('data-cv6')&&!d.open){d.open=true;hit=true}}
+ var own=null;try{own=t.querySelector(':scope>'+D)}catch(e){}
+ if(own&&!own.open){own.open=true;hit=true}
+ if(t.matches&&t.matches(D)&&!t.open){t.open=true;hit=true}
+ return hit}
+function go(h,scroll){var id=idOf(h);if(!id)return;var t=document.getElementById(id);if(!t)return;
+ if(reveal(t)||scroll){requestAnimationFrame(function(){t.scrollIntoView({block:'start'})})}}
+if(location.hash){var id0=idOf(location.hash),t0=id0&&document.getElementById(id0);
+ if(t0&&reveal(t0)){window.addEventListener('load',function(){var r=t0.getBoundingClientRect();if(r.top<-4||r.top>innerHeight*0.6)t0.scrollIntoView({block:'start',behavior:'instant'})})}}
+window.addEventListener('hashchange',function(){go(location.hash,false)});
+document.addEventListener('click',function(e){
+ var b=e.target.closest&&e.target.closest('[data-cv6-act]');
+ if(b){var o=b.getAttribute('data-cv6-act')==='open';[].forEach.call(document.querySelectorAll(D),function(d){d.open=o});return}
+ var a=e.target.closest&&e.target.closest('a[href*="#"]');if(!a)return;
+ var u;try{u=new URL(a.getAttribute('href'),location.href)}catch(x){return}
+ if(u.origin!==location.origin||u.pathname!==location.pathname||!u.hash)return;
+ var id=idOf(u.hash),t=id&&document.getElementById(id);if(t)reveal(t)},true);
+window.addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll(D),function(d){d.open=true})});
+})();
+</script><!--v8:pjs--><script id="v8-print">(function(){addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll('details:not([open])'),function(d){if(!d.closest('#evnav')){d.setAttribute('open','');d.setAttribute('data-v8p','1')}})});addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details[data-v8p]'),function(d){d.removeAttribute('open');d.removeAttribute('data-v8p')})});function tap(){[].forEach.call(document.querySelectorAll('a,button'),function(a){if(a.closest('#evnav,#frame,.v8bar'))return;var r=a.getBoundingClientRect();if(!r.width||r.height>=30)return;var cs=getComputedStyle(a);if(cs.display==='inline'){a.style.paddingBlock='6px';}else{a.style.minHeight='32px';if(cs.display==='block'||cs.display==='inline-block'){a.style.display=cs.display==='block'?'flex':'inline-flex';a.style.alignItems='center';}}})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',tap);else tap();})();</script><!--/v8:pjs--><!--v8:ix--><script id="v8-ixjs">
+(function(){
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches, D=document;
+function sk(el){return el.closest('#evnav,.v8bar,#frame,script,style,svg,table,#ixsec,noscript')}
+/* ---------- tables ---------- */
+var NUM=/^[−\-+]?\s?[฿$]?\s?\d[\d,]*(\.\d+)?\s?(%|฿|บาท|K|M|ล้าน|ล้าน ฿|คัน|ร้าน|เท่า)?$/;
+function num(t){t=t.replace(/[\s,฿$%]|บาท|ล้าน|คัน|ร้าน|เท่า|K|M/g,'').replace('−','-');var v=parseFloat(t);return isNaN(v)?null:v}
+var CH={'A':'A','B':'B','C':'C','สูง':'C','กลาง':'B','ต่ำ':'A','ดี':'A','แย่':'C','ผ่าน':'A','เฝ้าดู':'B','ไม่ผ่าน':'C'};
+var used={};
+[].forEach.call(D.querySelectorAll('table'),function(t){
+ if(t.closest('#frame,.sl'))return; t.classList.add('ixt');
+ var rows=[].slice.call(t.rows); if(!rows.length)return;
+ if(!t.tHead&&rows[0].querySelector('th'))rows[0].classList.add('ixhead');
+ var head=t.tHead?t.tHead.rows[0]:(rows[0].querySelector('th')?rows[0]:null);
+ var body=rows.filter(function(r){return r!==head&&!(t.tHead&&t.tHead.contains(r))});
+ var ncol=Math.max.apply(null,rows.map(function(r){return r.cells.length}));
+ if(ncol>=4)t.classList.add('ixwide');
+ for(var c=0;c<ncol;c++){
+  var cells=body.map(function(r){return r.cells[c]}).filter(Boolean);
+  var nums=cells.filter(function(td){return NUM.test(td.textContent.trim())});
+  if(cells.length&&nums.length>=Math.max(2,cells.length*0.6)){
+   var vals=nums.map(function(td){return num(td.textContent.trim())});
+   var hasNeg=vals.some(function(v){return v<0}), mx=Math.max.apply(null,vals.map(Math.abs));
+   var h=head&&head.cells[c]?head.cells[c].textContent:'';
+   if(head&&head.cells[c])head.cells[c].classList.add('ixn');
+   nums.forEach(function(td,i){td.classList.add('ixn');var v=vals[i];
+    if(v<0)td.classList.add('ixneg');else if(hasNeg&&/กำไร|สุทธิ|เงินสด/.test(h)&&v>0)td.classList.add('ixpos');
+    if(!hasNeg&&mx>0&&nums.length>=3&&!/ปี|ไตรมาส|ลำดับ|#|อันดับ/.test(h)){td.classList.add('ixbarc');td.style.setProperty('--w',Math.max(4,Math.round(Math.abs(v)/mx*100))+'%')}
+   });
+  } else if(cells.length>=3){
+   var map=cells.map(function(td){var x=td.textContent.trim();return CH[x]?x:null});
+   if(map.filter(Boolean).length>=cells.length*0.6){
+    cells.forEach(function(td,i){var x=map[i];if(!x||td.querySelector('.ixchip'))return;td.innerHTML='<span class="ixchip '+CH[x]+'">'+td.innerHTML+'</span>'});
+    var keys={};map.forEach(function(x){if(x)keys[x]=CH[x]});
+    var leg=D.createElement('div');leg.className='ixleg';leg.setAttribute('aria-hidden','true');
+    leg.innerHTML='สี = ระดับ: '+Object.keys(keys).map(function(k){return '<span class="ixchip '+keys[k]+'">'+k+'</span>'}).join('');
+    var host=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t; if(!host.previousElementSibling||!host.previousElementSibling.classList.contains('ixleg'))host.parentNode.insertBefore(leg,host);
+   }
+  }
+ }
+ body.forEach(function(r){var f=(r.cells[0]&&r.cells[0].textContent||'').trim();if(/^(รวม|ทั้งหมด|Total|กลาง|ฐาน|ของเรา|เรา\b|แนะนำ)/.test(f)||/แนะนำ|★/.test(f))r.classList.add('ixhl')});
+ /* filter chips: first categorical text column with 2–6 values, table ≥8 rows, page has no own filter */
+ if(body.length>=8&&!D.querySelector('main select,main input[type=search],[data-f]')){
+  for(var c2=0;c2<ncol;c2++){var hh=head&&head.cells[c2]?head.cells[c2].textContent.trim():'';
+   if(!/เกรด|ระดับ|ภาค|ประเทศ|กลุ่ม|หมวด|ประเภท|สถานะ|ท่า|แบรนด์จาก/.test(hh))continue;
+   var vs={};body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();if(x&&x.length<=24)vs[x]=(vs[x]||0)+1});
+   var ks=Object.keys(vs);if(ks.length<2||ks.length>6)continue;
+   var bar=D.createElement('div');bar.className='ixflt';bar.setAttribute('role','group');bar.setAttribute('aria-label','กรองตาม '+hh);
+   ['ทั้งหมด'].concat(ks).forEach(function(k,i){var b=D.createElement('button');b.type='button';b.textContent=k+(i?' · '+vs[k]:'');b.setAttribute('aria-pressed',i?'false':'true');
+    b.onclick=function(){[].forEach.call(bar.children,function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+     body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();r.hidden=!(i===0||x===k)})};bar.appendChild(b)});
+   var hst=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t;hst.parentNode.insertBefore(bar,hst);break;}
+ }
+});
+/* ---------- counters ---------- */
+var TOK=/\d[\d,]*(\.\d+)?/g, cs=[];
+var SC=D.querySelector('main')?'main *, header *, .hero *':'body *';[].forEach.call(D.querySelectorAll(SC),function(el){
+ if(el.children.length||sk(el)||/^H[1-4]$/.test(el.tagName)||el.closest('h1,h2,h3,h4,a,button,summary'))return; var t=el.textContent.trim(); var kp=el.closest('.stats,.st,.kpi,.kpis,.kp,.stat,.rs-kpi,.score,.rk,.big,.num'); var fs=parseFloat(getComputedStyle(el).fontSize); if(!t||t.length>26||!(kp?/\d/:/\d\d|\d,\d/).test(t))return;
+ if(kp?fs<16:fs<22)return; if(/\d{1,2}\s?(ม\.ค|ก\.พ|มี\.ค|เม\.ย|พ\.ค|มิ\.ย|ก\.ค|ส\.ค|ก\.ย|ต\.ค|พ\.ย|ธ\.ค)/.test(t))return;
+ if(/^(25|20)\d\d$/.test(t)||/[A-Za-z]\d/.test(t)||/^0\d+$/.test(t))return;
+ el.setAttribute('data-ixfinal',el.textContent);cs.push(el)});
+function fmt(s,p){var dec=(s.split('.')[1]||'').length,v=parseFloat(s.replace(/,/g,''))*p;var o=v.toFixed(dec);if(s.indexOf(',')>-1){var a=o.split('.');a[0]=a[0].replace(/\B(?=(\d{3})+(?!\d))/g,',');o=a.join('.')}return o}
+function run(el){var fin=el.getAttribute('data-ixfinal');if(RM){el.textContent=fin;return}var t0=null,dur=1100;
+ function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=p<1?fin.replace(TOK,function(m){return fmt(m,e)}):fin;if(p<1)requestAnimationFrame(f);else el.setAttribute('data-ixdone','1')}
+ requestAnimationFrame(f)}
+/* ---------- charts & bars ---------- */
+var figs=[].slice.call(D.querySelectorAll('.v8c, .v8fig svg')).filter(function(x){return !x.closest('#frame')});
+var bars=[].slice.call(D.querySelectorAll('[class*=bar][style*="width"]')).filter(function(x){return !x.closest('#frame,#evnav,#ixsec')&&/width:\s*\d/.test(x.getAttribute('style'))});
+if(!RM){figs.forEach(function(f){f.classList.add('ixgrow','ixpre');[].forEach.call(f.querySelectorAll('rect'),function(r){var w=+r.getAttribute('width'),h=+r.getAttribute('height');if(Math.max(w,h)>20&&!r.classList.contains('sf'))r.setAttribute('data-o',w>h?'h':'v')})});bars.forEach(function(b){b.classList.add('ixgoW');b.classList.add('ixpreW')})}
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var x=e.target;io.unobserve(x);
+ if(x.hasAttribute('data-ixfinal'))run(x);else if(x.classList.contains('ixpre')){x.classList.remove('ixpre');x.classList.add('ixgo')}else if(x.classList.contains('ixpreW'))x.classList.remove('ixpreW')})},{threshold:.2}):null;
+cs.concat(figs,bars).forEach(function(x){io?io.observe(x):(x.classList&&x.classList.remove('ixpre','ixpreW'))});
+function finish(){cs.forEach(function(el){el.textContent=el.getAttribute('data-ixfinal')});figs.forEach(function(f){f.classList.remove('ixpre')});bars.forEach(function(b){b.classList.remove('ixpreW')})}
+addEventListener('beforeprint',finish); window.ixFinish=finish;
+/* ---------- section nav + progress ---------- */
+var MS=D.querySelectorAll('main').length===1?D.querySelector('main'):D.body;var hs=[].slice.call(MS.querySelectorAll('h2')).filter(function(h){return !sk(h)&&h.textContent.trim()&&(h.offsetParent!==null||h.closest('details'))});
+if(hs.length>=3&&D.documentElement.scrollHeight>innerHeight*1.6){
+ var nav=D.createElement('nav');nav.id='ixsec';nav.setAttribute('aria-label','หัวข้อในหน้านี้');var inn=D.createElement('div');inn.className='ixi';
+ var pr=D.createElement('div');pr.id='ixprog';pr.setAttribute('aria-hidden','true');
+ hs.forEach(function(h,i){if(!h.id)h.id='ixh'+i;h.style.scrollMarginTop='64px';var a=D.createElement('a');a.href='#'+h.id;a.onclick=function(){var d=h.closest('details');if(d&&!d.open)d.open=true};var full=h.textContent.trim().replace(/\s+/g,' ').replace(/^\d+\s*·\s*/,'');a.title=full;var lab=full;if(full.length>34){var cut=full.split(/\s(?:[·(→—–-])\s?|\s\(|:\s/)[0].trim();if(cut.length>=6&&cut.length<=30)lab=cut;else{lab='';try{var sg=new Intl.Segmenter('th',{granularity:'word'});for(var w of sg.segment(full)){if((lab+w.segment).length>28)break;lab+=w.segment}}catch(e){lab=full.slice(0,28)}lab=lab.replace(/[\s·:(]+$/,'')}}a.textContent=lab;inn.appendChild(a)});
+ nav.appendChild(inn);nav.appendChild(pr);setTimeout(function(){if(inn.offsetHeight>100)inn.classList.add('ixsc')},0);var m=D.querySelector('main');if(m)m.parentNode.insertBefore(nav,m);else{var bb=D.querySelector('.v8bar')||D.getElementById('evnav');bb.parentNode.insertBefore(nav,bb.nextSibling)}
+ var as=[].slice.call(inn.children);
+ function upd(){var y=scrollY+90,cur=0;hs.forEach(function(h,i){var r=(h.offsetParent?h:h.closest('details')).getBoundingClientRect();if(r.top+scrollY<=y)cur=i});as.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  var mxs=D.documentElement.scrollHeight-innerHeight;pr.style.width=(mxs>0?Math.min(100,scrollY/mxs*100):0)+'%'}
+ addEventListener('scroll',upd,{passive:true});upd();
+}
+})();
+</script><!--/v8:ix--></body>
+</html>

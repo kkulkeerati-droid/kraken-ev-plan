@@ -1,0 +1,404 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>骑手租赁与商业模式</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@500;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Mitr:wght@500&display=swap">
+<style id="evnav-css">
+#evnav{position:relative;z-index:50;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;max-width:100%}
+#evnav .evi{display:flex;align-items:center;gap:10px;max-width:1180px;margin:0 auto;padding:8px 16px;overflow-x:auto;scrollbar-width:none}
+#evnav .evi::-webkit-scrollbar{display:none}
+#evnav a{flex:none;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.2;padding:8px 12px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+#evnav a:hover{color:#fff;border-color:#2F8CFF}
+#evnav a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}
+#evnav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px}
+#evnav a.evb b{color:#B8F23A}
+#evnav a:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}
+</style>
+<style>
+:root{--bg:#f3f4f2;--panel:#fff;--ink:#1b2024;--muted:#5d666c;--line:#d9dcd8;--lime:#5f8f00;--blue:#2f6f8f;--warn:#b8452f;--amber:#b77d00;--chip:#eceeeb;color-scheme:light;
+--fd:"Bai Jamjuree","IBM Plex Sans Thai",system-ui,sans-serif;--fb:"IBM Plex Sans Thai",system-ui,sans-serif;--fn:"JetBrains Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191c;--panel:#1e2428;--ink:#e8ebe9;--muted:#9aa4aa;--line:#2f373c;--lime:#b8f23a;--blue:#5fa3c4;--warn:#e2755d;--amber:#f0bd3a;--chip:#2a3136;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15191c;--panel:#1e2428;--ink:#e8ebe9;--muted:#9aa4aa;--line:#2f373c;--lime:#b8f23a;--blue:#5fa3c4;--warn:#e2755d;--amber:#f0bd3a;--chip:#2a3136;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:15px;line-height:1.65;overflow-wrap:anywhere}
+.wrap{max-width:900px;margin:0 auto;padding:28px 16px 64px;display:grid;gap:30px}
+h1,h2,h3{font-family:var(--fd);margin:0;line-height:1.25;text-wrap:balance}
+h1{font-size:clamp(26px,5vw,38px)}h2{font-size:22px}h3{font-size:19px}
+.eyebrow{font-family:var(--fn);font-size:12px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.lede{color:var(--muted);margin:6px 0 0;max-width:64ch}
+section{display:grid;gap:14px}
+.models{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.m{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px;align-content:start;min-width:0}
+.m .name{font-family:var(--fn);font-weight:700;font-size:28px;color:var(--lime);line-height:1}
+.m .role{font-weight:600}
+.m dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
+.m dt{color:var(--muted)}.m dd{margin:0;font-family:var(--fn);font-size:13px;text-align:right}
+.chip{display:inline-block;font:600 12px var(--fb);padding:2px 9px;border-radius:999px;background:var(--chip);color:var(--muted)}
+.chip.w{color:var(--warn)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-family:var(--fd);font-size:14px}
+td.n{font-family:var(--fn);font-size:13px}
+tr:last-child td{border-bottom:0}
+.flag{color:var(--warn);font-weight:600}
+.list{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.list li{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:10px;padding:12px 14px}
+.list li.a{border-left-color:var(--amber)}
+.list li.b{border-left-color:var(--blue)}
+.list b{display:block;font-family:var(--fd)}
+.note{padding:12px 14px;border-left:4px solid var(--blue);background:var(--panel);border-radius:8px;color:var(--muted);font-size:14px}
+
+.hero{position:relative;border-radius:18px;overflow:hidden;background:#0B1A2A;color:#fff;padding:26px 20px;display:grid;gap:10px}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(184,242,58,.10) 0 2px,transparent 2px 46px),repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 46px)}
+.hero>*{position:relative}.hero .eyebrow{color:#B8F23A}.hero p{color:#C9D4DF;margin:0;max-width:64ch}
+.sub{font-size:12.5px;color:var(--muted)}.dt{font-size:12px;color:var(--muted)}
+td.hi{font-weight:700;color:var(--lime)}
+.calc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:12px}
+.calc .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.calc label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
+.calc input{font:600 16px var(--fn);padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.out div{border-radius:10px;background:var(--bg);padding:10px 12px}.out b{display:block;font:700 24px var(--fn);color:var(--lime)}
+.gaps{display:grid;gap:10px}
+.gp{display:grid;grid-template-columns:44px 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.gp .num{font:700 20px var(--fn);color:var(--muted)}.gp p{margin:4px 0}
+a.go{font:600 13px var(--fb);color:var(--blue);margin-left:6px}
+.st{display:inline-block;font:600 12px var(--fb);padding:2px 10px;border-radius:999px}.st.ok{background:#e4f6c8;color:#2d4a00}.st.wait{background:#fde9cf;color:#6b3d00}
+ul.plain{margin:0;padding-left:20px;display:grid;gap:6px}
+</style><style id="cv6-css">
+details[data-cv6]{min-width:0}
+details[data-cv6]>summary.cv6-s{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;padding:6px 0;min-height:44px;-webkit-tap-highlight-color:transparent;border-radius:10px}
+details[data-cv6]>summary.cv6-s::-webkit-details-marker{display:none}
+details[data-cv6]>summary.cv6-s::marker{content:""}
+details[data-cv6]>summary.cv6-s>:first-child{flex:1 1 auto;min-width:0;margin:0!important}
+details[data-cv6]>summary.cv6-s>.cv6-t{font-weight:600;font-size:1.05em;line-height:1.35;color:var(--ink)}
+details[data-cv6]>summary.cv6-s .cv6-n{flex:none;font-size:13px;line-height:1;padding:6px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--panel,var(--surface,transparent));white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:500;letter-spacing:0;text-transform:none;transition:border-color .15s,color .15s}
+details[data-cv6]>summary.cv6-s::after{content:"";flex:none;width:8px;height:8px;margin:0 8px 4px 4px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s ease}
+details[data-cv6][open]>summary.cv6-s::after{transform:rotate(225deg);margin-bottom:-4px}
+details[data-cv6]>summary.cv6-s:hover .cv6-n{border-color:var(--muted);color:var(--ink)}
+details[data-cv6]>summary.cv6-s:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+details[data-cv6][open]>summary.cv6-s{margin-bottom:12px}
+details[data-cv6]:not([open])>summary.cv6-s>:first-child p:not(.eyebrow):not(.grp){display:none}
+details[data-cv6]>.cv6-b{min-width:0}
+details[data-cv6="card"]>summary.cv6-s{min-height:0;padding:2px 0}
+details[data-cv6="card"][open]>summary.cv6-s{margin-bottom:8px}
+details[data-cv6="card"]>.cv6-b{display:grid;gap:8px}
+details[data-cv6="sub"]{margin-top:18px}
+details[data-cv6="grp"]{margin:40px 0 0}
+details[data-cv6="grp"][open]>summary.cv6-s{margin-bottom:16px}
+details[data-cv6="list"]{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 0}
+details[data-cv6="list"][open]{padding-bottom:12px}
+.cv6-bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin:12px 0 0}
+.cv6-btn{font:inherit;font-size:14px;line-height:1.2;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel,var(--surface,transparent));color:var(--ink);cursor:pointer}
+.cv6-btn:hover{border-color:var(--muted)}
+.cv6-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){details[data-cv6]>summary.cv6-s::after{transition:none}}
+details[data-cv6="list"]>.cv6-b{display:grid;gap:min(30px,18px)}
+section>details[data-cv6]>.cv6-b{display:grid;gap:14px}
+section>details[data-cv6][open]>summary.cv6-s{margin-bottom:14px}
+.hero>details[data-cv6]>summary>*,.hero>details[data-cv6]>.cv6-b>*{position:relative}
+</style><!--ux6--><style id="ux6-css">@media (max-width:640px){a:not([class]),a.go{padding-block:10px}button,summary,select,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]){min-height:40px}a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:40px}.vdots button{position:relative;width:26px;height:40px;min-height:40px;background:none!important;outline:0!important}.vdots button::before{content:"";position:absolute;left:7px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--vline)}.vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}:root{--bg:#F2F5F8;--surface:#FFFFFF;--panel:#FFFFFF;--surface-2:#E8EDF2;--sunk:#EEF2F6;--chip:#E8EDF2;--chipbg:#E8EDF2;--ink:#0B0F14;--muted:#4B5866;--line:#D3DBE3;--lime:#4a7000;--fd:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fb:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--fn:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-display:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-body:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-num:"IBM Plex Sans Thai Looped",system-ui,sans-serif;--f-mono:"IBM Plex Sans Thai Looped",system-ui,sans-serif;}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}}:root[data-theme="dark"]{--bg:#0B0F14;--surface:#141B23;--panel:#141B23;--surface-2:#1B2530;--sunk:#111820;--chip:#1B2530;--chipbg:#1B2530;--ink:#EAF0F6;--muted:#9FB0C0;--line:#24303C;--lime:#B8F23A;}body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif}h1,h2,h3{font-family:Mitr,"IBM Plex Sans Thai Looped",system-ui,sans-serif}.n,td.n,.num,.kpi b{font-variant-numeric:tabular-nums}thead th:not(#_){font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);background:var(--bg);white-space:nowrap}th,td{overflow-wrap:normal;word-break:normal;min-width:60px}table p,table li{overflow-wrap:normal}.n span[title]{white-space:nowrap}span.dt:not(#_),span.tagm:not(#_){display:inline-block;max-width:100%}.tw,.tablewrap,div.tbl{overflow-x:auto;max-width:100%}.m{border-radius:14px}.tw{border-radius:14px}.list li{border-radius:14px}.note{border-radius:14px}.gp{border-radius:14px}body{overflow-wrap:break-word}p,li{overflow-wrap:anywhere}table p,table li{overflow-wrap:normal}</style><!--/ux6--><!--ux6--><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&amp;family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600;700&amp;display=swap"><style id="ux6-head">#evnav.ux6nav{position:relative;z-index:1000;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;max-width:100%}#evnav.ux6nav .ux6-in{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;max-width:1180px;margin:0 auto;padding:6px 16px;overflow:visible}#evnav.ux6nav a{flex:none;display:flex;align-items:center;min-height:40px;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.25;padding:8px 12px;border-radius:10px;white-space:nowrap;border:1px solid transparent;background:none}#evnav.ux6nav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px;gap:6px}#evnav.ux6nav a.evb b{color:#B8F23A}#evnav.ux6nav .ux6-gs{display:flex;flex-wrap:wrap;gap:6px}#evnav.ux6nav details{position:relative}#evnav.ux6nav summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid #24303C;color:#C9D4DF;font-size:14px;line-height:1.25;white-space:nowrap;user-select:none}#evnav.ux6nav summary::-webkit-details-marker{display:none}#evnav.ux6nav summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}#evnav.ux6nav details[open]>summary::after{transform:translateY(2px) rotate(-135deg)}#evnav.ux6nav summary:hover,#evnav.ux6nav details[open]>summary{color:#fff;border-color:#2F8CFF}#evnav.ux6nav .cur>summary{background:#B8F23A;border-color:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav a:focus-visible,#evnav.ux6nav summary:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}#evnav.ux6nav .ux6-p{position:absolute;top:calc(100% + 6px);left:0;min-width:230px;display:grid;gap:2px;padding:6px;background:#141B23;border:1px solid #2F8CFF;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.38);z-index:1001}#evnav.ux6nav .ux6-g:last-child .ux6-p{left:auto;right:0}#evnav.ux6nav .ux6-p a{border-radius:8px;padding:10px 12px}#evnav.ux6nav .ux6-p a:hover{background:#1F2A36;color:#fff}#evnav.ux6nav .ux6-p a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav .ux6-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}@media (max-width:640px){#evnav.ux6nav .ux6-in{padding:6px 12px;gap:4px}#evnav.ux6nav .ux6-gs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:4px;padding-bottom:4px}#evnav.ux6nav details{position:static;min-width:0}#evnav.ux6nav summary{justify-content:center;text-align:center;white-space:normal;border-radius:10px;font-size:12.5px;line-height:1.2;padding:6px 4px;min-height:44px;height:100%}#evnav.ux6nav summary::after{display:none}#evnav.ux6nav .ux6-p,#evnav.ux6nav .ux6-g:last-child .ux6-p{top:auto;left:12px;right:12px;min-width:0;margin-top:6px}}</style><!--/ux6--><!--v8:css--><style id="v8-css">
+.v8c{--c1:#1F6FE0;--c2:#3F7A00;--c3:#C2410C;--c4:#6D28D9;--neg:#B42318;--tx:#0B0F14;--mu:#4B5866;--ln:#D3DBE3;--bgc:#FFFFFF;--soft:#EEF3F8;
+ font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;display:block}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}}
+:root[data-theme="dark"] .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}
+.v8c .t{fill:var(--tx)} .v8c .m{fill:var(--mu)} .v8c .g{stroke:var(--ln);stroke-width:1}
+.v8c .b1{fill:var(--c1)} .v8c .b2{fill:var(--c2)} .v8c .b3{fill:var(--c3)} .v8c .b4{fill:var(--c4)} .v8c .bn{fill:var(--neg)}
+.v8c .s1{stroke:var(--c1)} .v8c .s2{stroke:var(--c2)} .v8c .s3{stroke:var(--c3)}
+.v8c .bg{fill:var(--bgc)} .v8c .sf{fill:var(--soft)}
+.v8c text{font-size:13px} .v8c .sm{font-size:12px} .v8c .lg{font-size:16px;font-weight:600} .v8c .xl{font-size:20px;font-weight:600}
+.v8fig{min-width:0;max-width:100%;box-sizing:border-box;margin:20px 0;padding:16px;border:1px solid var(--v8ln,#D3DBE3);border-radius:14px;background:var(--v8bg,#fff);color:var(--v8tx,#0B0F14)}
+.v8dark .v8fig{--v8ln:#D3DBE3;--v8bg:#fff;--v8tx:#0B0F14}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}}
+:root[data-theme="dark"] .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}
+.v8fig h3{font-family:Mitr,sans-serif;font-weight:500;font-size:18px;line-height:1.35;margin:0 0 4px}
+.v8fig .v8sub{margin:0 0 10px;font-size:14px;opacity:.85}
+.v8fig figcaption{font-size:13px;line-height:1.55;margin-top:8px;opacity:.85}
+.v8fig .v8tag{display:inline-block;font-size:12px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-right:6px}
+.v8scroll{max-width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.v8scroll svg{width:100%;height:auto}
+
+.v8bar{background:#FFF4D6;color:#3D2E00;border-bottom:1px solid #E7C66B;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;font-size:13px;line-height:1.4}
+.v8bar .v8bi{max-width:1180px;margin:0 auto;padding:2px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px}
+.v8bar b{font-weight:600;color:#7A1F00}
+.v8bar i{font-style:normal;background:#fff;border:1px dashed #C9A24A;border-radius:6px;padding:0 6px}
+.v8bar a{color:#3D2E00;display:inline-flex;align-items:center;min-height:30px;text-decoration:underline}
+.v8priv{max-width:1180px;margin:14px auto 0;padding:12px 16px;border-radius:12px;border:1px solid #E7A23B;background:#FFF8EC;color:#4A2C00;font-size:14px;line-height:1.6}
+.v8priv b{color:#8A3B00}
+.v8ai{position:absolute;right:10px;bottom:10px;line-height:1.3;font-size:12px;background:rgba(6,9,12,.72);color:#fff;border-radius:999px;padding:3px 10px;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif}
+figure[data-img6]{position:relative}
+.v8wrap{max-width:1180px;min-width:0;width:100%;box-sizing:border-box;margin:0 auto;padding:0 16px}
+@media screen{p a:not([class]),li a:not([class]),td a:not([class]),dd a:not([class]),span a:not([class]),small a:not([class]),figcaption a,.source a,.src a,label a:not([class]),h3 a:not([class]),h4 a:not([class]),div.note a:not([class]){padding-block:4px}
+ a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:28px}
+ .vdots button{position:relative;width:22px;height:28px;min-height:28px;background:none!important;outline:0!important;border:0!important}
+ .vdots button::before{content:"";position:absolute;left:5px;top:8px;width:12px;height:12px;border-radius:50%;background:#9FB0C0}
+ .vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}
+@page{size:A4;margin:12mm 12mm 16mm}
+@media print{
+ #evnav,.ux6nav,.vbar,.vdots,.vhint,.vnote,#prev,#next,.v8noprint,.cs-tools,.filters{display:none!important}
+ html,body{background:#fff!important;color:#111!important}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none!important;animation:none!important;transition:none!important}
+ .v8bar{position:fixed;left:0;right:0;bottom:0;background:#fff!important;border:0;border-top:1px solid #999;color:#333;font-size:8.5pt}
+ .v8bar a{min-height:0}
+ body{padding-bottom:8mm}
+ details::details-content{content-visibility:visible!important;display:block!important;height:auto!important}
+ main > section + section,.wrap > section + section,body > section + section,main > .sec + .sec{break-before:page}
+ h1,h2,h3{break-after:avoid}
+ tr,figure,.v8fig,.card,.box,.st,.kp{break-inside:avoid}
+ .v8scroll{overflow:visible!important}.v8scroll svg{min-width:0!important;max-width:100%!important;width:100%!important}
+ table{font-size:9.5pt}
+ .tw,.tablewrap,div.tbl{overflow:visible!important}
+ a{color:inherit!important}
+ img{max-width:100%!important}
+ .v8sum .v8grid{grid-template-columns:1fr!important}
+}
+</style><!--/v8:css--><!--v8:ixcss--><style id="v8-ix">
+:root{--ixh:#E3ECF6;--ixz:#F6F9FC;--ixbar:rgba(47,140,255,.16);--ixneg:#B3261E;--ixpos:#2E6B00;--ixhl:#FFF6D6;--ixhlb:#E0A800;
+--ixA:#DDF5C4;--ixAt:#1F4D00;--ixB:#FFEFC2;--ixBt:#6B4A00;--ixC:#FFE0DC;--ixCt:#8A1C12;--ixN:#E8EDF2;--ixNt:#26323D}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}}
+:root[data-theme="dark"]{--ixh:#1C2A38;--ixz:#111A23;--ixbar:rgba(76,155,255,.22);--ixneg:#FF8A80;--ixpos:#B8F23A;--ixhl:#2E2A12;--ixhlb:#E0B83A;
+--ixA:#24400F;--ixAt:#D6F7B0;--ixB:#43360E;--ixBt:#FFE29A;--ixC:#4A1C18;--ixCt:#FFC2BB;--ixN:#22303D;--ixNt:#DDE6EE}
+body:not(.deckpg) table.ixt{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums}
+body:not(.deckpg) table.ixt thead th,body:not(.deckpg) table.ixt tr.ixhead>*{background:var(--ixh)!important;color:var(--ink,#0B0F14);font-weight:600;position:sticky;top:0;z-index:2;text-align:left;padding:10px 12px;border-bottom:2px solid var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt td{padding:10px 12px;border-bottom:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);vertical-align:top}
+body:not(.deckpg) table.ixt tbody tr:nth-child(even) td{background:var(--ixz)}
+body:not(.deckpg) table.ixt td.ixn,body:not(.deckpg) table.ixt th.ixn{text-align:right;white-space:nowrap}
+body:not(.deckpg) table.ixt td.ixneg{color:var(--ixneg);font-weight:600}
+body:not(.deckpg) table.ixt td.ixpos{color:var(--ixpos);font-weight:600}
+body:not(.deckpg) table.ixt td.ixbarc{background-image:linear-gradient(90deg,var(--ixbar) var(--w),transparent var(--w))!important;background-repeat:no-repeat}
+body:not(.deckpg) table.ixt tr.ixhl td{background:var(--ixhl)!important;font-weight:600}
+body:not(.deckpg) table.ixt tr.ixhl td:first-child{box-shadow:inset 4px 0 0 var(--ixhlb)}
+body:not(.deckpg) table.ixt tbody tr:hover td{filter:brightness(.97)}
+@media (max-width:760px){body:not(.deckpg) table.ixt.ixwide td:first-child,body:not(.deckpg) table.ixt.ixwide th:first-child{position:sticky;left:0;z-index:1;box-shadow:2px 0 0 var(--line,#D3DBE3)}
+body:not(.deckpg) table.ixt.ixwide thead th:first-child{z-index:3}}
+.ixchip{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;line-height:1.5;white-space:nowrap}
+.ixchip.A{background:var(--ixA);color:var(--ixAt)}.ixchip.B{background:var(--ixB);color:var(--ixBt)}.ixchip.C{background:var(--ixC);color:var(--ixCt)}.ixchip.N{background:var(--ixN);color:var(--ixNt)}
+.ixchip.A::before{content:"●"}.ixchip.B::before{content:"◐"}.ixchip.C::before{content:"○"}
+.ixleg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 8px;font-size:13px;color:var(--muted,#4B5866)}
+.ixflt{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.ixflt button{min-height:36px;padding:4px 14px;border-radius:999px;border:1px solid var(--line,#D3DBE3);background:var(--surface,#fff);color:var(--ink,#0B0F14);font:inherit;font-size:14px;cursor:pointer}
+.ixflt button[aria-pressed=true]{background:#0B0F14;color:#B8F23A;border-color:#0B0F14}
+.card,.box,.v8fig,.st,.kpi,.cardx{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:hover,.box:hover,.v8fig:hover,.st:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(11,15,20,.12)}
+.card:active,.box:active{transform:translateY(-1px)}
+main>*,main section,main details,main .pbb{min-width:0}
+.tw{overflow-x:auto;max-width:100%}
+#ixsec{contain:inline-size;min-width:0;max-width:100%;position:sticky;top:0;z-index:900;background:color-mix(in srgb,var(--bg,#F2F5F8) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line,#D3DBE3)}
+#ixsec .ixi{display:flex;gap:6px;overflow-x:auto;max-width:1180px;margin:0 auto;padding:6px 16px;scrollbar-width:none}
+#ixsec .ixi::-webkit-scrollbar{display:none}
+@media (min-width:900px){#ixsec .ixi{flex-wrap:wrap;overflow:visible}}
+@media (min-width:900px){#ixsec .ixi.ixsc{flex-wrap:nowrap;overflow-x:auto;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}}
+@media (max-width:899px){#ixsec .ixi{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+#ixsec a{flex:none;display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border-radius:999px;color:var(--muted,#4B5866);text-decoration:none;font-size:14px;white-space:nowrap;border:1px solid transparent}
+#ixsec a.on{background:#0B0F14;color:#B8F23A}
+#ixsec a:focus-visible{outline:3px solid #2F8CFF;outline-offset:2px}
+#ixprog{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,#2F8CFF,#B8F23A)}
+.ixgrow rect[data-o]{transform-box:fill-box;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.ixgrow rect[data-o=v]{transform-origin:50% 100%}.ixgrow rect[data-o=h]{transform-origin:0 50%}
+.ixpre rect[data-o=v]{transform:scaleY(0)}.ixpre rect[data-o=h]{transform:scaleX(0)}
+.ixpre polyline,.ixpre path.v8l{stroke-dasharray:1600;stroke-dashoffset:1600}
+.ixgo polyline,.ixgo path.v8l{stroke-dashoffset:0;transition:stroke-dashoffset 1.4s ease}
+.ixpreW{width:0!important}
+.ixgoW{transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.ixlead{margin:0 0 18px;border-radius:16px;overflow:hidden;position:relative;background:#0B0F14}
+.ixlead img{display:block;width:100%;height:auto;aspect-ratio:21/8;object-fit:cover}
+@media (max-width:640px){.ixlead img{aspect-ratio:16/10}}
+@media (prefers-reduced-motion:reduce){.card,.box,.v8fig,.st{transition:none}.ixpre rect[data-o]{transform:none}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0}.ixpreW{width:auto!important}}
+@media print{#ixsec,#ixprog,.ixflt{display:none!important}.ixpre rect[data-o]{transform:none!important}.ixpre polyline,.ixpre path.v8l{stroke-dashoffset:0!important}
+body:not(.deckpg) table.ixt thead th{position:static}tr[hidden]{display:table-row!important}}
+</style><!--/v8:ixcss--><!--uxt--><style>
+body:not(.deckpg) table.ixt td.ixbarc,table td.ixbarc{background-size:100% 6px!important;background-position:0 calc(100% - 3px)!important;background-repeat:no-repeat!important}
+table.rcard-all{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-all thead{display:none}
+table.rcard-all tbody{display:grid;gap:10px}
+table.rcard-all tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px 16px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-all td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-all td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-all td:first-child{grid-column:1/-1;font-size:16px}
+table.rcard-all td:first-child::before{display:none}
+table.rcard-all td:empty,table.rcard-all td[data-e]{display:none}
+.tw:has(>table.rcard-all),.tw:has(>table.rcard-m){overflow:visible!important;border:0!important;background:none!important}
+@media (max-width:760px){
+table.rcard-m{display:block;min-width:0!important;width:100%!important;border:0!important}
+table.rcard-m thead{display:none}
+table.rcard-m tbody{display:grid;gap:10px}
+table.rcard-m tr{display:grid;grid-template-columns:1fr;gap:6px;border:1px solid var(--line,#D3DBE3);border-radius:12px;padding:12px 14px;background:var(--surface,#fff)}
+table.rcard-m td{display:block;padding:0!important;border:0!important;background-color:transparent!important;text-align:left!important;white-space:normal!important;min-width:0!important;max-width:none!important;position:static!important;box-shadow:none!important}
+table.rcard-m td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted,#4B5866);font-weight:500;margin-bottom:2px}
+table.rcard-m td:first-child{font-size:16px}
+table.rcard-m td:first-child::before{display:none}
+table.rcard-m td:empty,table.rcard-m td[data-e]{display:none}
+.uxhint{display:block!important}
+}
+table.rdense{font-size:13.5px}
+table.rdense th,table.rdense td{padding:8px 7px!important}
+@media (min-width:761px){table.rdense{min-width:0!important;width:100%!important}}
+.mini svg,.mini svg.v8c{min-width:0!important;max-width:100%!important}.mini a,.mini>*{min-width:0}
+.uxhint{display:none;font-size:12.5px;color:var(--muted,#4B5866);margin:4px 0}
+</style><!--/uxt--><!--ux7:start--><link rel="stylesheet" href="../ux7.css" id="ux7-css"><script src="../ux7.js" defer data-page="business" id="ux7-js"></script><!--ux7:end--><link rel="stylesheet" href="../assets/fg-brand.css"><script src="../assets/lang-switch.js" defer></script></head><body class="v8dark"><!--ux6--><style id="r22-nw">#evnav i.nw{font-style:normal;font-size:10px;font-weight:700;background:#B8F23A;color:#0B0F14;border-radius:999px;padding:1px 6px;margin-left:4px;vertical-align:1px}.r22note{box-sizing:border-box;max-width:100%;background:#FFF4D6;color:#3B2A00;border-bottom:1px solid #E2C877;font:500 13.5px/1.55 "IBM Plex Sans Thai Looped",system-ui,sans-serif;padding:8px 16px}.r22note>div{max-width:1148px;margin:0 auto}.r22note a{color:#0B4FB3;font-weight:600}.r22note b{font-weight:700}</style><nav id="evnav" class="ux6nav" aria-label="主导航"><div class="ux6-in"><a class="evb" href="index.html"><b>⚡</b> EV 经销商网络计划</a><div class="ux6-gs"><details class="ux6-g"><summary>总览</summary><div class="ux6-p"><a href="index.html">首页</a><a href="proposal.html">致公司提案 <i class="nw">新</i></a><!--v8:navsum--><a href="summary.html">一页速览（先读）</a><!--/v8:navsum--><!--v8:navceo--><a href="ceo.html">CEO 检查清单</a><!--/v8:navceo--><a href="deck.html">演示文稿</a><a href="plan.html">完整计划</a><!--v8:navsrc--><a href="sources.html">全部资料来源</a><!--/v8:navsrc--></div></details><details class="ux6-g"><summary>规划与市场</summary><div class="ux6-p"><a href="survey-ev.html">EV 市场调研 · KRAKEN <i class="nw">新</i></a><a href="marketing.html">营销漏斗 + 市场计划</a><a href="agency.html">代理机构 (Agency)</a><a href="kol.html">KOL 20 位</a><a href="product.html">我方车型</a><a href="win2027.html">2027 市场制胜计划</a></div></details><details class="ux6-g"><summary>经销商网络</summary><div class="ux6-p"><a href="dealers.html">200 家经销商</a><a href="terms.html">经销商合作条款</a><a href="competitors.html">竞争对手</a><a href="playbook.html">竞品打法拆解</a></div></details><details class="ux6-g cur"><summary>商业与财务<span class="ux6-sr">（当前页面分组）</span></summary><div class="ux6-p"><a href="business.html" aria-current="page">骑手租赁 + 商业模式</a><a href="finance.html">3 年财务预测</a><a href="risk.html">风险评估</a><a href="ask.html">审批申请</a></div></details></div><!--v8:navreq--><style id="ux6-req-css">#evnav.ux6nav a.ux6-req{box-sizing:border-box;max-width:100%;background:#2F8CFF;color:#fff;font-weight:600;border:2px solid #B8F23A;border-radius:999px;padding:8px 16px;gap:6px;min-height:40px;box-shadow:0 0 0 3px rgba(184,242,58,.30)}#evnav.ux6nav a.ux6-req:hover{background:#1F6FE0;color:#fff}#evnav.ux6nav a.ux6-req[aria-current=page]{background:#B8F23A;color:#0B0F14;border-color:#2F8CFF;box-shadow:0 0 0 3px rgba(47,140,255,.40)}@media (max-width:640px){#evnav.ux6nav a.ux6-req{width:100%;justify-content:center;white-space:normal;text-align:center;min-height:44px;margin:2px 0 4px}}</style><a class="ux6-req" href="data-request.html">向公司索取资料</a><!--/v8:navreq--></div></nav><script id="ux6-navjs">(function(){var n=document.getElementById("evnav");if(!n)return;var ds=[].slice.call(n.querySelectorAll("details"));function shut(x){ds.forEach(function(d){if(d!==x)d.open=false})}ds.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)shut(d)})});document.addEventListener("click",function(e){if(!n.contains(e.target))shut(null)});document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;ds.forEach(function(d){if(d.open){d.open=false;d.querySelector("summary").focus()}})});n.addEventListener("focusout",function(e){var t=e.relatedTarget;if(t&&!n.contains(t))shut(null)});})();</script><!--/ux6--><!--v8:bar--><!--/v8:bar--><main class="wrap"><!--v8:ixlead--><figure class="ixlead"><img src="../img/funnel-3-service-charging.jpg" alt="技师在经销商门店为电动摩托车进行售后检修与充电" width="1600" height="610" decoding="async"></figure><!--/v8:ixlead-->
+<header class="hero"><p class="eyebrow">骑手市场切入计划 · 更新于 2026年11月30日</p>
+<h1>让 Grab · LINE MAN 骑手以更低成本租用我方车辆</h1>
+<p>对于全职配送骑手而言，核心支出是车辆成本与能源成本。目前市面上已有多项通过配送平台及合作方推出的电动摩托车租赁项目，折合月租约 2,250–5,250 泰铢。本页汇总了已核实的市场租金、骑手痛点反馈，以及我方的骑手租赁定价测算工具。</p></header><!--img6--><style>.pimg{margin:22px 0 6px;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(10,30,40,.14);background:#1a2a33;line-height:0}.pimg img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.art.pimg{padding:0;max-width:none;background:#1a2a33}@media (max-width:560px){.pimg{border-radius:12px;margin:16px 0 4px}}</style><figure class="pimg" data-img6="business"><img src="../img/business.jpg" alt="外卖骑手在租赁及换电网点领取电动摩托车钥匙" width="1600" height="900" loading="eager" decoding="async"></figure><!--/img6-->
+
+<section><h2>现有市场租金调研</h2>
+<p class="sub">按月租由低到高排序（折合月租：周租 × 4.33 · 日租 × 30）· 横线“—”表示已查阅公开资料中未披露相关数字</p>
+<div class="tw"><table style="min-width:860px" class="rcard-all"><thead><tr><th>出租方</th><th>日租</th><th>周租</th><th>月租</th><th>折合月租</th><th>押金</th><th>包含权益 / 合约条款</th><th>资料来源</th></tr></thead><tbody><tr><td data-l="出租方"><b>Bangkok Metropolis (BMA) + GIZ + KMUTT + EVAT - &#x27;EV for Win Riders&#x27;</b><div class='sub'>无平台绑定 · 摩的骑手，曼谷丁登/帕亚泰试点 · 租赁试驾项目</div></td><td class='n' data-l="日租">75-140</td><td class='n' data-l="周租" data-e="1">—</td><td class='n' data-l="月租">2250-4200</td><td class='n hi' data-l="折合月租">2,250</td><td class='n' data-l="押金" data-e="1">—</td><td data-l="包含权益 / 合约条款">提及可选配换电服务，未公布价格<div class='sub'>未注明租期；30 名骑手获 1 个月免费试用 · 以租代购：无</div></td><td data-l="资料来源">🟡  <a href="https://www.nationthailand.com/news/general/40062598" target="_blank" rel="noopener">来源</a>（已核验原文） <span class="dt">2026-02-16</span></td></tr><tr><td data-l="出租方"><b>H SEM Motor x KBank (K+ market / WATT&#x27;S UP app)</b><div class='sub'>无 / foodpanda 折扣（2022）· 通过开泰银行 App 提供日租/月租/年租</div></td><td class='n' data-l="日租">90<div class='sub'>（30 天）/ 120（1-15 天）为 2022 年促销价；部分车型 95-135</div></td><td class='n' data-l="周租" data-e="1">—</td><td class='n' data-l="月租" data-e="1">—</td><td class='n hi' data-l="折合月租">2,700</td><td class='n' data-l="押金" data-e="1">—</td><td data-l="包含权益 / 合约条款">可在 H SEM Power Station / MOVE EV X 网络换电<div class='sub'>租期 1-365 天 · 以租代购：未知</div></td><td data-l="资料来源">🔴  <a href="https://www.prachachat.net/hilight-prachachat/news-1605218" target="_blank" rel="noopener">来源</a>（此链接为 H SEM 声明已核验 · 其余信息摘自 thansettakij.com/motor/503057 搜索摘要，未打开全文） <span class="dt">2022</span></td></tr><tr><td data-l="出租方"><b>EM Motor (partner)</b><div class='sub'>Grab - “分期骑行拥车”项目 · 融资租赁 / 分期购车（期满车辆归骑手所有）</div></td><td class='n' data-l="日租">105</td><td class='n' data-l="周租" data-e="1">—</td><td class='n' data-l="月租">3,150</td><td class='n hi' data-l="折合月租">3,150</td><td class='n' data-l="押金" data-e="1">—</td><td data-l="包含权益 / 合约条款">免费更换轮胎 1 对 + 刹车片 4 对（其余未说明）<div class='sub'>2-3 年 · 以租代购：日供 105 泰铢起，分期 2-3 年期满拥车；未公开首付、审批门槛及车价</div></td><td data-l="资料来源">🟢  <a href="https://www.grab.com/th/en/press/others/grabev2026/" target="_blank" rel="noopener">来源</a> · <a href="https://www.prachachat.net/tech/news-1988244" target="_blank" rel="noopener">链接 2</a> <span class="dt">2026-04-03</span></td></tr><tr><td data-l="出租方"><b>SLEEK EV (partner)</b><div class='sub'>Grab（外卖骑手）- “App 一站式全包租”项目 · 纯租赁</div></td><td class='n' data-l="日租">125</td><td class='n' data-l="周租" data-e="1">—</td><td class='n' data-l="月租">3,750</td><td class='n hi' data-l="折合月租">3,750</td><td class='n' data-l="押金" data-e="1">—</td><td data-l="包含权益 / 合约条款">2026 年公告未列明细；参考 Grab 往期 EV 租赁套餐（2023-24），包含 24 小时不限次换电、后货架/手机支架、充电线、备用车、维修保养及保险<div class='sub'>未注明租期（标注为“起价”）· 以租代购：无</div></td><td data-l="资料来源">🟢  <a href="https://www.prachachat.net/tech/news-1988244" target="_blank" rel="noopener">来源</a> · <a href="https://www.grab.com/th/en/press/others/grabev2026/" target="_blank" rel="noopener">链接 2</a>（双链接均已核验 · 链接 2 为 Grab 官方新闻稿） <span class="dt">2026-04-03</span></td></tr><tr><td data-l="出租方"><b>STROM / H SEM / Swap&amp;Go models</b><div class='sub'>Grab EV 2024 年租赁（曼谷、芭堤雅、孔敬、清迈）· 纯租赁，租期越长日租越低</div></td><td class='n' data-l="日租">138-188<div class='sub'>（STROM Gorilla Standard：30 天 150 / 90 天 145 / 365 天 138；Gorilla Pro 188/172/157；Extra Long Range 185/170/155；Swap&amp;Go Stallions Dragon 160/150/140；I-motor Vapor 177/167/157）</div></td><td class='n' data-l="周租" data-e="1">—</td><td class='n' data-l="月租">4140-5640<div class='sub'>（138-188 × 30）；30 天期最低方案为 4,500（Gorilla Standard 150/天）</div></td><td class='n hi' data-l="折合月租">4,140</td><td class='n' data-l="押金">1,500 泰铢（通过 Grab 租 STROM）<div class='sub'>（一名 Pantip 论坛用户自述缴纳 1,500）</div></td><td data-l="包含权益 / 合约条款">24 小时免费不限次换电、骑手装备包、后货架 + 手机支架 + 家用充电线、备用车、维修保养、1 类 / 3+ 保险（视车型而定），租金从 Grab Driver 钱包自动扣款<div class='sub'>30 / 90 / 365 天；提前解约须向服务商支付违约金 · 以租代购：无</div></td><td data-l="资料来源">🟡  <a href="https://www.prachachat.net/ict/news-1505875" target="_blank" rel="noopener">来源</a> · <a href="https://www.grab.com/th/en/press/others/grab-ev-otc/" target="_blank" rel="noopener">链接 2</a>（双链接均已核验 · 链接 2：STROM 138 泰铢/天，2024年10月17日报道） <span class="dt">2024-02-20（价目表）/ 2024-10-17</span></td></tr><tr><td data-l="出租方"><b>BEM Buriram Motorbike（本地车行，未公布品牌）</b><div class='sub'>无平台绑定（武里南府普通骑手）· 纯租赁</div></td><td class='n' data-l="日租">145</td><td class='n' data-l="周租" data-e="1">—</td><td class='n' data-l="月租">4,350</td><td class='n hi' data-l="折合月租">4,350</td><td class='n' data-l="押金" data-e="1">—</td><td data-l="包含权益 / 合约条款">免费维修保养 + 免费充电，提供休息区<div class='sub'>前 10 辆签 1 年合约享促销价 125/天（= 3,750/月）· 以租代购：无</div></td><td data-l="资料来源">🟡  <a href="https://en.thairath.co.th/news/local/2922931" target="_blank" rel="noopener">来源</a>（已核验原文） <span class="dt">2026-03-27</span></td></tr><tr><td data-l="出租方"><b>Swap &amp; Go (PTT/Arun Plus) 租车 + 换电套餐</b><div class='sub'>面向所有骑手（主打配送群体）· 租车 + 换电会员</div></td><td class='n' data-l="日租" data-e="1">—</td><td class='n' data-l="周租" data-e="1">—</td><td class='n' data-l="月租">4,500-6,000 租车+换电；不限次换电套餐 6,000-6,500/月含意外险；15 次/月换电套餐 4,500-5,000/月</td><td class='n hi' data-l="折合月租">4,500</td><td class='n' data-l="押金">2,000 泰铢<div class='sub'>（车 + 电池）</div></td><td data-l="包含权益 / 合约条款">宣称拥有 30 座换电站，单块电池续航 80-90 公里<div class='sub'>1 / 3 个月 / 1 年 · 以租代购：“正考虑未来开放购买”</div></td><td data-l="资料来源">🔴  <a href="https://www.khaosod.co.th/advertorial/news_7825604" target="_blank" rel="noopener">来源</a>（已核验原文 · 属软文广告） <span class="dt">2023-08-21</span></td></tr><tr><td data-l="出租方"><b>Robinhood EV（H SEM 车型，&#x27;Robinhood Lazer&#x27;）</b><div class='sub'>Robinhood (Purple Ventures/SCBX) · 纯租赁</div></td><td class='n' data-l="日租">190<div class='sub'>（30 天）/ 185（90 天）/ 180（180 天）/ 175（365 天 + 赠 30 天）</div></td><td class='n' data-l="周租" data-e="1">—</td><td class='n' data-l="月租">5250-5700</td><td class='n hi' data-l="折合月租">5,250</td><td class='n' data-l="押金">预约订金 1,000 泰铢</td><td data-l="包含权益 / 合约条款">不限次换电、维修保养、代步车、交强险 + 3+ 商业险、配 2 块电池 + 10A 充电器，满 1 年免费换新车<div class='sub'>1/3/6/12 个月 · 以租代购：无（满 12 个月免费换新车）</div></td><td data-l="资料来源">🟡  <a href="https://www.prachachat.net/ict/news-1505875" target="_blank" rel="noopener">来源</a> · <a href="https://www.prachachat.net/hilight-prachachat/news-1605218" target="_blank" rel="noopener">链接 2</a>（链接 2 为停运新闻，已核验） <span class="dt">2024-02-20 ; Robinhood App 于 2024-07-31 停运</span></td></tr><tr><td data-l="出租方"><b>Honda BENLY e: (Thai Honda) 合作 foodpanda</b><div class='sub'>foodpanda Thailand · 周租/月租 20 辆，曼谷设 14 座换电站</div></td><td class='n' data-l="日租" data-e="1">—</td><td class='n' data-l="周租" data-e="1">—</td><td class='n' data-l="月租" data-e="1">—</td><td class='n hi' data-l="折合月租" data-e="1">—</td><td class='n' data-l="押金">“特别优惠押金”<div class='sub'>（未公开金额）</div></td><td data-l="包含权益 / 合约条款">赠 foodpanda 骑手服及礼品；无额外杂费<div class='sub'>无长期合约绑定 · 以租代购：无</div></td><td data-l="资料来源">🟡  <a href="https://www.khaosod.co.th/economics/news_7091091" target="_blank" rel="noopener">来源</a>（已核验原文） <span class="dt">2022-06-02</span></td></tr><tr><td data-l="出租方"><b>SLEEK EV x Bolt</b><div class='sub'>Bolt Thailand（合作司机）· 融资租赁（Type-S 等车型），每周跑单奖金可抵扣月供</div></td><td class='n' data-l="日租" data-e="1">—</td><td class='n' data-l="周租" data-e="1">—</td><td class='n' data-l="月租" data-e="1">—</td><td class='n hi' data-l="折合月租" data-e="1">—</td><td class='n' data-l="押金" data-e="1">—</td><td data-l="包含权益 / 合约条款">贴 Bolt 车身广告可享每年免费换胎 1 次（最长 3 年）；分期期间含盗抢险；免费使用 S Charge 最长 3 年（据泰文公告）<div class='sub'>未查得租期 · 以租代购：有，但已核验资料未披露具体条款</div></td><td data-l="资料来源">🔴  <a href="https://www.thaipr.net/?p=3537766" target="_blank" rel="noopener">来源</a>（已核验原文仅确认 2024年10月24日 Bolt x WATT&#x27;S UP 合作 · SLEEK 融资租赁信息源自 2025年3月 brandbuffet.in.th 搜索摘要，未打开全文） <span class="dt">2025-03</span></td></tr><tr><td data-l="出租方"><b>LINE MAN / Lalamove / ShopeeFood</b><div class='sub'>— · 未发现电动摩托车租赁/融资租赁项目；LINE MAN RIDE 的 EV 项目为纯电汽车（BYD，4,000 泰铢起，6 年期）</div></td><td class='n' data-l="日租" data-e="1">—</td><td class='n' data-l="周租" data-e="1">—</td><td class='n' data-l="月租" data-e="1">—</td><td class='n hi' data-l="折合月租" data-e="1">—</td><td class='n' data-l="押金" data-e="1">—</td><td data-l="包含权益 / 合约条款" data-e="1">—<div class='sub'> </div></td><td data-l="资料来源">🔴  <a href="https://lmwn.com/category/news/line-man-services/" target="_blank" rel="noopener">来源</a>（仅搜索摘要，未打开全文） <span class="dt">2026</span></td></tr></tbody></table></div></section>
+
+<section><details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>换电费用 · 燃油车基准 · 骑手收入</h2><span class="cv6-n">3 个维度</span></summary><div class="cv6-b">
+<div class="models">
+<div class="m"><h3>换电费用</h3><ul class="plain"><li><b>Swap &amp; Go (PTT/Arun Plus)</b> 未公开单次换电价 🔴  <a href="https://www.khaosod.co.th/advertorial/news_7825604" target="_blank" rel="noopener">来源</a> · <a href="https://nationthailand.com/business/corporate/40057636" target="_blank" rel="noopener">链接 2</a> <span class="dt">2023-08-21 ; 2025-11-02</span></li><li><b>Grab EV 套餐（STROM / SLEEK / Swap&amp;Go 车型）</b> 额外费用 0 泰铢；已包含在 138-188 泰铢/天租金内 🟡/ <a href="https://www.prachachat.net/ict/news-1505875" target="_blank" rel="noopener">来源</a> · <a href="https://www.grabdriverth.com/news/ev-bike-rental" target="_blank" rel="noopener">链接 2</a>（链接 2 已核验，2025年9月9日新闻） <span class="dt">2024-02-20 ; 2025-09-09</span></li><li><b>Oyika</b> 约 1 美元/次（续航约 50 公里）；约 18 美元/周；约 72 美元/月（二手媒体报道，非泰铢计价，未经泰国本地核实） 🔴  <a href="https://yespress.io/oyika" target="_blank" rel="noopener">来源</a> · <a href="https://www.bangkokpost.com/business/motoring/2801993/oyika-to-develop-battery-swapping-cabinet-business" target="_blank" rel="noopener">链接 2</a>（搜索摘要，未打开全文） <span class="dt">未知</span></li><li><b>Power Next（高校背景项目）</b> 1,250 泰铢/月起（仅见于搜索摘要） 🔴  来源（摘自 UNEP 等搜索结果，未打开全文 · 无有效可访问链接） <span class="dt">未知</span></li><li><b>TDRI 行业研究报告</b>  🟢  <a href="https://tdri.or.th/en/2025/12/why-e-bikes-still-wont-move/" target="_blank" rel="noopener">来源</a>（已核验原文） <span class="dt">2025-12-23</span></li><li><b>Gogoro / Swap&amp;Go（以“Gogoro Thailand”名义）</b>  🔴 来源（仅搜索摘要：focustaiwan.tw/business/202604020022，未打开全文） <span class="dt">2026-04</span></li></ul></div>
+<div class="m"><h3>燃油摩托车（对比基准）</h3><ul class="plain"><li><b>曼谷 Honda Click 125 月租（面向游客/外籍人士车行，非骑手专属）</b> 3,500-5,500 泰铢/月（120-185/天）；日租 150-400；周租 1,400-2,400；含保养、年税、交强险；不含油费；未注明押金，须留存护照复印件 🟡  <a href="https://www.byklo.rent/th/blog/bangkok-monthly-motorbike-rental/" target="_blank" rel="noopener">来源</a>（已核验原文） <span class="dt">2026-07-30</span></li><li><b>95 号乙醇汽油挂牌价</b> 41.54 泰铢/升（PTT/Bangchak），E20 为 33.50，E85 为 31.63，纯汽油 51.03，2026年10月30日生效（不含曼谷地方税） 🟡  <a href="https://www.pptvhd36.com/news/Wealth/286083" target="_blank" rel="noopener">来源</a>（已核验原文） <span class="dt">2026-10-30</span></li><li><b>骑手日均油费</b> 此前约 200 泰铢/天，油价上涨 6 泰铢/升后现增至 300-350 泰铢/天（Rider Union Network 协调人接受 Thairath 采访） 🟡  <a href="https://en.thairath.co.th/scoop/theissue/2925298" target="_blank" rel="noopener">来源</a>（已核验原文 · AI 译本） <span class="dt">2026-04-07</span></li><li><b>骑手日均行驶里程</b> 外卖骑手与摩的司机为 150-250 公里/天 → 若无换电须每日充电 2-3 次（TDRI）；Krungsri Auto 数据显示普通城市通勤者为 20-50 公里/天（非骑手群体） 🟡  <a href="https://tdri.or.th/en/2025/12/why-e-bikes-still-wont-move/" target="_blank" rel="noopener">来源</a> · <a href="https://www.thairath.co.th/news/auto/evcar/2911116" target="_blank" rel="noopener">链接 2</a>（链接 1 已核验 · 链接 2 仅搜索摘要） <span class="dt">2025-12-23 ; 2026-01</span></li><li><b>曼谷骑手专属燃油摩托车租金（如 Grab/LINE MAN 月租及押金方案）</b> 暂无可靠公开来源 n/ </li></ul></div>
+<div class="m"><h3>骑手收入水平</h3><ul class="plain"><li>一名武里南骑手表示日均毛收入约 800-1,000 泰铢，未扣除 125-145 泰铢/天的 EV 租金 <a href="https://en.thairath.co.th/news/local/2922931" target="_blank" rel="noopener">来源</a> <span class="dt">2026-03-27</span></li><li>每日须跑超过 30 单才能赚取约 1,000 泰铢；油费从 200 涨至 300-350 泰铢/天（Rider Union Network） <a href="https://en.thairath.co.th/scoop/theissue/2925298" target="_blank" rel="noopener">来源</a> <span class="dt">2026-04-07</span></li><li>3 单拼单配送费仅 45 泰铢（原本应得 60 泰铢）；甲米地区单均约 15 泰铢 <a href="https://en.thairath.co.th/scoop/theissue/2925298" target="_blank" rel="noopener">来源</a> <span class="dt">2026-04-07</span></li><li>[未打开原文 - 源自搜索摘要] 工作 10-12 小时日收入约 500-800 泰铢（Thairath Money 2910428）；清迈配送员日赚 900-1,200 泰铢但被油费吞噬（BenarNews 2025年1月）；月毛收入约 15,000-40,000 泰铢（JELI 经 New Mandala 引用）；2026年3月有骑手反映日收入由约 500 泰铢降至 200 泰铢（Chiang Rai Times 引用 Thai PBS） <a href="https://en.thairath.co.th/money/tech_innovation/digital_transformation/2910428" target="_blank" rel="noopener">来源</a> · <a href="https://www.benarnews.org/english/news/thai/delivery-drivers-logistics-01282025141459.html" target="_blank" rel="noopener">链接 2</a> · <a href="https://newmandala.org/solidarity-in-precarity-food-delivery-riders-in-thailands-gig-economy" target="_blank" rel="noopener">链接 3</a> · <a href="https://www.chiangraitimes.com/finance/thailands-household-debt-is-near-a-record-levels-here-is-how-people-are-trying-to-earn-their-way-out/" target="_blank" rel="noopener">链接 4</a> <span class="dt">2025-2026（未核验）</span></li></ul></div>
+</div></div></details></section>
+
+<section><details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>骑手的核心抱怨与痛点</h2><span class="cv6-n">7 项痛点</span></summary><div class="cv6-b"><ul class="list"><li>出租方或平台停业导致骑手面临收车风险：Robinhood App 于 2024年7月31日关停，H SEM 租车骑手曾收到还车通知（后 H SEM 澄清未单方解约）；PTT 旗下 Swap &amp; Go 亦决议清算（预计 2026年底前完成） <span class='sub'>🟡 </span> <a href="https://www.prachachat.net/hilight-prachachat/news-1605218" target="_blank" rel="noopener">来源</a> · <a href="https://nationthailand.com/business/corporate/40057636" target="_blank" rel="noopener">链接 2</a></li><li>换电站与充电桩数量稀缺（核心城区以外尤为明显），且缺乏统一电池/充电接口标准；骑手日跑 150-250 公里须充换电 2-3 次，严重耽误接单时间 <span class='sub'>🟡 </span> <a href="https://tdri.or.th/en/2025/12/why-e-bikes-still-wont-move/" target="_blank" rel="noopener">来源</a></li><li>押金退还缓慢甚至拖欠：Pantip 论坛曝光 Grab x STROM 租车案例，缴纳 1,500 泰铢押金，还车后等待超 30 个工作日仍未退款，对方以工作人员疏漏推诿，且 Grab 系统在还车后仍继续扣款（原帖未注明年份，评论延续至 11 月 6 日） <span class='sub'>🔴 </span> <a href="https://pantip.com/topic/44076711" target="_blank" rel="noopener">来源</a>（已核验原文）</li><li>长约绑定与提前解约罚金：Grab 规定提前解约须向服务商支付违约金，租金自动从 Grab Driver 钱包扣除且须维持余额，逾期未提车即取消资格；仅 90-365 天长租方可享受低日租 <span class='sub'>🟡 </span> <a href="https://www.prachachat.net/ict/news-1505875" target="_blank" rel="noopener">来源</a></li><li>广告“起价”（105/125 泰铢）仅属最低档，最新公告未明示首付、押金、租期及换电费；申请须填表等待客服 7-14 个工作日联系（2024年公告） <span class='sub'>🟡 </span> <a href="https://www.grab.com/th/en/press/others/grabev2026/" target="_blank" rel="noopener">来源</a> · <a href="https://www.prachachat.net/ict/news-1505875" target="_blank" rel="noopener">链接 2</a></li><li>低里程骑手租车不划算：日租属固定支出，日跑低于约 150 公里的骑手所省油费不足以覆盖租金（团队基于假设自算，非外部来源）；电池衰减及换电芯成本接近整车（TDRI），骑手担忧后期维护成本 <span class='sub'>🟡/</span> <a href="https://tdri.or.th/en/2025/12/why-e-bikes-still-wont-move/" target="_blank" rel="noopener">来源</a>（团队自算数据）</li><li>骑手收入下滑且行业内卷加剧：单价走低、拼单增多，须日跑 &gt;30 单方能赚约 1,000 泰铢；某平台油补门槛甚至高达 9,000 单以上 <span class='sub'>🟡 </span> <a href="https://en.thairath.co.th/scoop/theissue/2925298" target="_blank" rel="noopener">来源</a></li></ul></div></details></section>
+
+<section><h2>我方骑手租赁定价测算</h2>
+<p class="sub">车价与运维成本均为估算 · 假设数据，非公司实际数字，可自由调整试算 · 默认值 45,000 为车队采购入池价，不同于<a href="finance.html">财务预测</a>页的 30,000 到仓成本 · 获取进口商实际报价后请替换测算，所有运算均在本地完成，不上传数据</p>
+<div class="calc">
+<div class="row">
+<label>车队单车采购价（泰铢 · 非到仓成本）<input id="c" type="number" value="45000" min="0" step="1000"></label>
+<label>我方设定日租金（泰铢）<input id="p" type="number" value="120" min="0" step="5"></label>
+<label>每月实际出租天数<input id="d" type="number" value="26" min="1" max="31"></label>
+<label>单车月均维保+保险费<input id="o" type="number" value="600" min="0" step="50"></label>
+<label>竞品月租基准（泰铢） <span class="sub">默认 = Grab 最低方案</span><input id="k" type="number" value="3150" min="0" step="100"></label>
+</div>
+<div class="out" aria-live="polite">
+<div><span class="sub">骑手月度实付</span><b id="o1">–</b></div>
+<div><span class="sub">较竞品每月节省</span><b id="o2">–</b></div>
+<div><span class="sub">我方单车月净收入</span><b id="o3">–</b></div>
+<div><span class="sub">单车回本周期</span><b id="o4">–</b></div>
+</div></div></section>
+
+<section><details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>破局方案（直击上述痛点）</h2><span class="cv6-n">5 项策略</span></summary><div class="cv6-b">
+<ul class="list">
+<li class="b"><b>灵活周租，告别长约锁死</b>停跑即可随时退车，替代动辄数月的捆绑合约</li>
+<li class="b"><b>以租代购，期满拥有车辆</b>部分租金自动计入购车首付，为骑手提供清晰的拥车路径</li>
+<li class="b"><b>依托经销商门店开展车队租赁</b>为门店带来稳定的每周租金分成与高频维保客流，作为招募 B 级车行的核心抓手</li>
+<li class="b"><b>聚焦 2–3 个骑手核心聚集区试点</b>在骑手候单点周边门店投放租赁车与备用电池，试运营 60 天验证模型后再复制扩张</li>
+<li class="a"><b>严禁超规格承诺</b>目前尚未获取 KRAKEN 型号 A/B/C 的实测载重与续航参数 · 必须取得公司真实数据后方可开放配送租赁业务</li>
+</ul></div></details></section>
+
+<section><details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>商业计划尚需补齐的 12 项模块</h2><span class="cv6-n">12 项</span></summary><div class="cv6-b">
+<p class="sub">原计划侧重于 AI 拓店与市场营销系统；面向股东汇报时，必须补齐以下 12 项核心商业与财务模块。</p>
+<div class="gaps"><article class='gp' id='gap01'><div class='num'>01</div><div><h3>单车全链路成本与各级毛利</h3><p>出厂价 → 海运费、进口关税、增值税 → 经销商批发价 → 建议零售价 (MSRP) · 门店单车赚多少、我方赚多少</p><p class='sub'>所需资料：工厂 FOB 报价 · 税则号列 · 单柜海运费</p><span class='st wait'>待进口商提供</span></div></article><article class='gp' id='gap02'><div class='num'>02</div><div><h3>经销商合作条款</h3><p>开业启动包/保证金 · 首批起订量 · 县/区级核心责任区 · 季度销量目标 · 授信账期 · 阶梯返利</p><p class='sub'>所需资料：可先拟定草案，经 5 家 A 级重点车行反馈确认后定稿</p><span class='st ok'>已起草 · 待 A 级车行反馈</span> <a class='go' href='terms.html'>查看条款草案 →</a></div></article><article class='gp' id='gap03'><div class='num'>03</div><div><h3>营运资金与现金周期</h3><p>备货提前期天数 · 单店展车铺货量 · 售出首辆车前的资金占用 · 盈亏平衡销量</p><p class='sub'>所需资料：生产+海运周期 · 工厂付款条件</p><span class='st wait'>待进口商提供</span></div></article><article class='gp' id='gap04'><div class='num'>04</div><div><h3>售后服务与零配件体系</h3><p>每 100 辆车配套配件库存 · 区域维修中心布局 · 门店技师培训 · 质保索赔准备金比例（占营收%）</p><p class='sub'>所需资料：工厂质保条款 · 零配件采购价目表</p><span class='st ok'>可先行搭建框架</span></div></article><article class='gp' id='gap05'><div class='num'>05</div><div><h3>法规合规与准入许可</h3><p>整车与电池泰国工业标准 (TISI/TIS) · 陆路交通厅上牌登记 · 能效标签 · 公司是否有泰国本土组装计划（整车进口不享 EV 3.5 · 须于 2027年12月31日前把握窗口）· 广告合规红线</p><p class='sub'>所需资料：工厂车型认证文件</p><span class='st wait'>待进口商提供</span></div></article><article class='gp' id='gap06'><div class='num'>06</div><div><h3>电池策略：充电还是换电</h3><p>若切入骑手市场，须决策是自建换电点、接入第三方换电网络，还是主打家用充电 · 直接决定租金定价模型</p><p class='sub'>所需资料：电池是否支持快拆换电 · 备用电池规格</p><span class='st wait'>待进口商提供</span></div></article><article class='gp' id='gap07'><div class='num'>07</div><div><h3>骑手消费金融与车队租赁</h3><p>由门店开展日租/周租，或联合融资租赁公司合作 · 坏账风险由谁兜底 · GPS 远程锁车方案</p><p class='sub'>所需资料：金融合作伙伴 · 车辆保险方案</p><span class='st wait'>详见本页上方</span></div></article><article class='gp' id='gap08'><div class='num'>08</div><div><h3>竞争格局与价格定位</h3><p>对标泰国在售电动摩托车品牌的价格与配置，确保门店具备真实出货竞争力</p><p class='sub'>所需资料：我方建议零售价 (MSRP)</p><span class='st ok'>已完成 · 我方定价待进口商确认</span> <a class='go' href='competitors.html'>查看竞争对手表 →</a></div></article><article class='gp' id='gap09'><div class='num'>09</div><div><h3>3 年财务预测</h3><p>按门店数 × 单店销量测算营收 · 营销费 · 团队成本 · 季度损益表 · 3 种情景（乐观/基准/悲观）</p><p class='sub'>所需资料：第 1–3 项数据</p><span class='st ok'>已起草 · 假设数据</span> <a class='go' href='finance.html'>打开 3 年测算器 →</a></div></article><article class='gp' id='gap10'><div class='num'>10</div><div><h3>团队架构与职责分工</h3><p>经销商经理（1 人管辖 15–20 家店）· 技术培训讲师 · 零配件专员 · 完整计划中的 AI 系统运维专员</p><p class='sub'>所需资料：薪酬预算</p><span class='st ok'>已起草</span> <a class='go' href='ask.html#team'>查看团队配置表 →</a></div></article><article class='gp' id='gap11'><div class='num'>11</div><div><h3>风险评估与退出预案</h3><p>人民币汇率 · 政策税负变动 · 中国竞品价格战 · 整批质量瑕疵 · 门店库存积压 — 每项均配预警信号与应对预案</p><p class='sub'>所需资料：—</p><span class='st ok'>已起草</span> <a class='go' href='risk.html'>查看风险登记册 →</a></div></article><article class='gp' id='gap12'><div class='num'>12</div><div><h3>审批申请金额与决策里程碑</h3><p>首期申请金额、具体用途，以及拨付下一期资金前的 90/180 天考核关卡</p><p class='sub'>所需资料：第 1–3、9 项数据</p><span class='st ok'>已起草 · 假设数据</span> <a class='go' href='ask.html'>查看审批申请 →</a></div></article></div></div></details></section>
+
+<section><details class="cv6" data-cv6="sec"><summary class="cv6-s"><h2>尚未查得的数据缺口</h2><span class="cv6-n">10 项</span></summary><div class="cv6-b"><ul class="plain"><li>STROM、H SEM、WATT&#x27;S UP、ETRAN、Wavex、ZHI EV、LYVA、Ezy EV、PEA、Oyika 等品牌的 2026 年电动摩托车租赁/分期最新价目表 — 暂无公开可查资料</li><li>SLEEK EV（125 泰铢/天）与 EM Motor（105 泰铢/天）的押金标准；EM Motor 以租代购的车价、首付及审批条件</li><li>泰国各换电运营商的单次换电收费（泰铢/次）— 暂无公开可核验来源</li><li>LINE MAN、Lalamove、ShopeeFood、foodpanda 当前的电动摩托车租赁/分期计划 — 未发现（foodpanda x Honda 为 2022年新闻且无价格）</li><li>Bolt x SLEEK EV 的日租、押金及合约期限明细</li><li>曼谷面向骑手专属的燃油摩托车月租价目（目前仅查得面向游客/散客的 Click 125 租金 3,500-5,500 泰铢/月）</li><li>系统性的骑手日净收入调研（Fairwork Thailand 2025 PDF 未能完整查阅）及实测日均行驶里程</li><li>Pantip 论坛或 Facebook 公开群组中直接吐槽租金/换电站不足的帖子 — 仅检索到 1 篇押金维权帖</li><li>2026年11月30日当日油价（最新已核验日期为 2026年10月30日）</li><li>Grab“App 一站式全包租”最新价目页（grabdriverth.com 将价格隐藏在分区域子链接内，未逐一展开）</li></ul></div></details></section>
+</main>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};function f(n){return isFinite(n)?Math.round(n).toLocaleString('zh-CN'):'–'}
+function run(){var c=+$('c').value,p=+$('p').value,d=+$('d').value,o=+$('o').value,k=+$('k').value;var pay=p*d,net=pay-o;
+$('o1').textContent=f(pay)+' 泰铢';$('o2').textContent=k>0?(k>pay?f(k-pay)+' 泰铢':'高于竞品'):'–';$('o3').textContent=f(net)+' 泰铢';$('o4').textContent=net>0?(c/net).toFixed(1)+' 个月':'无法回本';}
+['c','p','d','o','k'].forEach(function(i){$(i).addEventListener('input',run)});run();})();
+</script><script id="cv6-js">
+(function(){
+var D='details[data-cv6]';
+function idOf(h){if(!h||h.length<2)return null;try{return decodeURIComponent(h.slice(1))}catch(e){return h.slice(1)}}
+function reveal(t){if(!t)return false;var hit=false,d=t.parentElement;
+ for(;d;d=d.parentElement){if(d.tagName==='DETAILS'&&d.hasAttribute('data-cv6')&&!d.open){d.open=true;hit=true}}
+ var own=null;try{own=t.querySelector(':scope>'+D)}catch(e){}
+ if(own&&!own.open){own.open=true;hit=true}
+ if(t.matches&&t.matches(D)&&!t.open){t.open=true;hit=true}
+ return hit}
+function go(h,scroll){var id=idOf(h);if(!id)return;var t=document.getElementById(id);if(!t)return;
+ if(reveal(t)||scroll){requestAnimationFrame(function(){t.scrollIntoView({block:'start'})})}}
+if(location.hash){var id0=idOf(location.hash),t0=id0&&document.getElementById(id0);
+ if(t0&&reveal(t0)){window.addEventListener('load',function(){var r=t0.getBoundingClientRect();if(r.top<-4||r.top>innerHeight*0.6)t0.scrollIntoView({block:'start',behavior:'instant'})})}}
+window.addEventListener('hashchange',function(){go(location.hash,false)});
+document.addEventListener('click',function(e){
+ var b=e.target.closest&&e.target.closest('[data-cv6-act]');
+ if(b){var o=b.getAttribute('data-cv6-act')==='open';[].forEach.call(document.querySelectorAll(D),function(d){d.open=o});return}
+ var a=e.target.closest&&e.target.closest('a[href*="#"]');if(!a)return;
+ var u;try{u=new URL(a.getAttribute('href'),location.href)}catch(x){return}
+ if(u.origin!==location.origin||u.pathname!==location.pathname||!u.hash)return;
+ var id=idOf(u.hash),t=id&&document.getElementById(id);if(t)reveal(t)},true);
+window.addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll(D),function(d){d.open=true})});
+})();
+</script><!--v8:pjs--><script id="v8-print">(function(){addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll('details:not([open])'),function(d){if(!d.closest('#evnav')){d.setAttribute('open','');d.setAttribute('data-v8p','1')}})});addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details[data-v8p]'),function(d){d.removeAttribute('open');d.removeAttribute('data-v8p')})});function tap(){[].forEach.call(document.querySelectorAll('a,button'),function(a){if(a.closest('#evnav,#frame,.v8bar'))return;var r=a.getBoundingClientRect();if(!r.width||r.height>=30)return;var cs=getComputedStyle(a);if(cs.display==='inline'){a.style.paddingBlock='6px';}else{a.style.minHeight='32px';if(cs.display==='block'||cs.display==='inline-block'){a.style.display=cs.display==='block'?'flex':'inline-flex';a.style.alignItems='center';}}})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',tap);else tap();})();</script><!--/v8:pjs--><!--v8:ix--><script id="v8-ixjs">
+(function(){
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches, D=document;
+function sk(el){return el.closest('#evnav,.v8bar,#frame,script,style,svg,table,#ixsec,noscript')}
+/* ---------- tables ---------- */
+var NUM=/^[−\-+]?\s?[$]?\s?\d[\d,]*(\.\d+)?\s?(%|THB|泰铢|K|M|万|百万|百万泰铢|辆|家|倍)?$/;
+function num(t){t=t.replace(/[\s,$%]|泰铢|百万|万|辆|家|倍|K|M/g,'').replace('−','-');var v=parseFloat(t);return isNaN(v)?null:v}
+var CH={'A':'A','B':'B','C':'C','高':'C','中':'B','低':'A','优':'A','差':'C','通过':'A','观察':'B','未通过':'C'};
+var used={};
+[].forEach.call(D.querySelectorAll('table'),function(t){
+ if(t.closest('#frame,.sl'))return; t.classList.add('ixt');
+ var rows=[].slice.call(t.rows); if(!rows.length)return;
+ if(!t.tHead&&rows[0].querySelector('th'))rows[0].classList.add('ixhead');
+ var head=t.tHead?t.tHead.rows[0]:(rows[0].querySelector('th')?rows[0]:null);
+ var body=rows.filter(function(r){return r!==head&&!(t.tHead&&t.tHead.contains(r))});
+ var ncol=Math.max.apply(null,rows.map(function(r){return r.cells.length}));
+ if(ncol>=4)t.classList.add('ixwide');
+ for(var c=0;c<ncol;c++){
+  var cells=body.map(function(r){return r.cells[c]}).filter(Boolean);
+  var nums=cells.filter(function(td){return NUM.test(td.textContent.trim())});
+  if(cells.length&&nums.length>=Math.max(2,cells.length*0.6)){
+   var vals=nums.map(function(td){return num(td.textContent.trim())});
+   var hasNeg=vals.some(function(v){return v<0}), mx=Math.max.apply(null,vals.map(Math.abs));
+   var h=head&&head.cells[c]?head.cells[c].textContent:'';
+   if(head&&head.cells[c])head.cells[c].classList.add('ixn');
+   nums.forEach(function(td,i){td.classList.add('ixn');var v=vals[i];
+    if(v<0)td.classList.add('ixneg');else if(hasNeg&&/利润|净|现金/.test(h)&&v>0)td.classList.add('ixpos');
+    if(!hasNeg&&mx>0&&nums.length>=3&&!/年|季度|序号|#|排名/.test(h)){td.classList.add('ixbarc');td.style.setProperty('--w',Math.max(4,Math.round(Math.abs(v)/mx*100))+'%')}
+   });
+  } else if(cells.length>=3){
+   var map=cells.map(function(td){var x=td.textContent.trim();return CH[x]?x:null});
+   if(map.filter(Boolean).length>=cells.length*0.6){
+    cells.forEach(function(td,i){var x=map[i];if(!x||td.querySelector('.ixchip'))return;td.innerHTML='<span class="ixchip '+CH[x]+'">'+td.innerHTML+'</span>'});
+    var keys={};map.forEach(function(x){if(x)keys[x]=CH[x]});
+    var leg=D.createElement('div');leg.className='ixleg';leg.setAttribute('aria-hidden','true');
+    leg.innerHTML='颜色 = 等级：'+Object.keys(keys).map(function(k){return '<span class="ixchip '+keys[k]+'">'+k+'</span>'}).join('');
+    var host=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t; if(!host.previousElementSibling||!host.previousElementSibling.classList.contains('ixleg'))host.parentNode.insertBefore(leg,host);
+   }
+  }
+ }
+ body.forEach(function(r){var f=(r.cells[0]&&r.cells[0].textContent||'').trim();if(/^(合计|总计|Total|基准|中等|我方|推荐)/.test(f)||/推荐|★/.test(f))r.classList.add('ixhl')});
+ /* filter chips: first categorical text column with 2–6 values, table ≥8 rows, page has no own filter */
+ if(body.length>=8&&!D.querySelector('main select,main input[type=search],[data-f]')){
+  for(var c2=0;c2<ncol;c2++){var hh=head&&head.cells[c2]?head.cells[c2].textContent.trim():'';
+   if(!/等级|级别|区域|国家|分组|类别|类型|状态|策略|品牌来源/.test(hh))continue;
+   var vs={};body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();if(x&&x.length<=24)vs[x]=(vs[x]||0)+1});
+   var ks=Object.keys(vs);if(ks.length<2||ks.length>6)continue;
+   var bar=D.createElement('div');bar.className='ixflt';bar.setAttribute('role','group');bar.setAttribute('aria-label','按 '+hh+' 筛选');
+   ['全部'].concat(ks).forEach(function(k,i){var b=D.createElement('button');b.type='button';b.textContent=k+(i?' · '+vs[k]:'');b.setAttribute('aria-pressed',i?'false':'true');
+    b.onclick=function(){[].forEach.call(bar.children,function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+     body.forEach(function(r){var x=r.cells[c2]&&r.cells[c2].textContent.trim();r.hidden=!(i===0||x===k)})};bar.appendChild(b)});
+   var hst=t.closest('.tw,.tablewrap,.tbl,.v8scroll')||t;hst.parentNode.insertBefore(bar,hst);break;}
+ }
+});
+/* ---------- counters ---------- */
+var TOK=/\d[\d,]*(\.\d+)?/g, cs=[];
+var SC=D.querySelector('main')?'main *, header *, .hero *':'body *';[].forEach.call(D.querySelectorAll(SC),function(el){
+ if(el.children.length||sk(el)||/^H[1-4]$/.test(el.tagName)||el.closest('h1,h2,h3,h4,a,button,summary'))return; var t=el.textContent.trim(); var kp=el.closest('.stats,.st,.kpi,.kpis,.kp,.stat,.rs-kpi,.score,.rk,.big,.num'); var fs=parseFloat(getComputedStyle(el).fontSize); if(!t||t.length>26||!(kp?/\d/:/\d\d|\d,\d/).test(t))return;
+ if(kp?fs<16:fs<22)return; if(/\d{4}年\d{1,2}月|\d{1,2}月\d{1,2}日/.test(t))return;
+ if(/^(25|20)\d\d$/.test(t)||/[A-Za-z]\d/.test(t)||/^0\d+$/.test(t))return;
+ el.setAttribute('data-ixfinal',el.textContent);cs.push(el)});
+function fmt(s,p){var dec=(s.split('.')[1]||'').length,v=parseFloat(s.replace(/,/g,''))*p;var o=v.toFixed(dec);if(s.indexOf(',')>-1){var a=o.split('.');a[0]=a[0].replace(/\B(?=(\d{3})+(?!\d))/g,',');o=a.join('.')}return o}
+function run(el){var fin=el.getAttribute('data-ixfinal');if(RM){el.textContent=fin;return}var t0=null,dur=1100;
+ function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=p<1?fin.replace(TOK,function(m){return fmt(m,e)}):fin;if(p<1)requestAnimationFrame(f);else el.setAttribute('data-ixdone','1')}
+ requestAnimationFrame(f)}
+/* ---------- charts & bars ---------- */
+var figs=[].slice.call(D.querySelectorAll('.v8c, .v8fig svg')).filter(function(x){return !x.closest('#frame')});
+var bars=[].slice.call(D.querySelectorAll('[class*=bar][style*="width"]')).filter(function(x){return !x.closest('#frame,#evnav,#ixsec')&&/width:\s*\d/.test(x.getAttribute('style'))});
+if(!RM){figs.forEach(function(f){f.classList.add('ixgrow','ixpre');[].forEach.call(f.querySelectorAll('rect'),function(r){var w=+r.getAttribute('width'),h=+r.getAttribute('height');if(Math.max(w,h)>20&&!r.classList.contains('sf'))r.setAttribute('data-o',w>h?'h':'v')})});bars.forEach(function(b){b.classList.add('ixgoW');b.classList.add('ixpreW')})}
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var x=e.target;io.unobserve(x);
+ if(x.hasAttribute('data-ixfinal'))run(x);else if(x.classList.contains('ixpre')){x.classList.remove('ixpre');x.classList.add('ixgo')}else if(x.classList.contains('ixpreW'))x.classList.remove('ixpreW')})},{threshold:.2}):null;
+cs.concat(figs,bars).forEach(function(x){io?io.observe(x):(x.classList&&x.classList.remove('ixpre','ixpreW'))});
+function finish(){cs.forEach(function(el){el.textContent=el.getAttribute('data-ixfinal')});figs.forEach(function(f){f.classList.remove('ixpre')});bars.forEach(function(b){b.classList.remove('ixpreW')})}
+addEventListener('beforeprint',finish); window.ixFinish=finish;
+/* ---------- section nav + progress ---------- */
+var MS=D.querySelectorAll('main').length===1?D.querySelector('main'):D.body;var hs=[].slice.call(MS.querySelectorAll('h2')).filter(function(h){return !sk(h)&&h.textContent.trim()&&(h.offsetParent!==null||h.closest('details'))});
+if(hs.length>=3&&D.documentElement.scrollHeight>innerHeight*1.6){
+ var nav=D.createElement('nav');nav.id='ixsec';nav.setAttribute('aria-label','本页目录');var inn=D.createElement('div');inn.className='ixi';
+ var pr=D.createElement('div');pr.id='ixprog';pr.setAttribute('aria-hidden','true');
+ hs.forEach(function(h,i){if(!h.id)h.id='ixh'+i;h.style.scrollMarginTop='64px';var a=D.createElement('a');a.href='#'+h.id;a.onclick=function(){var d=h.closest('details');if(d&&!d.open)d.open=true};var full=h.textContent.trim().replace(/\s+/g,' ').replace(/^\d+\s*·\s*/,'');a.title=full;var lab=full;if(full.length>34){var cut=full.split(/\s(?:[·(→—–-])\s?|\s\(|:\s/)[0].trim();if(cut.length>=6&&cut.length<=30)lab=cut;else{lab='';try{var sg=new Intl.Segmenter('zh-CN',{granularity:'word'});for(var w of sg.segment(full)){if((lab+w.segment).length>28)break;lab+=w.segment}}catch(e){lab=full.slice(0,28)}lab=lab.replace(/[\s·:(]+$/,'')}}a.textContent=lab;inn.appendChild(a)});
+ nav.appendChild(inn);nav.appendChild(pr);setTimeout(function(){if(inn.offsetHeight>100)inn.classList.add('ixsc')},0);var m=D.querySelector('main');if(m)m.parentNode.insertBefore(nav,m);else{var bb=D.querySelector('.v8bar')||D.getElementById('evnav');bb.parentNode.insertBefore(nav,bb.nextSibling)}
+ var as=[].slice.call(inn.children);
+ function upd(){var y=scrollY+90,cur=0;hs.forEach(function(h,i){var r=(h.offsetParent?h:h.closest('details')).getBoundingClientRect();if(r.top+scrollY<=y)cur=i});as.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  var mxs=D.documentElement.scrollHeight-innerHeight;pr.style.width=(mxs>0?Math.min(100,scrollY/mxs*100):0)+'%'}
+ addEventListener('scroll',upd,{passive:true});upd();
+}
+})();
+</script><!--/v8:ix--></body></html>

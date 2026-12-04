@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shareholder Deck · 12 Core Slides + Appendix</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&amp;family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600&amp;display=swap"><style id="evnav-css">
+#evnav{position:relative;z-index:50;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;max-width:100%}
+#evnav .evi{display:flex;align-items:center;gap:10px;max-width:1180px;margin:0 auto;padding:8px 16px;overflow-x:auto;scrollbar-width:none}
+#evnav .evi::-webkit-scrollbar{display:none}
+#evnav a{flex:none;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.2;padding:8px 12px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+#evnav a:hover{color:#fff;border-color:#2F8CFF}
+#evnav a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}
+#evnav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px}
+#evnav a.evb b{color:#B8F23A}
+#evnav a:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}
+</style>
+<style>
+:root{
+  --dark:#10212C; --dark2:#183242; --light:#F6F4EE; --card:#FFFFFF;
+  --ink:#14232E; --soft:#4A5A66; --softd:#B9CCD4;
+  --teal:#0B7F84; --tealbg:#DDF1EF; --amber:#E8A33D; --ambbg:#FBEBD0;
+  --red:#B4423A; --redbg:#F8E1DE; --line:#DCE2E5;
+}
+section{counter-increment:page;box-sizing:border-box;padding:128px;background:var(--light);color:var(--ink);font-family:'IBM Plex Sans Thai Looped',Tahoma,sans-serif;font-size:32px;line-height:1.45;display:flex;flex-direction:column;gap:40px}
+section h1,section h2,section h3,section p,section table{margin:0}
+.tbl{border-collapse:collapse;width:100%}
+.tbl th,.tbl td{text-align:left;padding:9px 18px;border-bottom:2px solid var(--line)}
+.tbl th{font-weight:600;color:var(--soft);font-size:24px}
+section.dark{background:var(--dark);color:var(--light)}
+section.teal{background:var(--teal);color:var(--light)}
+h1,h2,h3{font-family:'Mitr',Tahoma,sans-serif;font-weight:500;line-height:1.2}
+h1{font-size:120px}
+h2{font-size:64px}
+h3{font-size:36px}
+.eyebrow{font-size:26px;font-weight:600;color:var(--teal)}
+.dark .eyebrow{color:var(--amber)}
+.teal .eyebrow{color:var(--ambbg)}
+.lede{font-size:36px;color:var(--soft)}
+.dark .lede{color:var(--softd)}
+.head{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;gap:28px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px}
+.grid4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:24px}
+.card{background:var(--card);border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 2px 10px rgba(20,35,46,.06)}
+.dark .card{background:var(--dark2);box-shadow:none}
+.teal .card{color:var(--ink)}
+.card p{font-size:28px;color:var(--soft)}
+.dark .card p{color:var(--softd)}
+.card .k{font-size:24px;font-weight:600;color:var(--teal)}
+.dark .card .k{color:var(--amber)}
+.num{font-family:'Mitr',Tahoma,sans-serif;font-size:96px;font-weight:500;line-height:1;color:var(--teal)}
+.dark .num{color:var(--amber)}
+.tagline{font-size:24px;color:var(--soft)}
+.dark .tagline{color:var(--softd)}
+.pill{font-size:26px;font-weight:600;background:var(--tealbg);color:var(--teal);padding:8px 22px;border-radius:999px}
+.pill.amb{background:var(--ambbg);color:#7A4A06}
+.pill.red{background:var(--redbg);color:var(--red)}
+.pills{display:flex;gap:16px;flex-wrap:wrap}
+.source{margin-top:auto;font-size:24px;color:var(--soft)}
+.dark .source{color:var(--softd)}
+.teal .source{color:var(--ambbg)}
+.big{font-family:'Mitr',Tahoma,sans-serif;font-size:72px;font-weight:500;line-height:1.2}
+.card p.num{font-size:80px;line-height:1;color:var(--teal);font-family:'Mitr',Tahoma,sans-serif;font-weight:500}
+.dark .card p.num{color:var(--amber)}
+.card p.big{font-size:56px;color:var(--ink);font-family:'Mitr',Tahoma,sans-serif;font-weight:500}
+.warn{border-top:6px solid var(--red)}
+.ok{border-top:6px solid var(--teal)}
+.amb{border-top-color:var(--amber)}
+.step{background:var(--card);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.step .n{font-size:24px;font-weight:600;color:var(--soft)}
+.step h3{font-size:34px}
+.codes{font-size:26px;font-weight:600;color:var(--teal)}
+.bar{display:flex;flex-direction:column;gap:8px}
+.barline{height:40px;border-radius:10px;background:var(--teal)}
+.barlabel{display:flex;justify-content:space-between;font-size:28px}
+.mix{display:flex;height:84px;border-radius:999px;overflow:hidden}
+.mix div{display:flex;align-items:center;justify-content:center;font-family:'Mitr',Tahoma,sans-serif;font-size:30px;color:#FBFAF6}
+.gate{font-size:26px;background:var(--tealbg);color:var(--ink);border-radius:14px;padding:14px 18px;margin-top:auto}
+.tbl{font-size:28px;color:var(--ink)}
+.cover-mark{position:absolute;right:128px;top:200px;width:560px;height:560px}
+.fade-up{animation:up .6s ease-out both}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.kl{gap:2px;padding:24px 32px}
+.kl p{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:baseline;font-size:26px;line-height:1.5;color:var(--ink)}
+.kl p b{font-family:'Mitr',Tahoma,sans-serif;font-weight:500;color:var(--teal)}
+.kl p i{font-style:normal;font-size:24px;color:var(--soft)}
+
+.sl section{width:1920px;height:1080px;overflow:hidden}
+.sl aside{display:none}
+:root{--vbg:#EEF2F6;--vink:#0B0F14;--vsoft:#4B5866;--vline:#CCD5DE;--vcard:#fff;color-scheme:light}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--vbg:#0E1319;--vink:#EAF0F6;--vsoft:#9FB0C0;--vline:#24303C;--vcard:#151C24;color-scheme:dark}}
+:root[data-theme="dark"]{--vbg:#0E1319;--vink:#EAF0F6;--vsoft:#9FB0C0;--vline:#24303C;--vcard:#151C24;color-scheme:dark}
+html,body{margin:0;background:var(--vbg);color:var(--vink);font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif}
+.vw{max-width:1240px;margin:0 auto;padding:16px}
+.vframe{position:relative;width:100%;overflow:hidden;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.25);background:#000}
+.vframe .sl{position:absolute;left:0;top:0;transform-origin:0 0}
+.vbar{display:flex;align-items:center;gap:10px;margin:14px 0;flex-wrap:wrap}
+.vbar button{font:inherit;font-size:15px;padding:10px 16px;border-radius:999px;border:1px solid var(--vline);background:var(--vcard);color:var(--vink);cursor:pointer;min-height:44px}
+.vbar button:hover{border-color:#2F8CFF}
+.vbar button.pri{background:#2F8CFF;border-color:#2F8CFF;color:#fff}
+.vcnt{font-family:Mitr,sans-serif;font-size:18px;min-width:64px;text-align:center}
+.vdots{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.vdots button{width:12px;height:12px;min-height:0;padding:0;border-radius:50%;background:var(--vline);border:0}
+.vdots button[aria-current=true]{background:#B8F23A;outline:2px solid #2F8CFF}
+.vnote{background:var(--vcard);border:1px solid var(--vline);border-left:4px solid #B8F23A;border-radius:10px;padding:14px 16px;color:var(--vsoft);font-size:15px;line-height:1.7}
+.vhint{color:var(--vsoft);font-size:13px}
+</style><!--ux6--><style id="ux6-css">@media (max-width:640px){a:not([class]),a.go{padding-block:10px}button,summary,select,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]){min-height:40px}a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:40px}.vdots button{position:relative;width:26px;height:40px;min-height:40px;background:none!important;outline:0!important}.vdots button::before{content:"";position:absolute;left:7px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--vline)}.vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}</style><!--/ux6--><!--img6--><style>#cover{position:relative;overflow:hidden}#cover .cv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32;z-index:0;pointer-events:none}#cover>.head,#cover>.pills{position:relative;z-index:1}</style><!--/img6--><!--ux6--><style id="ux6-head">#evnav.ux6nav{position:relative;z-index:1000;background:#0B0F14;border-bottom:2px solid #2F8CFF;font-family:"IBM Plex Sans Thai Looped",system-ui,sans-serif;max-width:100%}#evnav.ux6nav .ux6-in{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;max-width:1180px;margin:0 auto;padding:6px 16px;overflow:visible}#evnav.ux6nav a{flex:none;display:flex;align-items:center;min-height:40px;color:#C9D4DF;text-decoration:none;font-size:14px;line-height:1.25;padding:8px 12px;border-radius:10px;white-space:nowrap;border:1px solid transparent;background:none}#evnav.ux6nav a.evb{font-family:Mitr,sans-serif;font-weight:500;color:#fff;padding-left:0;font-size:15px;gap:6px}#evnav.ux6nav a.evb b{color:#B8F23A}#evnav.ux6nav .ux6-gs{display:flex;flex-wrap:wrap;gap:6px}#evnav.ux6nav details{position:relative}#evnav.ux6nav summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid #24303C;color:#C9D4DF;font-size:14px;line-height:1.25;white-space:nowrap;user-select:none}#evnav.ux6nav summary::-webkit-details-marker{display:none}#evnav.ux6nav summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}#evnav.ux6nav details[open]>summary::after{transform:translateY(2px) rotate(-135deg)}#evnav.ux6nav summary:hover,#evnav.ux6nav details[open]>summary{color:#fff;border-color:#2F8CFF}#evnav.ux6nav .cur>summary{background:#B8F23A;border-color:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav a:focus-visible,#evnav.ux6nav summary:focus-visible{outline:3px solid #B8F23A;outline-offset:2px}#evnav.ux6nav .ux6-p{position:absolute;top:calc(100% + 6px);left:0;min-width:230px;display:grid;gap:2px;padding:6px;background:#141B23;border:1px solid #2F8CFF;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.38);z-index:1001}#evnav.ux6nav .ux6-g:last-child .ux6-p{left:auto;right:0}#evnav.ux6nav .ux6-p a{border-radius:8px;padding:10px 12px}#evnav.ux6nav .ux6-p a:hover{background:#1F2A36;color:#fff}#evnav.ux6nav .ux6-p a[aria-current=page]{background:#B8F23A;color:#0B0F14;font-weight:600}#evnav.ux6nav .ux6-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}@media (max-width:640px){#evnav.ux6nav .ux6-in{padding:6px 12px;gap:4px}#evnav.ux6nav .ux6-gs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:4px;padding-bottom:4px}#evnav.ux6nav details{position:static;min-width:0}#evnav.ux6nav summary{justify-content:center;text-align:center;white-space:normal;border-radius:10px;font-size:12.5px;line-height:1.2;padding:6px 4px;min-height:44px;height:100%}#evnav.ux6nav summary::after{display:none}#evnav.ux6nav .ux6-p,#evnav.ux6nav .ux6-g:last-child .ux6-p{top:auto;left:12px;right:12px;min-width:0;margin-top:6px}}</style><!--/ux6--><!--v8:css--><style id="v8-css">
+.v8c{--c1:#1F6FE0;--c2:#3F7A00;--c3:#C2410C;--c4:#6D28D9;--neg:#B42318;--tx:#0B0F14;--mu:#4B5866;--ln:#D3DBE3;--bgc:#FFFFFF;--soft:#EEF3F8;
+ font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;display:block}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}}
+:root[data-theme="dark"] .v8dark .v8c{--c1:#5AA2FF;--c2:#B8F23A;--c3:#FB923C;--c4:#C4B5FD;--neg:#F97066;--tx:#EAF0F6;--mu:#9FB0C0;--ln:#2C3A47;--bgc:#141B23;--soft:#1B2530}
+.v8c .t{fill:var(--tx)} .v8c .m{fill:var(--mu)} .v8c .g{stroke:var(--ln);stroke-width:1}
+.v8c .b1{fill:var(--c1)} .v8c .b2{fill:var(--c2)} .v8c .b3{fill:var(--c3)} .v8c .b4{fill:var(--c4)} .v8c .bn{fill:var(--neg)}
+.v8c .s1{stroke:var(--c1)} .v8c .s2{stroke:var(--c2)} .v8c .s3{stroke:var(--c3)}
+.v8c .bg{fill:var(--bgc)} .v8c .sf{fill:var(--soft)}
+.v8c text{font-size:13px} .v8c .sm{font-size:12px} .v8c .lg{font-size:16px;font-weight:600} .v8c .xl{font-size:20px;font-weight:600}
+.v8fig{min-width:0;max-width:100%;box-sizing:border-box;margin:20px 0;padding:16px;border:1px solid var(--v8ln,#D3DBE3);border-radius:14px;background:var(--v8bg,#fff);color:var(--v8tx,#0B0F14)}
+.v8dark .v8fig{--v8ln:#D3DBE3;--v8bg:#fff;--v8tx:#0B0F14}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}}
+:root[data-theme="dark"] .v8dark .v8fig{--v8ln:#2C3A47;--v8bg:#141B23;--v8tx:#EAF0F6}
+.v8fig h3{font-family:Mitr,sans-serif;font-weight:500;font-size:18px;line-height:1.35;margin:0 0 4px}
+.v8fig .v8sub{margin:0 0 10px;font-size:14px;opacity:.85}
+.v8fig figcaption{font-size:13px;line-height:1.55;margin-top:8px;opacity:.85}
+.v8fig .v8tag{display:inline-block;font-size:12px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-right:6px}
+.v8scroll{max-width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.v8scroll svg{width:100%;height:auto}
+
+.v8bar{background:#FFF4D6;color:#3D2E00;border-bottom:1px solid #E7C66B;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif;font-size:13px;line-height:1.4}
+.v8bar .v8bi{max-width:1180px;margin:0 auto;padding:2px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px}
+.v8bar b{font-weight:600;color:#7A1F00}
+.v8bar i{font-style:normal;background:#fff;border:1px dashed #C9A24A;border-radius:6px;padding:0 6px}
+.v8bar a{color:#3D2E00;display:inline-flex;align-items:center;min-height:30px;text-decoration:underline}
+.v8priv{max-width:1180px;margin:14px auto 0;padding:12px 16px;border-radius:12px;border:1px solid #E7A23B;background:#FFF8EC;color:#4A2C00;font-size:14px;line-height:1.6}
+.v8priv b{color:#8A3B00}
+.v8ai{position:absolute;right:10px;bottom:10px;line-height:1.3;font-size:12px;background:rgba(6,9,12,.72);color:#fff;border-radius:999px;padding:3px 10px;font-family:'IBM Plex Sans Thai Looped',system-ui,sans-serif}
+figure[data-img6]{position:relative}
+.v8wrap{max-width:1180px;min-width:0;width:100%;box-sizing:border-box;margin:0 auto;padding:0 16px}
+@media screen{p a:not([class]),li a:not([class]),td a:not([class]),dd a:not([class]),span a:not([class]),small a:not([class]),figcaption a,.source a,.src a,label a:not([class]),h3 a:not([class]),h4 a:not([class]),div.note a:not([class]){padding-block:4px}
+ a.tag,a.chip,a.pill{display:inline-flex;align-items:center;min-height:28px}
+ .vdots button{position:relative;width:22px;height:28px;min-height:28px;background:none!important;outline:0!important;border:0!important}
+ .vdots button::before{content:"";position:absolute;left:5px;top:8px;width:12px;height:12px;border-radius:50%;background:#9FB0C0}
+ .vdots button[aria-current=true]::before{background:#B8F23A;outline:2px solid #2F8CFF}}
+@page{size:A4;margin:12mm 12mm 16mm}
+@media print{
+ #evnav,.ux6nav,.vbar,.vdots,.vhint,.vnote,#prev,#next,.v8noprint,.cs-tools,.filters{display:none!important}
+ html,body{background:#fff!important;color:#111!important}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none!important;animation:none!important;transition:none!important}
+ .v8bar{position:fixed;left:0;right:0;bottom:0;background:#fff!important;border:0;border-top:1px solid #999;color:#333;font-size:8.5pt}
+ .v8bar a{min-height:0}
+ body{padding-bottom:8mm}
+ details::details-content{content-visibility:visible!important;display:block!important;height:auto!important}
+ main > section + section,.wrap > section + section,body > section + section,main > .sec + .sec{break-before:page}
+ h1,h2,h3{break-after:avoid}
+ tr,figure,.v8fig,.card,.box,.st,.kp{break-inside:avoid}
+ .v8scroll{overflow:visible!important}.v8scroll svg{min-width:0!important;max-width:100%!important;width:100%!important}
+ table{font-size:9.5pt}
+ .tw,.tablewrap,div.tbl{overflow:visible!important}
+ a{color:inherit!important}
+ img{max-width:100%!important}
+ .v8sum .v8grid{grid-template-columns:1fr!important}
+}
+</style><!--/v8:css--><!--v8:deckcss--><style id="v8-deck">.v8sl{margin-top:18px}.v8sl svg.v8c{width:1700px!important;max-width:none!important;min-width:0!important;height:auto}.v8sl.half svg.v8c{width:1180px!important}.v8sl.fixw svg.v8c{width:var(--w)!important}.v8row{display:flex;gap:48px;align-items:flex-start}.v8row .v8side{flex:1;font-size:30px;line-height:1.5}.v8kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:28px}.v8kpis div{border:2px solid #D3DBE3;border-radius:18px;padding:22px 26px;background:#fff}.v8kpis b{display:block;font-family:Mitr,sans-serif;font-size:56px;font-weight:500;line-height:1.1;color:#0B0F14}.v8kpis span{font-size:26px;color:#4B5866}.v8ans{font-size:40px;line-height:1.45;max-width:1650px;margin:18px 0 0}.v8ans b{color:#1F6FE0}.v8app{font-size:34px;line-height:1.6}@media print{.sl{display:block!important;position:relative!important;transform:none!important;zoom:.52;break-after:page}.vframe{height:auto!important}}@page{size:A4 landscape}</style><!--/v8:deckcss--><!--ux7:start--><link rel="stylesheet" href="../ux7.css" id="ux7-css"><script src="../ux7.js" defer data-page="deck" id="ux7-js"></script><!--ux7:end--><link rel="stylesheet" href="../assets/fg-brand.css"><script src="../assets/lang-switch.js" defer></script></head><body data-ixdeck><!--ux6--><style id="r22-nw">#evnav i.nw{font-style:normal;font-size:10px;font-weight:700;background:#B8F23A;color:#0B0F14;border-radius:999px;padding:1px 6px;margin-left:4px;vertical-align:1px}.r22note{box-sizing:border-box;max-width:100%;background:#FFF4D6;color:#3B2A00;border-bottom:1px solid #E2C877;font:500 13.5px/1.55 "IBM Plex Sans Thai Looped",system-ui,sans-serif;padding:8px 16px}.r22note>div{max-width:1148px;margin:0 auto}.r22note a{color:#0B4FB3;font-weight:600}.r22note b{font-weight:700}</style><nav id="evnav" class="ux6nav" aria-label="Main Menu"><div class="ux6-in"><a class="evb" href="index.html"><b>⚡</b> EV Dealer Network Plan</a><div class="ux6-gs"><details class="ux6-g cur"><summary>Overview<span class="ux6-sr"> (Current section)</span></summary><div class="ux6-p"><a href="index.html">Home</a><a href="proposal.html">Company Proposal <i class="nw">New</i></a><!--v8:navsum--><a href="summary.html">1-Page Summary (Read First)</a><!--/v8:navsum--><!--v8:navceo--><a href="ceo.html">CEO Checklist</a><!--/v8:navceo--><a href="deck.html" aria-current="page">Slides</a><a href="plan.html">Full Plan</a><!--v8:navsrc--><a href="sources.html">All Sources</a><!--/v8:navsrc--></div></details><details class="ux6-g"><summary>Strategy &amp; Market</summary><div class="ux6-p"><a href="survey-ev.html">EV Market Survey · KRAKEN <i class="nw">New</i></a><a href="marketing.html">Funnel + Marketing Plan</a><a href="agency.html">Agency</a><a href="kol.html">KOL 20</a><a href="product.html">Our Models</a><a href="win2027.html">2027 Market Capture Plan</a></div></details><details class="ux6-g"><summary>Dealer Network</summary><div class="ux6-p"><a href="dealers.html">200 Target Dealers</a><a href="terms.html">Dealer Terms</a><a href="competitors.html">Competitors</a><a href="playbook.html">Competitor Playbook</a></div></details><details class="ux6-g"><summary>Business &amp; Finance</summary><div class="ux6-p"><a href="business.html">Rider Rental + Business Plan</a><a href="finance.html">3-Year Financial Forecast</a><a href="risk.html">Risks</a><a href="ask.html">Approval Request</a></div></details></div><!--v8:navreq--><style id="ux6-req-css">#evnav.ux6nav a.ux6-req{box-sizing:border-box;max-width:100%;background:#2F8CFF;color:#fff;font-weight:600;border:2px solid #B8F23A;border-radius:999px;padding:8px 16px;gap:6px;min-height:40px;box-shadow:0 0 0 3px rgba(184,242,58,.30)}#evnav.ux6nav a.ux6-req:hover{background:#1F6FE0;color:#fff}#evnav.ux6nav a.ux6-req[aria-current=page]{background:#B8F23A;color:#0B0F14;border-color:#2F8CFF;box-shadow:0 0 0 3px rgba(47,140,255,.40)}@media (max-width:640px){#evnav.ux6nav a.ux6-req{width:100%;justify-content:center;white-space:normal;text-align:center;min-height:44px;margin:2px 0 4px}}</style><a class="ux6-req" href="data-request.html">Info Needed from Company</a><!--/v8:navreq--></div></nav><script id="ux6-navjs">(function(){var n=document.getElementById("evnav");if(!n)return;var ds=[].slice.call(n.querySelectorAll("details"));function shut(x){ds.forEach(function(d){if(d!==x)d.open=false})}ds.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)shut(d)})});document.addEventListener("click",function(e){if(!n.contains(e.target))shut(null)});document.addEventListener("keydown",function(e){if(e.key!=="Escape")return;ds.forEach(function(d){if(d.open){d.open=false;d.querySelector("summary").focus()}})});n.addEventListener("focusout",function(e){var t=e.relatedTarget;if(t&&!n.contains(t))shut(null)});})();</script><!--/ux6--><!--v8:bar--><!--/v8:bar-->
+<main class="vw">
+<div class="vframe" id="frame"><div class="sl" data-i="0" data-note="Lead with business outcomes: dealer targets, capital ask, and payback. AI is simply the lever letting a lean team support dozens of dealers."><section id="cover" class="dark" data-transition="fade"><img class="cv-bg" data-img6="deck" src="../img/deck.jpg" alt="Shareholder meeting in a conference room with presenter pointing to growth chart and an EV scooter on display" width="1600" height="900">
+<svg class="cover-mark" viewbox="0 0 560 560" width="560" height="560" aria-label="Teal circle with orange lightning bolt representing electric mobility"><circle cx="280" cy="280" r="270" fill="#183242"/><circle cx="280" cy="280" r="200" fill="none" stroke="#0B7F84" stroke-width="14"/><path d="M310 110 L200 300 H272 L240 450 L362 248 H286 Z" fill="#E8A33D"/></svg>
+<div class="head" style="width:1040px;margin-top:120px">
+
+<h1>24-Dealer Network in Year 1</h1>
+<p class="lede">Selling EV motorcycles through existing dealers · Lean team + AI toolkit</p>
+</div>
+<div class="pills"><p class="pill">Asking 3.7M THB (Est.)</p><p class="pill amb">Day 90 / 180 Gates</p><p class="pill">Payback Month 18 (Base Case)</p></div>
+<aside>Lead with business outcomes: dealer targets, capital ask, and payback. AI is simply the lever letting a lean team support dozens of dealers.</aside>
+</section>
+</div><div class="sl" data-i="1" data-note="Lead with the answer: how much we ask, what we deliver, when it pays back — then unpack the rationale slide by slide." hidden><section id="answer"><div class="head"><p class="eyebrow">Answer First</p><h2>Requesting 3,698,200 THB to open 12 dealers in 6 months and 24 dealers in 12 months</h2></div><p class="v8ans">Motorcycle dealers fear Chinese EVs over spare parts, mechanics, and vanishing brands. Therefore we<b>sell through existing dealers</b> using a lean team and AI tools to support them instead of opening company-owned showrooms. Capital is released in tranches at 90 / 180-day gates; if pilot outlets miss targets, we can stop with exposure capped at Tranche 1.</p><div class="v8kpis"><div><b>3.7M</b><span>Tranche 1 Capital (Est.)</span></div><div><b>24 Dealers</b><span>End of Month 12</span></div><div><b>576 units</b><span>Year 1 Sales (Base Case · 1-Qtr Delay = 324)</span></div><div><b>Month 18</b><span>Cumulative Payback (Base Case · Delay/2–3% Rebate: 21–30)</span></div></div><p class="source">All financial figures are estimates/assumptions, not company actuals; pending FOB price, duties, and TIS certification from importer · See formulas on Financial Forecast page.</p><aside>Lead with the answer: how much we ask, what we deliver, when it pays back — then unpack the rationale slide by slide.</aside></section>
+</div><div class="sl" data-i="2" data-note="2025 dipped slightly (FTI series −3.8%), but Jan–Oct 2026 grew 29.8% (24,251 units), already beating full-year 2025 · The market is still small — win on trust, not price." hidden><section id="market">
+<div class="head">
+<p class="eyebrow">Real Market</p>
+<h2>Still small, but 2026 is rebounding and demand clusters in cities</h2>
+</div>
+<div class="grid4">
+<div class="card"><p class="num">24,251</p><p>New registrations Jan–Oct 2026, up 29.8% (FTI) · 2025 = 23,971 (DLT) / 24,163 (FTI, −3.8% from 25,119)</p></div>
+<div class="card"><p class="num">1.3%</p><p>of all new motorcycles nationwide (~1.7M units/year; 2025: &gt;1.73M)</p></div>
+<div class="card"><p class="num">46.5%</p><p>of new registrations are in Bangkok &amp; Vicinity</p></div>
+<div class="card"><p class="num">92→47</p><p>brands entered during 2019–2025; only 47 remain active</p></div>
+</div>
+<p class="lede">Takeaway: Buyers don't lack choices — they lack confidence that a brand will stay.</p>
+<p class="source">Krungsri Research May 2026 · TDRI Dec 2025 · M Report Nov 24, 2026 (FTI data)</p>
+<aside>2025 dipped slightly (FTI series −3.8%), but Jan–Oct 2026 grew 29.8% (24,251 units), already beating full-year 2025 · The market is still small — win on trust, not price.</aside>
+</section>
+</div><div class="sl" data-i="3" data-note="This is why our plan leans heavily on after-sales. Solve the first three fears and dealers will carry our bikes; the fourth is marketing." hidden><section id="fear">
+<div class="head">
+<p class="eyebrow">Dealer &amp; Buyer Fears</p>
+<h2>Every fear has a dedicated system addressing it</h2>
+</div>
+<table class="tbl">
+<tr><th style="width:28%">Fear</th><th style="width:44%">Market Facts</th><th style="width:28%">System Solution</th></tr>
+<tr><td>Long parts waits, brand exit</td><td>Half of brands exited; cases of Chinese parts with no ETA</td><td>C3 Parts Forecast · C2 Claims</td></tr>
+<tr><td>Mechanics can't repair EVs</td><td>Service centers and trained technicians remain scarce</td><td>C1 Mechanic Copilot · B3 Staff Training</td></tr>
+<tr><td>Expensive battery, poor resale</td><td>Battery replacement is 30–50% of bike cost · Used EVs are just 0.1% of used market</td><td>C2 Battery Claim Data · A2 Rival Warranty Benchmark</td></tr>
+<tr><td>Zero brand awareness</td><td>92 brands entered; only 47 remain selling</td><td>E1 Influencers · B1 Lead Routing · B2 Content</td></tr>
+</table>
+<p class="source">Krungsri Research 2026 · TDRI 2025 · Thai PBS 2026</p>
+<aside>This is why our plan leans heavily on after-sales. Solve the first three fears and dealers will carry our bikes; the fourth is marketing.</aside>
+</section>
+</div><div class="sl" data-i="4" data-note="Our models do not have prices yet; once confirmed by the importer, we will plot them on this chart." hidden><section id="quad"><div class="head"><p class="eyebrow">Competitors · Price × Top Speed</p><h2>Competitors cluster at 50,000–70,000 THB</h2></div><div class="v8sl fixw" style="--w:960px"><svg class="v8c " viewbox="0 0 760 440" style="min-width:760px;max-width:1216px" role="img" aria-labelledby="v8t7 v8d7" xmlns="http://www.w3.org/2000/svg"><title id="v8t7">Thailand Competitor Price × Top Speed Map</title><desc id="v8d7">16 models with both price &amp; top speed · Yadea RS20 E 41,900 THB 50 km/h · H SEM Ciao EV 49,700 THB (legacy 2022 price) 60 km/h · Yadea RS20 P 49,900 THB 60 km/h · Yadea GT80 57,900 THB 90 km/h · EM Owen EV 58,640 THB (58,640 = post-EV3.0 subsidy of 19,260 off 77,900 list · Dec 2023 data · non-comparable · EM site Dec 3, 2026: Owen Long Range 87,200, initial site price 97,900, promo status unspecified) 75 km/h · i-motor Thunder EV 59,000 THB 80 km/h · Deco SuperAce EV 62,900 THB (43,640 in another source = post-expired EV3.0 subsidy) 80 km/h · Deco MaxOne EV 65,900 THB 70 km/h · EM Enzo EV 66,740 THB (not listed on EM site as of Dec 3, 2026 · likely post-EV3.0 subsidy price) 90 km/h · Etran MYRA EV 69,500 THB 120 km/h · Yadea GT80-P 69,900 THB 90 km/h · H SEM Wings EV 95,700 THB (legacy 2022 price) 70 km/h · Felo FW03 EV 109,740 THB (Motor Expo 2024 promo price) 90 km/h · Honda UC3 132,600 THB 80 km/h · Felo FW07 EV 149,640 THB (Motor Expo 2024 promo price) 120 km/h · NIU MQi GT EVO 189,900 THB (2022 listing) 100 km/h.</desc><rect class="sf" x="70" y="24" width="137.9" height="200.0" opacity=".9"/><line class="g" x1="207.9" x2="207.9" y1="24" y2="384" stroke-dasharray="5 4"/><line class="g" x1="70" x2="740" y1="224.0" y2="224.0" stroke-dasharray="5 4"/><text class="m sm" x="148.8" y="402" text-anchor="middle">50,000</text><text class="m sm" x="345.9" y="402" text-anchor="middle">100,000</text><text class="m sm" x="542.9" y="402" text-anchor="middle">150,000</text><text class="m sm" x="740.0" y="402" text-anchor="middle">200,000</text><text class="m sm" x="62" y="388.0" text-anchor="end">40</text><text class="m sm" x="62" y="308.0" text-anchor="end">60</text><text class="m sm" x="62" y="228.0" text-anchor="end">80</text><text class="m sm" x="62" y="148.0" text-anchor="end">100</text><text class="m sm" x="62" y="68.0" text-anchor="end">120</text><text class="t sm" x="405.0" y="430" text-anchor="middle">List Price (THB)</text><text class="t sm" transform="translate(16 204.0) rotate(-90)" text-anchor="middle">Top Speed (km/h)</text><text class="t sm" x="78" y="42" font-weight="600">Affordable + Fast</text><text class="m sm" x="732" y="42" text-anchor="end">Premium + Fast</text><text class="m sm" x="78" y="374">Affordable + Slow · City Commuter</text><text class="m sm" x="732" y="374" text-anchor="end">Premium + Slow</text><circle class="b1" cx="116.9" cy="344.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="126.9" y="348.0" text-anchor="start">Yadea RS20 E</text><circle class="b1" cx="147.6" cy="304.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="137.6" y="300.0" text-anchor="end">H SEM Ciao</text><circle class="b1" cx="148.4" cy="304.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="158.4" y="313.0" text-anchor="start">Yadea RS20 P</text><circle class="b1" cx="180.0" cy="184.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="170.0" y="188.0" text-anchor="end">Yadea GT80</text><circle class="b1" cx="182.9" cy="244.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="172.9" y="251.0" text-anchor="end">EM Owen</text><circle class="b1" cx="184.3" cy="224.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="174.3" y="222.0" text-anchor="end">i-motor Thunder</text><circle class="b1" cx="199.7" cy="224.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="209.7" y="222.0" text-anchor="start">DECO SuperAce</text><circle class="b1" cx="211.5" cy="264.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="221.5" y="271.0" text-anchor="start">DECO MaxOne</text><circle class="b1" cx="214.8" cy="184.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="220.8" y="172.0" text-anchor="start">EM Enzo</text><circle class="b1" cx="225.7" cy="64.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="233.7" y="55.0" text-anchor="start">Etran MYRA</text><circle class="b1" cx="227.3" cy="184.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="237.3" y="188.0" text-anchor="start">Yadea GT80-P</text><circle class="b1" cx="328.9" cy="264.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="336.9" y="255.0" text-anchor="start">H SEM Wings</text><circle class="b1" cx="384.3" cy="184.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="392.3" y="175.0" text-anchor="start">Felo FW03</text><circle class="b1" cx="474.4" cy="224.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="482.4" y="215.0" text-anchor="start">Honda UC3</text><circle class="b1" cx="541.5" cy="64.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="549.5" y="55.0" text-anchor="start">Felo FW07</text><circle class="b1" cx="700.2" cy="144.0" r="6" style="stroke:var(--bgc);stroke-width:1.5"/><text class="t sm" x="692.2" y="135.0" text-anchor="end">NIU MQi GT EVO</text></svg></div><p class="source">List prices and top speeds from Competitor page (16 models) · Accessed Nov 30, 2026</p><aside>Our models do not have prices yet; once confirmed by the importer, we will plot them on this chart.</aside></section>
+</div><div class="sl" data-i="5" data-note="Group C is the core because it solves the fears stopping dealers from carrying Chinese bikes. Groups A &amp; B let a lean team manage dozens of outlets." hidden><section id="systems">
+<div class="head">
+<p class="eyebrow">14 Systems Across 6 Groups</p>
+<h2>Each group solves a distinct bottleneck</h2>
+</div>
+<div class="grid3">
+<div class="card ok"><p class="k">A · Dealer Acquisition</p><p>A1 Dealer Discovery &amp; Scoring · A2 Competitor Intel · A3 Outreach Assistant · A4 Prospect Dealer LINE Bot</p></div>
+<div class="card ok"><p class="k">B · Dealer Sales Enablement</p><p>B1 Customer Lead-Routing Bot · B2 Dealer Content Kit · B3 Sales Rep Training</p></div>
+<div class="card ok amb"><p class="k">C · After-Sales</p><p>C1 Mechanic Copilot · C2 Warranty Claim Analytics · C3 Spare-Parts Forecasting</p></div>
+<div class="card ok"><p class="k">D · Network Retention</p><p>D1 Dealer Health &amp; Churn Alerts · D2 Meeting &amp; Store-Visit Assistant</p></div>
+<div class="card ok"><p class="k">E · Influencer</p><p>E1 Creator Vetting, Briefs, Video QA, Sentiment &amp; ROI Tracking</p></div>
+<div class="card ok"><p class="k">F · China Factory</p><p>F1 Translation, Contract Pre-Screening &amp; Battery Document Tracking</p></div>
+</div>
+<p class="source">Full specs, problem statements, workflows, and KPIs for each system are in the master plan document.</p>
+<aside>Group C is the core because it solves the fears stopping dealers from carrying Chinese bikes. Groups A &amp; B let a lean team manage dozens of outlets.</aside>
+</section>
+</div><div class="sl" data-i="6" data-note="Dealers on this list have not signed anything yet; this is our target outreach pipeline." hidden><section id="regions"><div class="head"><p class="eyebrow">Target Dealers</p><h2>200 Target Dealers Across 7 Regions — Starting with Grade A</h2></div><div class="v8sl half"><svg class="v8c " viewbox="0 0 640 292" style="min-width:640px;max-width:1024px" role="img" aria-labelledby="v8t8 v8d8" xmlns="http://www.w3.org/2000/svg"><title id="v8t8">200 Target Dealers by Region &amp; Grade</title><desc id="v8d8">Bangkok &amp; Vicinity 49 (A 0 · B 34 · C 15) · Northeast (Isan) 43 (A 1 · B 32 · C 10) · North 31 (A 1 · B 19 · C 11) · South 30 (A 1 · B 24 · C 5) · Central 18 (A 0 · B 12 · C 6) · East 18 (A 0 · B 15 · C 3) · West 11 (A 0 · B 8 · C 3)</desc><rect class="b1" x="150.0" y="13.0" width="304.6" height="24.0" rx="2"/><text x="302.3" y="30.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">34</text><rect class="b4" x="454.6" y="13.0" width="134.4" height="24.0" rx="2"/><text x="521.8" y="30.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">15</text><text class="t" x="140" y="31.0" text-anchor="end">Bangkok &amp; Vicinity</text><text class="t" x="597.0" y="31.0" font-weight="600">49</text><rect class="b2" x="150.0" y="47.0" width="9.0" height="24.0" rx="2"/><rect class="b1" x="159.0" y="47.0" width="286.7" height="24.0" rx="2"/><text x="302.3" y="64.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">32</text><rect class="b4" x="445.6" y="47.0" width="89.6" height="24.0" rx="2"/><text x="490.4" y="64.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">10</text><text class="t" x="140" y="65.0" text-anchor="end">Northeast (Isan)</text><text class="t" x="543.2" y="65.0" font-weight="600">43</text><rect class="b2" x="150.0" y="81.0" width="9.0" height="24.0" rx="2"/><rect class="b1" x="159.0" y="81.0" width="170.2" height="24.0" rx="2"/><text x="244.1" y="98.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">19</text><rect class="b4" x="329.2" y="81.0" width="98.5" height="24.0" rx="2"/><text x="378.4" y="98.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">11</text><text class="t" x="140" y="99.0" text-anchor="end">North</text><text class="t" x="435.7" y="99.0" font-weight="600">31</text><rect class="b2" x="150.0" y="115.0" width="9.0" height="24.0" rx="2"/><rect class="b1" x="159.0" y="115.0" width="215.0" height="24.0" rx="2"/><text x="266.5" y="132.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">24</text><rect class="b4" x="374.0" y="115.0" width="44.8" height="24.0" rx="2"/><text x="396.4" y="132.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">5</text><text class="t" x="140" y="133.0" text-anchor="end">South</text><text class="t" x="426.8" y="133.0" font-weight="600">30</text><rect class="b1" x="150.0" y="149.0" width="107.5" height="24.0" rx="2"/><text x="203.8" y="166.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">12</text><rect class="b4" x="257.5" y="149.0" width="53.8" height="24.0" rx="2"/><text x="284.4" y="166.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">6</text><text class="t" x="140" y="167.0" text-anchor="end">Medium</text><text class="t" x="319.2" y="167.0" font-weight="600">18</text><rect class="b1" x="150.0" y="183.0" width="134.4" height="24.0" rx="2"/><text x="217.2" y="200.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">15</text><rect class="b4" x="284.4" y="183.0" width="26.9" height="24.0" rx="2"/><text x="297.8" y="200.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">3</text><text class="t" x="140" y="201.0" text-anchor="end">East</text><text class="t" x="319.2" y="201.0" font-weight="600">18</text><rect class="b1" x="150.0" y="217.0" width="71.7" height="24.0" rx="2"/><text x="185.8" y="234.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">8</text><rect class="b4" x="221.7" y="217.0" width="26.9" height="24.0" rx="2"/><text x="235.1" y="234.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">3</text><text class="t" x="140" y="235.0" text-anchor="end">West</text><text class="t" x="256.6" y="235.0" font-weight="600">11</text><rect class="b2" x="150" y="266" width="14" height="12" rx="2"/><text class="t sm" x="170" y="276">Grade A</text><rect class="b1" x="250" y="266" width="14" height="12" rx="2"/><text class="t sm" x="270" y="276">Grade B</text><rect class="b4" x="350" y="266" width="14" height="12" rx="2"/><text class="t sm" x="370" y="276">Grade C</text></svg></div><p class="source">GPX · Yadea · Kawasaki · Yamaha dealer locators scraped Nov 30, 2026 · No dealers contacted yet</p><aside>Dealers on this list have not signed anything yet; this is our target outreach pipeline.</aside></section>
+</div><div class="sl" data-i="7" data-note="Synthesized from 8 fast-growing brand groups (35 cases). Ten recurring plays emerged; the top 6 most relevant to our plan appear on the left. On the right is our 3-phase rollout linked to Marketing, Dealers, Business Plan, and Dealer Terms. Full details and sources are on the Competitor Playbook page." hidden><section id="playbook">
+<div class="head">
+<p class="eyebrow">Competitor Lessons</p>
+<h2>What fast-growing brands repeat — and how we adapt it</h2>
+</div>
+<div class="grid2">
+<div class="card"><p class="k">Recurring Plays Across Brands (6 of 10)</p><p>1. Wide dealer network — but dealers must make money</p><p>2. Factory funds dealer marketing via volume rebates</p><p>3. After-sales and spare parts are the selling point</p><p>4. Lower upfront barrier (financing / battery lease / 0% down)</p><p>5. Anchor volume buyers: delivery riders and fleets</p><p>6. Government policy and fuel prices move volume more than ads</p></div>
+<div class="card"><p class="k">Our Plan</p><p><b>First 90 Days</b> · Foundation — pilot dealers + financing + rider channel</p><p><b>180 Days</b> · Expand — wave-1 dealers + petrol trade-in + roadshows</p><p><b>365 Days</b> · Repeat — profitable dealer model + resale floor</p></div>
+</div>
+<p class="lede">All 10 plays · 35 cases · Fully sourced → <a href="playbook.html" style="color:var(--teal)">Competitor Playbook Page</a></p>
+<aside>Synthesized from 8 fast-growing brand groups (35 cases). Ten recurring plays emerged; the top 6 most relevant to our plan appear on the left. On the right is our 3-phase rollout linked to Marketing, Dealers, Business Plan, and Dealer Terms. Full details and sources are on the Competitor Playbook page.</aside>
+</section>
+</div><!--/pbslide--><div class="sl" data-i="8" data-note="Every phase has a gate: if pilot outlets sell under 4 units/month, pause and fix before scaling." hidden><section id="gantt"><div class="head"><p class="eyebrow">13-Month Plan</p><h2>Sign 6 dealers by Day 90, then scale after the Day-180 gate</h2></div><div class="v8sl"><svg class="v8c " viewbox="0 0 900 282" style="min-width:900px;max-width:1440px" role="img" aria-labelledby="v8t9 v8d9" xmlns="http://www.w3.org/2000/svg"><title id="v8t9">13-Month Plan: Dec 2026 – Dec 2027</title><desc id="v8d9">System Setup Dec 26–Jan · Pilot 1–3 Dealers Feb–Apr · Lead Feeding May–Jul · New Provinces Aug–Sep · Year-End Push Oct–Dec 27 · Gates: Mar Day 90 Gate · Motor Show · Jun Day 180 Gate · TFBO · Dec 27 Motor Expo · Year-End Review</desc><text class="m sm" x="236.2" y="26" text-anchor="middle">Dec '26</text><text class="m sm" x="288.7" y="26" text-anchor="middle">Jan</text><text class="m sm" x="341.2" y="26" text-anchor="middle">Feb</text><text class="m sm" x="393.6" y="26" text-anchor="middle">Mar</text><text class="m sm" x="446.1" y="26" text-anchor="middle">Apr</text><text class="m sm" x="498.5" y="26" text-anchor="middle">May</text><text class="m sm" x="551.0" y="26" text-anchor="middle">Jun</text><text class="m sm" x="603.5" y="26" text-anchor="middle">Jul</text><text class="m sm" x="655.9" y="26" text-anchor="middle">Aug</text><text class="m sm" x="708.4" y="26" text-anchor="middle">Sep</text><text class="m sm" x="760.8" y="26" text-anchor="middle">Oct</text><text class="m sm" x="813.3" y="26" text-anchor="middle">Nov</text><text class="m sm" x="865.8" y="26" text-anchor="middle">Dec '27</text><line class="g" x1="210.0" x2="210.0" y1="36" y2="232"/><line class="g" x1="262.5" x2="262.5" y1="36" y2="232"/><line class="g" x1="314.9" x2="314.9" y1="36" y2="232"/><line class="g" x1="367.4" x2="367.4" y1="36" y2="232"/><line class="g" x1="419.8" x2="419.8" y1="36" y2="232"/><line class="g" x1="472.3" x2="472.3" y1="36" y2="232"/><line class="g" x1="524.8" x2="524.8" y1="36" y2="232"/><line class="g" x1="577.2" x2="577.2" y1="36" y2="232"/><line class="g" x1="629.7" x2="629.7" y1="36" y2="232"/><line class="g" x1="682.2" x2="682.2" y1="36" y2="232"/><line class="g" x1="734.6" x2="734.6" y1="36" y2="232"/><line class="g" x1="787.1" x2="787.1" y1="36" y2="232"/><line class="g" x1="839.5" x2="839.5" y1="36" y2="232"/><line class="g" x1="892.0" x2="892.0" y1="36" y2="232"/><text class="t" x="200" y="61.0" text-anchor="end" font-weight="600">Plan Phase</text><rect class="b4" x="212.0" y="43" width="100.9" height="26" rx="5"/><text x="262.5" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">System Setup</text><rect class="b1" x="316.9" y="43" width="153.4" height="26" rx="5"/><text x="393.6" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">Pilot 1–3 Dealers</text><rect class="b2" x="474.3" y="43" width="153.4" height="26" rx="5"/><text x="551.0" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">Feed Buyer Leads</text><rect class="b3" x="631.7" y="43" width="100.9" height="26" rx="5"/><text x="682.2" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">Expand New Provinces</text><rect class="b1" x="736.6" y="43" width="153.4" height="26" rx="5"/><text x="813.3" y="61.0" text-anchor="middle" class="sm" style="fill:var(--bgc);font-weight:600">Year-End Sales Push</text><text class="t sm" x="200" y="92.0" text-anchor="end">Dealer DB + Outreach</text><rect class="sf" x="212.0" y="80" width="520.6" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="124.0" text-anchor="end">LINE OA Lead Routing</text><rect class="sf" x="212.0" y="112" width="678.0" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="156.0" text-anchor="end">Rider KOLs (Wave 1 · Wave 2)</text><rect class="sf" x="264.5" y="144" width="415.7" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="188.0" text-anchor="end">TIS Battery Certificates</text><rect class="sf" x="264.5" y="176" width="258.3" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><text class="t sm" x="200" y="220.0" text-anchor="end">After-Sales: Techs + Claims</text><rect class="sf" x="579.2" y="208" width="310.8" height="16" rx="4" style="stroke:var(--c1);stroke-width:1.2"/><path class="b3" d="M393.6 235 l7 7 l-7 7 l-7 -7z"/><text class="t sm" x="393.6" y="266" text-anchor="middle">Day-90 Gate · Motor Show</text><path class="b3" d="M551.0 235 l7 7 l-7 7 l-7 -7z"/><text class="t sm" x="551.0" y="266" text-anchor="middle">Day-180 Gate · TFBO</text><path class="b3" d="M865.8 235 l7 7 l-7 7 l-7 -7z"/><text class="t sm" x="855.8" y="266" text-anchor="end">Motor Expo · Year Review</text></svg></div><p class="source">Monthly breakdown on Funnel + Marketing Plan page</p><aside>Every phase has a gate: if pilot outlets sell under 4 units/month, pause and fix before scaling.</aside></section>
+</div><div class="sl" data-i="9" data-note="Landed warehouse cost is the #1 profit lever: every 1,000 THB cost increase wipes out nearly half of unit profit." hidden><section id="unit"><div class="head"><p class="eyebrow">Unit Economics · Estimated Assumptions</p><h2>Each bike sold yields ~2,293 THB operating profit</h2></div><div class="v8sl fixw" style="--w:1250px"><svg class="v8c " viewbox="0 0 760 330" style="min-width:760px;max-width:1216px" role="img" aria-labelledby="v8t10 v8d10" xmlns="http://www.w3.org/2000/svg"><title id="v8t10">Profit per Unit (Estimate · Base Case Assumptions)</title><desc id="v8d10">Retail ex-VAT 40,710 (incl. VAT 43,560) · Dealer margin -5,310 · Our wholesale price 35,400 · Landed cost -30,000 · Gross profit 5,400 · Warranty reserve -708 · Fixed opex/unit -2,399 · Operating profit/unit 2,293</desc><rect class="b1" x="21.0" y="45.4" width="67.0" height="228.6" rx="2"/><line class="g" x1="88.0" x2="114.0" y1="45.4" y2="45.4" stroke-dasharray="3 3"/><text class="t" x="54.5" y="38.4" text-anchor="middle" font-weight="600">40,710</text><text class="m sm" x="54.5" y="294" text-anchor="middle">Retail Price</text><text class="m sm" x="54.5" y="309" text-anchor="middle">ex-VAT</text><rect class="bn" x="114.0" y="45.4" width="67.0" height="29.8" rx="2"/><line class="g" x1="181.0" x2="207.0" y1="75.2" y2="75.2" stroke-dasharray="3 3"/><text class="t" x="147.5" y="38.4" text-anchor="middle" font-weight="600">−5,310</text><text class="m sm" x="147.5" y="294" text-anchor="middle">Dealer Margin</text><rect class="b1" x="207.0" y="75.2" width="67.0" height="198.8" rx="2"/><line class="g" x1="274.0" x2="300.0" y1="75.2" y2="75.2" stroke-dasharray="3 3"/><text class="t" x="240.5" y="68.2" text-anchor="middle" font-weight="600">35,400</text><text class="m sm" x="240.5" y="294" text-anchor="middle">Wholesale Price</text><rect class="bn" x="300.0" y="75.2" width="67.0" height="168.4" rx="2"/><line class="g" x1="367.0" x2="393.0" y1="243.7" y2="243.7" stroke-dasharray="3 3"/><text class="t" x="333.5" y="68.2" text-anchor="middle" font-weight="600">−30,000</text><text class="m sm" x="333.5" y="294" text-anchor="middle">Landed Cost</text><rect class="b1" x="393.0" y="243.7" width="67.0" height="30.3" rx="2"/><line class="g" x1="460.0" x2="486.0" y1="243.7" y2="243.7" stroke-dasharray="3 3"/><text class="t" x="426.5" y="236.7" text-anchor="middle" font-weight="600">5,400</text><text class="m sm" x="426.5" y="294" text-anchor="middle">Gross Profit</text><rect class="bn" x="486.0" y="243.7" width="67.0" height="4.0" rx="2"/><line class="g" x1="553.0" x2="579.0" y1="247.7" y2="247.7" stroke-dasharray="3 3"/><text class="t" x="519.5" y="236.7" text-anchor="middle" font-weight="600">−708</text><text class="m sm" x="519.5" y="294" text-anchor="middle">Warranty Reserve</text><rect class="bn" x="579.0" y="247.7" width="67.0" height="13.5" rx="2"/><line class="g" x1="646.0" x2="672.0" y1="261.1" y2="261.1" stroke-dasharray="3 3"/><text class="t" x="612.5" y="240.7" text-anchor="middle" font-weight="600">−2,399</text><text class="m sm" x="612.5" y="294" text-anchor="middle">Fixed Opex</text><text class="m sm" x="612.5" y="309" text-anchor="middle">per unit</text><rect class="b2" x="672.0" y="261.1" width="67.0" height="12.9" rx="2"/><text class="t" x="705.5" y="254.1" text-anchor="middle" font-weight="600">2,293</text><text class="m sm" x="705.5" y="294" text-anchor="middle">Operating Profit</text><text class="m sm" x="705.5" y="309" text-anchor="middle">per unit</text></svg></div><p class="source">Estimate · Assumptions, not company actuals · Base case from Financial Forecast page · Excludes 1–3% dealer volume rebate · Actual landed cost pending importer</p><aside>Landed warehouse cost is the #1 profit lever: every 1,000 THB cost increase wipes out nearly half of unit profit.</aside></section>
+</div><div class="sl" data-i="10" data-note="Max cumulative loss: 1,498,352 THB (Base Case) · 4,118,600 THB (Bear Case)" hidden><section id="pnl3"><div class="head"><p class="eyebrow">3-Year Forecast · Assumptions, Not Company Actuals</p><h2>Base Case profitable from Year 2 · Bear Case breaks even in Year 3</h2></div><div class="v8sl fixw" style="--w:1060px"><svg class="v8c " viewbox="0 0 640 320" style="min-width:640px;max-width:1024px" role="img" aria-labelledby="v8t11 v8d11" xmlns="http://www.w3.org/2000/svg"><title id="v8t11">Annual Operating Profit Across 3 Scenarios (Estimate · Assumptions, not official company figures)</title><desc id="v8d11">High Case: Y1 0.6M THB / Y2 9.7M THB / Y3 16.4M THB · Base Case: Y1 -1.3M THB / Y2 4.1M THB / Y3 9.0M THB · Low Case: Y1 -3.0M THB / Y2 -1.1M THB / Y3 0.3M THB</desc><line class="g" x1="64" x2="634" y1="276.7" y2="276.7"/><text class="m sm" x="56" y="280.7" text-anchor="end">-5.0M</text><line class="g" x1="64" x2="634" y1="224.0" y2="224.0"/><text class="m sm" x="56" y="228.0" text-anchor="end">0.0M</text><line class="g" x1="64" x2="634" y1="171.2" y2="171.2"/><text class="m sm" x="56" y="175.2" text-anchor="end">5.0M</text><line class="g" x1="64" x2="634" y1="118.4" y2="118.4"/><text class="m sm" x="56" y="122.4" text-anchor="end">10.0M</text><line class="g" x1="64" x2="634" y1="65.7" y2="65.7"/><text class="m sm" x="56" y="69.7" text-anchor="end">15.0M</text><line x1="64" x2="634" y1="224.0" y2="224.0" style="stroke:var(--tx);stroke-width:1.2"/><rect class="b2" x="82.9" y="217.4" width="45.3" height="6.6" rx="2"/><text class="t sm" x="105.5" y="211.4" text-anchor="middle">0.6</text><rect class="bn" x="131.8" y="224.0" width="45.3" height="13.2" rx="2"/><text class="t sm" x="154.4" y="252.2" text-anchor="middle">-1.3</text><rect class="bn" x="180.7" y="224.0" width="45.3" height="31.3" rx="2"/><text class="t sm" x="203.3" y="270.3" text-anchor="middle">-3.0</text><text class="t" x="158.3" y="286" text-anchor="middle">Year 1</text><rect class="b2" x="271.5" y="122.1" width="45.3" height="101.9" rx="2"/><text class="t sm" x="294.2" y="116.1" text-anchor="middle">9.7</text><rect class="b1" x="320.4" y="180.4" width="45.3" height="43.6" rx="2"/><text class="t sm" x="343.1" y="174.4" text-anchor="middle">4.1</text><rect class="bn" x="369.3" y="224.0" width="45.3" height="12.0" rx="2"/><text class="t sm" x="392.0" y="250.9" text-anchor="middle">-1.1</text><text class="t" x="347.0" y="286" text-anchor="middle">Year 2</text><rect class="b2" x="460.2" y="50.8" width="45.3" height="173.2" rx="2"/><text class="t sm" x="482.8" y="44.8" text-anchor="middle">16.4</text><rect class="b1" x="509.1" y="128.9" width="45.3" height="95.1" rx="2"/><text class="t sm" x="531.7" y="122.9" text-anchor="middle">9.0</text><rect class="b3" x="558.0" y="220.7" width="45.3" height="3.2" rx="2"/><text class="t sm" x="580.6" y="214.7" text-anchor="middle">0.3</text><text class="t" x="535.7" y="286" text-anchor="middle">Year 3</text><rect class="b2" x="64" y="302" width="14" height="12" rx="2"/><text class="t sm" x="84" y="312">Bull Case</text><rect class="b1" x="174" y="302" width="14" height="12" rx="2"/><text class="t sm" x="194" y="312">Base Case</text><rect class="b3" x="284" y="302" width="14" height="12" rx="2"/><text class="t sm" x="304" y="312">Bear Case</text><rect class="bn" x="394" y="302" width="14" height="12" rx="2"/><text class="t sm" x="414" y="312">Loss</text></svg></div><p class="source">Sensitivity (Est.): 1-quarter launch delay → 324 Year-1 units · Month-24 payback · 2.34M max loss · With 2% dealer rebate → Month-21 payback</p><aside>Max cumulative loss: 1,498,352 THB (Base Case) · 4,118,600 THB (Bear Case)</aside></section>
+</div><div class="sl" data-i="11" data-note="Single resolution: approve Tranche 1 with stage gates. Importer must deliver actual landed costs within 30 days or no stock is ordered." hidden><section id="decide" class="dark"><div class="head"><p class="eyebrow">Decisions Needed Today</p><h2>Approve Tranche 1: 3,698,200 THB Released at 90 / 180-Day Gates</h2></div><div class="grid3"><div class="card ok"><p class="k">Approval Request</p><h3>3,698,200 THB</h3><p>Inventory &amp; demo bikes for 12 dealers · 6-mo marketing · 6-mo team · Setup costs · 10% reserve</p></div><div class="card amb"><p class="k">Terms</p><h3>Day 90 / 180 Gates</h3><p>Day 90: 6 dealers signed, first lot ordered (bikes arrive by Day 120) · Day 180: 12 dealers live, averaging near 4 units/mo. Miss gate = hold Tranche 2 (1,779,000 THB).</p></div><div class="card warn"><p class="k">Top 3 Risks</p><h3>All three scored 16/25</h3><p>Excise tax: 1% vs. 10% unconfirmed · Chinese rivals slashing prices or offering 0% financing · KRAKEN payload/range specs unconfirmed — awaiting company data</p></div></div><p class="source">Details on Approval Request &amp; Risk Register pages · Figures are estimates/assumptions, not company actuals</p><aside>Single resolution: approve Tranche 1 with stage gates. Importer must deliver actual landed costs within 30 days or no stock is ordered.</aside></section>
+</div><div class="sl" data-i="12" data-note="Appendix follows — open when questions arise on technical details." hidden><section id="appendix" class="dark"><div class="head"><p class="eyebrow">Appendix</p><h2>Supporting Details</h2></div><p class="v8app">Appendix retains original slides explaining AI systems and tool costs: Exec Summary · EV 3.5 · System Groups · AI Cases · Channels · KOLs · 6-Mo Roadmap · Tool Budget · Rules · Original Pilot Ask · Sources</p><aside>Appendix follows — open when questions arise on technical details.</aside></section>
+</div><div class="sl" data-i="13" data-note="Three takeaways: the market is small and dealers fear Chinese bikes; we use AI to eliminate those fears; monthly tool costs of a few thousand baht are already inside the 3,698,200 THB Tranche 1 ask — not a separate request." hidden><section id="summary">
+<div class="head">
+<p class="eyebrow">Appendix · 1-Page Summary</p>
+<h2>A lean team can build a dealer network by using AI to remove dealer fears</h2>
+</div>
+<div class="grid3">
+<div class="card warn"><p class="k">Complication</p><h3>Small market; dealers hesitate on Chinese EVs</h3><p>2025 dipped slightly, 2026 is growing; half of brands exited; dealers fear parts delays, untrained techs, and brand exits.</p></div>
+<div class="card ok"><p class="k">Solution</p><h3>14 AI Systems Across the Dealer Lifecycle</h3><p>Find dealers, onboard them, route buyer leads, support after-sales, and flag churn risk early.</p></div>
+<div class="card ok amb"><p class="k">The Ask</p><h3>3-Month Pilot</h3><p>Sign 6 dealers (1–3 live selling) · Lean tool stack 2,500–4,000 THB/mo + 1 system admin already included in 3,698,200 THB Tranche 1 (Full stack 8,000–12,000/mo is post-approval opex, not a separate ask).</p></div>
+</div>
+<p class="source">Tool pricing from official pages checked Nov 30, 2026 · Excludes ad spend and influencer fees</p>
+<aside>Three takeaways: the market is small and dealers fear Chinese bikes; we use AI to eliminate those fears; monthly tool costs of a few thousand baht are already inside the 3,698,200 THB Tranche 1 ask — not a separate request.</aside>
+</section>
+</div><div class="sl" data-i="14" data-note="This slide is our #1 risk: locally made rivals get a 10,000 THB subsidy, so we must win on service, not price. New subsidy (Nov news called MTC EV++) Dec 1–2, 2026 news: up to 17,000 THB/unit · budget ~6,000–7,000M THB · 200,000–400,000 units · locally made under EV 3.0/3.5 only · pending Cabinet · &lt;a href=" https: www.thansettakij.com economy 675181" target="_blank" rel="noopener">Thansettakij</a> (Dec 3) Reportedly approved by Loan Screening Committee · PM launch Dec 4 · Finance Ministry to Cabinet Dec 8 · if passed, starts Jan 1, 2027 · check morning of Dec 5 · If the company wants eligibility, it must evaluate local assembly or a partner" hidden&gt;<section id="ev35" class="teal">
+<div class="head" style="width:1500px">
+<p class="eyebrow">Appendix · Pricing Prerequisite</p>
+<p class="big">EV 3.5 Subsidies Apply Only to Locally Made Motorcycles</p>
+</div>
+<div class="grid3">
+<div class="card"><p class="k">Entitlement</p><h3>10,000 THB per unit</h3><p>Plus 1% excise tax; retail ≤150,000 THB; battery ≥3 kWh</p></div>
+<div class="card"><p class="k">CBU Imported Bikes</p><h3>Not Eligible</h3><p>Locally manufactured only · No import-and-offset quota (offset applies to cars only) · Must be sold by Dec 31, 2027</p></div>
+<div class="card"><p class="k">Our Action</p><h3>Price Without Subsidies</h3><p>KRAKEN CBU imports do not qualify for EV 3.5 · Never advertise government subsidies</p></div>
+</div>
+<p class="source">Excise Dept. Notification Dec 28, 2023 · Excise Dept. News 3/2024 · Sell by Dec 31, 2027, register by Jan 31, 2028 (EV Board Jul 30, 2025) · Krungsri Research 2026</p>
+<aside>This slide is our #1 risk: locally made rivals get a 10,000 THB subsidy, so we must win on service, not price. New subsidy (Nov news called MTC EV++) Dec 1–2, 2026 news: up to 17,000 THB/unit · budget ~6,000–7,000M THB · 200,000–400,000 units · locally made under EV 3.0/3.5 only · pending Cabinet · <a href="https://www.thansettakij.com/economy/675181" target="_blank" rel="noopener">Thansettakij</a> (Dec 3) reports screening committee approved · PM to announce Dec 4 · Finance Ministry to submit to Cabinet Dec 8 · If approved, effective Jan 1, 2027 · Re-check morning of Dec 5 (<a href="https://www.thansettakij.com/economy/675016" target="_blank" rel="noopener">Thansettakij Dec 1, 2026</a> · <a href="https://www.dailynews.co.th/news/6406511/" target="_blank" rel="noopener">Daily News Dec 2, 2026</a>) · If the company wants eligibility, it must evaluate local assembly or a partner</aside>
+</section>
+</div><div class="sl" data-i="15" data-note="Six stages of a dealer&#x27;s lifecycle from discovery to retention. All systems share a 4-layer foundation. Without the data layer, AI only drafts text — so Month 1 starts with a central master sheet." hidden><section id="funnel">
+<div class="head">
+<p class="eyebrow">Appendix · Solution</p>
+<h2>AI Embedded Across Every Dealer Stage</h2>
+</div>
+<div class="row">
+<div class="step"><p class="n">01</p><h3>Prospect</h3><p class="codes">A1 A2</p></div>
+<div class="step"><p class="n">02</p><h3>Recruit Dealers</h3><p class="codes">A3 A4 E1</p></div>
+<div class="step"><p class="n">03</p><h3>Sign</h3><p class="codes">A4 F1</p></div>
+<div class="step"><p class="n">04</p><h3>Sell-Through</h3><p class="codes">B1 B2 B3</p></div>
+<div class="step"><p class="n">05</p><h3>After-Sales</h3><p class="codes">C1 C2 C3</p></div>
+<div class="step"><p class="n">06</p><h3>Retain Dealers</h3><p class="codes">D1 D2</p></div>
+</div>
+<div class="grid4">
+<div class="card"><p class="k">Layer 1 · Data</p><p>Google Sheets first, then migrate to CRM</p></div>
+<div class="card"><p class="k">Layer 2 · Intelligence</p><p>ChatGPT · Claude · Gemini</p></div>
+<div class="card"><p class="k">Layer 3 · Automation</p><p>Make · n8n · Zapier</p></div>
+<div class="card"><p class="k">Layer 4 · Frontline</p><p>LINE OA · Messenger · Forms</p></div>
+</div>
+<aside>Six stages of a dealer's lifecycle from discovery to retention. All systems share a 4-layer foundation. Without the data layer, AI only drafts text — so Month 1 starts with a central master sheet.</aside>
+</section>
+</div><div class="sl" data-i="16" data-note="Full disclosure: only the 51% figure is independently audited; the rest are vendor-reported. No verified 2-wheeler or Thai dealer AI case exists yet — which is why we pilot first and measure ourselves." hidden><section id="proof" class="dark">
+<div class="head">
+<p class="eyebrow">Appendix · Proof Points</p>
+<h2>Auto Brands Already Running Similar AI</h2>
+</div>
+<div class="grid4">
+<div class="card"><p class="num">51%</p><p>US dealers responding fully to leads within 15 mins — double 5 years ago (3,290-dealer mystery shop)</p><p class="k">Independent Study</p></div>
+<div class="card"><p class="num">30→15</p><p>mins: Mahindra lead response time after deploying AI lead scoring</p><p class="k">Vendor-Reported</p></div>
+<div class="card"><p class="num">−50%</p><p>repeat repairs after an OEM adopted AI claim analytics; warranty costs fell 5%</p><p class="k">IBM Report</p></div>
+<div class="card"><p class="num">+33%</p><p>lead-to-sale conversion at Hero MotoCorp (2-wheeler) using a WhatsApp showroom bot</p><p class="k">Vendor-Claimed, Unverified</p></div>
+</div>
+<p class="lede">Lesson: the same study showed scores drop 9 points at AI-to-human handoff — so handoffs need real staff and timed SLAs.</p>
+<p class="source">Auto Remarketing (Pied Piper) Feb 2026 · Salesforce · IBM IBV · Yellow.ai</p>
+<aside>Full disclosure: only the 51% figure is independently audited; the rest are vendor-reported. No verified 2-wheeler or Thai dealer AI case exists yet — which is why we pilot first and measure ourselves.</aside>
+</section>
+</div><div class="sl" data-i="17" data-note="The 45/35/20 split is a starting point to test live. Behavior stats come from car buyers, not motorcycles. Influencer rates are 2024 figures and may be higher now. Draft Thai regulations will require ad disclosure — we should adopt this from day one." hidden><section id="channels">
+<div class="head">
+<p class="eyebrow">Appendix · Awareness Channels</p>
+<h2>FB &amp; TikTok Build Awareness; YouTube Closes Trust</h2>
+</div>
+<div class="grid2">
+<div class="card">
+<p class="k">Ad-Reachable Audience in Thailand (Millions)</p>
+<div class="bar"><div class="barlabel"><span>Facebook</span><b>51.5</b></div><div class="barline" style="width:100%"></div></div>
+<div class="bar"><div class="barlabel"><span>YouTube</span><b>47.2</b></div><div class="barline" style="width:92%"></div></div>
+<div class="bar"><div class="barlabel"><span>Instagram</span><b>20.6</b></div><div class="barline" style="width:40%"></div></div>
+<p>TikTok 56.6M (age 18+ · +3.0M or +5.6% vs. end-2024 per DataReportal)</p>
+</div>
+<div class="card">
+<p class="k">Recommended Media Mix</p>
+<div class="mix"><div style="flex:45;background:#2F5FA8">FB+IG 45%</div><div style="flex:35;background:#14232E">TikTok 35%</div><div style="flex:20;background:#B4423A">YT 20%</div></div>
+<p>35.4% of vehicle buyers use short videos to shortlist; 28% watch long reviews to compare specs</p>
+<p>Influencer rates per post: micro 5,000–10,000 THB; mid-tier 10,000–30,000 THB</p>
+</div>
+</div>
+<p class="source">DataReportal Digital 2026 · KA the Poll Apr 2026 (car buyers) · Tellscore via Nation Thailand 2024</p>
+<aside>The 45/35/20 split is a starting point to test live. Behavior stats come from car buyers, not motorcycles. Influencer rates are 2024 figures and may be higher now. Draft Thai regulations will require ad disclosure — we should adopt this from day one.</aside>
+</section>
+</div><div class="sl" data-i="18" data-note="Ranked by median views per video, audience fit, and brand history. Food-delivery riders top the list because they ride all day and track real fuel costs, making savings claims credible. Flagged channels — e.g., aeksukanan recently worked for DECO, pear_tawinun with Honda, tualek_maxim with Yamaha, motostorythailand with Yadea — require exclusivity checks first. myev.168 may be a retailer. No independent Thai EV-motorcycle reviewer exceeds 50K followers yet — a gap we can nurture ourselves." hidden><section id="kol">
+<div class="head">
+<p class="eyebrow">Appendix · Top 20 TikTok KOLs</p>
+<h2>Start with daily delivery riders, then add auto media and mechanics</h2>
+</div>
+<div class="grid2">
+<div class="card kl">
+<p><b>1</b><span>@mrider1</span><i>1.1M · Rider</i></p>
+<p><b>2</b><span>@motorival.official</span><i>167K · Moto Media</i></p>
+<p><b>3</b><span>@evgirls.th</span><i>302K · EV Reviewer</i></p>
+<p><b>4</b><span>@myev.168 ⚠</span><i>27K · EV Motorcycles</i></p>
+<p><b>5</b><span>@namsoup_rider</span><i>203K · Rider</i></p>
+<p><b>6</b><span>@omggggg220 ⚠</span><i>738K · Rider</i></p>
+<p><b>7</b><span>@aeksukanan ⚠</span><i>149K · EV Testing</i></p>
+<p><b>8</b><span>@_a1m3un</span><i>14K · Touring</i></p>
+<p><b>9</b><span>@thamasak2545</span><i>140K · Rider</i></p>
+<p><b>10</b><span>@boylpk</span><i>454K · Mechanic</i></p>
+</div>
+<div class="card kl">
+<p><b>11</b><span>@pear_tawinun ⚠</span><i>2.4M · Female Racer</i></p>
+<p><b>12</b><span>@khorrakit</span><i>119K · Vehicle Reviews</i></p>
+<p><b>13</b><span>@angel.dark.zone</span><i>38K · Female Rider</i></p>
+<p><b>14</b><span>@mtcmag.th</span><i>192K · Motocross Media</i></p>
+<p><b>15</b><span>@motostorythailand ⚠</span><i>12K · EV Trips</i></p>
+<p><b>16</b><span>@reviewrodkub</span><i>25K · Vehicle Reviews</i></p>
+<p><b>17</b><span>@notenontawot</span><i>121K · Scooter Mechanic</i></p>
+<p><b>18</b><span>@tualek_maxim ⚠</span><i>451K · Racer</i></p>
+<p><b>19</b><span>@maynoy003</span><i>35K · Female Rider</i></p>
+<p><b>20</b><span>@zeenan03review</span><i>21K · Bike Mods</i></p>
+</div>
+</div>
+<p class="source">⚠ Worked with rivals or needs identity check before hiring · Follower counts from TikTok profiles Nov 30, 2026 · Rates require direct quotes</p>
+<aside>Ranked by median views per video, audience fit, and brand history. Food-delivery riders top the list because they ride all day and track real fuel costs, making savings claims credible. Flagged channels — e.g., aeksukanan recently worked for DECO, pear_tawinun with Honda, tualek_maxim with Yamaha, motostorythailand with Yadea — require exclusivity checks first. myev.168 may be a retailer. No independent Thai EV-motorcycle reviewer exceeds 50K followers yet — a gap we can nurture ourselves.</aside>
+</section>
+</div><div class="sl" data-i="19" data-note="No need to approve all 6 months today — approve only the first 3 months, decide on expansion at the Month-3 gate, or stop with minimal loss if missed." hidden><section id="roadmap">
+<div class="head">
+<p class="eyebrow">Appendix · Build Sequence</p>
+<h2>6 Months with Decision Gates at Every Phase</h2>
+</div>
+<div class="grid4">
+<div class="card"><p class="k">Month 1</p><h3>Build Dealer Pipeline</h3><p>Master Data Sheet · A1 A2 A3</p><p class="gate">Gate: 300+ dealer roster &amp; visits on track to sign 6 dealers by Day 90</p></div>
+<div class="card"><p class="k">Month 2</p><h3>Feed Buyer Leads</h3><p>A4 B1 E1 · Flagship Review Videos</p><p class="gate">Gate: Pilot dealers signed &amp; live lead routing started</p></div>
+<div class="card"><p class="k">Month 3</p><h3>Lock Down After-Sales</h3><p>C1 D1 B3</p><p class="gate">Gate Pass: pilot dealers hit sales targets → approve expansion</p></div>
+<div class="card"><p class="k">Months 4–6</p><h3>Scale &amp; Optimize</h3><p>C2 C3 B2 D2 F1 · Scale to 12 Dealers (Day 180)</p><p class="gate">Gate Pass: low dealer churn and parts lead time on target</p></div>
+</div>
+<p class="source">Targets are initial hypotheses; calibrate after observing live pilot results.</p>
+<aside>No need to approve all 6 months today — approve only the first 3 months, decide on expansion at the Month-3 gate, or stop with minimal loss if missed.</aside>
+</section>
+</div><div class="sl" data-i="20" data-note="Most prices come from official pricing pages except Make (secondary source). Reports suggest LINE may charge for replies exceeding 25,000/month starting Feb 2027 — re-verify official notice." hidden><section id="budget" style="gap:28px">
+<div class="head">
+<p class="eyebrow">Appendix · Pilot Tool Budget</p>
+<h2>Tooling costs run just a few to low-tens of thousands THB/month</h2>
+</div>
+<table class="tbl">
+<tr><th style="width:30%">Item</th><th style="width:44%">Official Pricing</th><th style="width:26%">Notes</th></tr>
+<tr><td>Central LINE OA</td><td>1,280 or 1,780 THB + VAT</td><td>15,000 / 35,000 messages</td></tr>
+<tr><td>Paid AI Seats</td><td>~674–843 THB per user</td><td>Claude · ChatGPT · Gemini</td></tr>
+<tr><td>Automation</td><td>~300–780 THB</td><td>Make · Zapier · n8n</td></tr>
+<tr><td>Dealer List Scraping</td><td>First 500 free, then ~100 THB per 1,000 dealers</td><td>One-time fee</td></tr>
+<tr><td>CRM</td><td>Free Tier Start</td><td>HubSpot · Zoho</td></tr>
+</table>
+<div class="grid2">
+<div class="card ok"><p class="k">Lean Stack · THB/month</p><p class="big">2,500–4,000</p></div>
+<div class="card ok amb"><p class="k">Full Stack · THB/month</p><p class="big">8,000–12,000</p></div>
+</div>
+<p class="source">Prices as of Nov 30, 2026 · 33.7 THB/USD · Excludes API, ads &amp; influencers · Plus 1 system admin</p>
+<aside>Most prices come from official pricing pages except Make (secondary source). Reports suggest LINE may charge for replies exceeding 25,000/month starting Feb 2027 — re-verify official notice.</aside>
+</section>
+</div><div class="sl" data-i="21" data-note="The first five rules were set in the original plan. Rule six was added from research because the Ministry of Industry proposed classifying EV motorcycle batteries as controlled goods, which sellers must also comply with." hidden><section id="guardrails">
+<div class="head">
+<p class="eyebrow">Appendix · Safeguard Rules</p>
+<h2>5 Rules Enforced from Day 1</h2>
+</div>
+<div class="grid3">
+<div class="card warn"><h3>Personal Data</h3><p>Obtain customer consent before collecting data. Never input customer data into free AI tools used for model training.</p></div>
+<div class="card warn"><h3>AI Hallucinations</h3><p>Bots answer solely from the company knowledge base. Escalate unknowns to staff; never guess specs, pricing, or warranty terms.</p></div>
+<div class="card warn"><h3>Battery Safety</h3><p>All battery and high-voltage work must be escalated to engineers.</p></div>
+<div class="card warn"><h3>External Communications</h3><p>All messages to dealers, customers, and influencers require human review before sending.</p></div>
+<div class="card warn"><h3>Hard Measurement</h3><p>If any system shows no metric movement after 2 months, pause or adjust it.</p></div>
+<div class="card ok"><h3>Battery Docs</h3><p>Obtain UN R136 test results from the factory ahead of TIS 2952-2018, expected to take effect in May 2027.</p></div>
+</div>
+<aside>The first five rules were set in the original plan. Rule six was added from research because the Ministry of Industry proposed classifying EV motorcycle batteries as controlled goods, which sellers must also comply with.</aside>
+</section>
+</div><!--pbslide--><!--w27slide--><div class="sl" data-i="22" data-note="Thailand&#x27;s market recorded 23,971 new EV motorcycle registrations in 2025 (DLT · FTI series: 24,163). In 2026, registrations reached 16,806 units through Jul and 24,251 units through Oct, up 29.8% (FTI). Brands remain fragmented, and new subsidies may apply only to locally manufactured bikes. Buyers hesitate due to concerns over service centers, financing, battery costs, and resale value. The left side shows additions to the original plan; the right shows the quarterly sequence. Full details and sources are on the 2027 Market Capture Plan page." hidden><section id="win2027">
+<div class="head">
+<p class="eyebrow">2027 Market Capture Plan</p>
+<h2>In 2027, solve after-sales first, then scale media</h2>
+</div>
+<div class="grid2">
+<div class="card"><p class="k">Must Add to Plan</p><p>1. Obtain TIS 2952 / UN R136 battery certificates for 4 models (A/B/C + Police model) from the company</p><p>2. Dual contingency plans for MTC EV++ (approved / not approved · unconfirmed, verify news on meeting morning)</p><p>3. Dealer service-readiness gate</p><p>4. Run 1 round of purchase-context survey before producing 2027 creatives</p><p>5. Installment package + minimum buyback guarantee letter</p></div>
+<div class="card"><p class="k">Quarterly</p><p><b>Q1 2027</b> · Build foundation before scaling</p><p><b>Q2 2027</b> · Open storefronts and test rides</p><p><b>Q3 2027</b> · Test media budget and open fleet pipeline</p><p><b>Q4 2027</b> · Ready for post-subsidy market</p></div>
+</div>
+<p class="lede">Details, metrics, and sources → <a href="win2027.html" style="color:var(--teal)">2027 Market Capture Plan</a></p>
+<aside>Thailand's market recorded 23,971 new EV motorcycle registrations in 2025 (DLT · FTI series: 24,163). In 2026, registrations reached 16,806 units through Jul and 24,251 units through Oct, up 29.8% (FTI). Brands remain fragmented, and new subsidies may apply only to locally manufactured bikes. Buyers hesitate due to concerns over service centers, financing, battery costs, and resale value. The left side shows additions to the original plan; the right shows the quarterly sequence. Full details and sources are on the 2027 Market Capture Plan page.</aside>
+</section>
+</div><!--/w27slide--><div class="sl" data-i="23" data-note="Close with three approval requests and decision gates. Emphasize that total funding is the initial 3,698,200 THB tranche released at 90 / 180-day gates, with tool costs already included. The final three questions cannot be found in public data and must be obtained from the importer before launch." hidden><section id="ask" class="dark">
+<div class="head">
+<p class="eyebrow">Appendix · Approvals Requested Today</p>
+<h2>Run a 3-month pilot, then decide on real numbers</h2>
+</div>
+<div class="grid2">
+<div class="card"><p class="k">Approval Request</p><p>1. Lean tool budget of 2,500–4,000 THB/month + 1 system admin — already included in the initial 3,698,200 THB budget (full stack at 8,000–12,000 is an ongoing monthly cost after approval, not a separate request)</p><p>2. Sign 6 dealers by Day 90 (1–3 actively selling) in Bangkok &amp; Vicinity</p><p>3. Importer provides repair manuals, warranty terms, spare-parts stock, and dealer terms</p></div>
+<div class="card"><p class="k">Decision Gates After 3 Months</p><p>Pilot dealers hit sales targets → expand to 12 dealers (Day 180) and 24 dealers (Month 12)</p><p>Any system with no metric movement in 2 months → pause or adjust; no additional spend</p><p>Report figures to shareholders monthly</p></div>
+</div>
+<p class="lede">Questions requiring answers from the importer: dealer margin · local assembly plans (CBU imports do not qualify for EV 3.5) · battery test results</p>
+<aside>Close with three approval requests and decision gates. Emphasize that total funding is the initial 3,698,200 THB tranche released at 90 / 180-day gates, with tool costs already included. The final three questions cannot be found in public data and must be obtained from the importer before launch.</aside>
+</section>
+</div><div class="sl" data-i="24" data-note="Confirmed: HS 8711.60.93 import duty is 60% (50% with Form E · must verify via actual customs entry) and Jan–Oct 2026 registrations = 24,251 units · Still missing: Thai dealer margin and brand-level market share" hidden><section id="sources">
+<div class="head">
+<p class="eyebrow">Appendix · References</p>
+<h2>Where All Numbers Come From</h2>
+</div>
+<div class="grid2">
+<div class="card"><p class="k">Market &amp; Regulations</p><p>Krungsri Research · Electric Motorcycle 2026 and Motorcycles 2025–2027</p><p>TDRI · Why e-bikes still won’t move (Dec 2025)</p><p>Thai PBS Policy Watch (Mar 2026) · Autospinn</p><p>Thansettakij · Daily News · thailand.go.th · Naewna</p></div>
+<div class="card"><p class="k">Channels &amp; AI</p><p>DataReportal · Digital 2026 Thailand</p><p>KA the Poll via Autospinn · Tellscore via Nation Thailand</p><p>Auto Remarketing (Pied Piper) · Salesforce · IBM IBV · Yellow.ai</p><p>Official pricing pages of LINE · Claude · OpenAI · Google · n8n · Zapier · Apify · Outscraper · HubSpot</p></div>
+</div>
+<p class="source">Researched Nov 30, 2026 · Full links and source reliability grades are in the complete plan document</p>
+<aside>Confirmed: HS 8711.60.93 import duty is 60% (50% with Form E · must verify via actual customs entry) and Jan–Oct 2026 registrations = 24,251 units · Still missing: Thai dealer margin and brand-level market share</aside>
+</section>
+</div></div>
+<div class="vbar"><button id="prev" aria-label="Previous slide">← Prev</button><span class="vcnt" id="cnt">1 / 24</span><button id="next" class="pri" aria-label="Next slide">Next →</button><button id="nt" aria-pressed="false">Speaker Notes</button><div class="vdots" id="dots"></div></div>
+<div class="vnote" id="note" hidden></div>
+<p class="vhint">Use Left/Right arrow keys on keyboard or swipe left/right on mobile to change slides</p>
+</main>
+<script>
+(function(){
+var f=document.getElementById('frame'),sl=[].slice.call(f.querySelectorAll('.sl')),i=0,n=sl.length;
+var cnt=document.getElementById('cnt'),note=document.getElementById('note'),nt=document.getElementById('nt'),dots=document.getElementById('dots');
+sl.forEach(function(_,k){var b=document.createElement('button');b.setAttribute('aria-label','Go to slide '+(k+1));b.onclick=function(){go(k)};dots.appendChild(b)});
+function fit(){var s=f.clientWidth/1920;f.style.height=(1080*s)+'px';sl.forEach(function(x){x.style.transform='scale('+s+')'})}
+function go(k){i=(k+n)%n;sl.forEach(function(x,j){x.hidden=j!==i});cnt.textContent=(i+1)+' / '+n;
+[].forEach.call(dots.children,function(d,j){d.setAttribute('aria-current',j===i)});note.textContent=sl[i].getAttribute('data-note');
+try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
+document.getElementById('prev').onclick=function(){go(i-1)};document.getElementById('next').onclick=function(){go(i+1)};
+nt.onclick=function(){var on=note.hidden;note.hidden=!on;nt.setAttribute('aria-pressed',on)};
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='PageDown'){go(i+1)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){go(i-1)}});
+var x0=null;f.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+f.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(d<0?i+1:i-1);x0=null});
+window.addEventListener('resize',fit);fit();var h=parseInt((location.hash||'').slice(1),10);go(h>0?h-1:0);
+})();
+</script><!--v8:pjs--><script id="v8-print">(function(){addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll('details:not([open])'),function(d){if(!d.closest('#evnav')){d.setAttribute('open','');d.setAttribute('data-v8p','1')}})});addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details[data-v8p]'),function(d){d.removeAttribute('open');d.removeAttribute('data-v8p')})});function tap(){[].forEach.call(document.querySelectorAll('a,button'),function(a){if(a.closest('#evnav,#frame,.v8bar'))return;var r=a.getBoundingClientRect();if(!r.width||r.height>=30)return;var cs=getComputedStyle(a);if(cs.display==='inline'){a.style.paddingBlock='6px';}else{a.style.minHeight='32px';if(cs.display==='block'||cs.display==='inline-block'){a.style.display=cs.display==='block'?'flex':'inline-flex';a.style.alignItems='center';}}})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',tap);else tap();})();</script><!--/v8:pjs--></body></html>

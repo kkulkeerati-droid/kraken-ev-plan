@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>404 — ไม่พบหน้านี้ | KRAKEN EV</title>
-  <link rel="stylesheet" href="assets/fg-brand.css?v=2" id="fg-404-css">
+  
   <style>
     *, *::before, *::after { box-sizing: border-box; }
     html, body {
@@ -23,8 +23,8 @@
       flex-direction: column;
     }
     .fg-404-bar {
-      background: var(--fg-dark, #0A170C);
-      border-bottom: 2px solid var(--fg-lime, #A2F605);
+      background: var(--fg-dark, #0E1210);
+      border-bottom: 2px solid var(--fg-lime, #9EF01A);
       padding: 14px 24px;
       display: flex;
       align-items: center;
@@ -47,12 +47,12 @@
       display: block;
     }
     .fg-404-brand span b {
-      color: var(--fg-lime, #A2F605);
+      color: var(--fg-lime, #9EF01A);
     }
     .fg-404-badge {
       font-size: 12px;
       font-weight: 600;
-      color: var(--fg-lime, #A2F605);
+      color: var(--fg-lime, #9EF01A);
       background: rgba(162, 246, 5, 0.12);
       border: 1px solid var(--fg-dark-border, #234227);
       padding: 4px 10px;
@@ -76,7 +76,7 @@
       overflow: hidden;
     }
     .fg-404-hero {
-      background: linear-gradient(135deg, var(--fg-dark, #0A170C) 0%, var(--fg-dark-2, #112414) 100%);
+      background: linear-gradient(135deg, var(--fg-dark, #0E1210) 0%, var(--fg-dark-2, #112414) 100%);
       color: #FFFFFF;
       padding: 32px 32px 28px;
       border-bottom: 1px solid var(--fg-dark-border, #234227);
@@ -88,7 +88,7 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--fg-on-lime, #062108);
-      background: var(--fg-lime, #A2F605);
+      background: var(--fg-lime, #9EF01A);
       padding: 4px 12px;
       border-radius: 999px;
       font-variant-numeric: tabular-nums;
@@ -141,12 +141,12 @@
       background: var(--fg-soft, #E7F8E1);
     }
     .fg-404-link:focus-visible {
-      outline: 3px solid var(--fg-lime, #A2F605);
+      outline: 3px solid var(--fg-lime, #9EF01A);
       outline-offset: 2px;
     }
     .fg-404-link.primary {
-      background: var(--fg-lime, #A2F605);
-      border-color: var(--fg-lime, #A2F605);
+      background: var(--fg-lime, #9EF01A);
+      border-color: var(--fg-lime, #9EF01A);
       color: var(--fg-on-lime, #062108);
     }
     .fg-404-link.primary:hover {
@@ -185,12 +185,16 @@
       .fg-404-hero h1 { font-size: 22px; }
     }
   </style>
+  
+  
+  
+  <link rel="stylesheet" href="assets/fg-brand.css?v=3" id="fg-404-css">
 </head>
 <body>
   <div class="fg-404-wrap">
     <header class="fg-404-bar">
       <a class="fg-404-brand" href="index.html" data-fg-rel="index.html">
-        <span><b>⚡</b> KRAKEN EV</span>
+        <span><b></b> KRAKEN EV</span>
       </a>
       <span class="fg-404-badge">HTTP 404</span>
     </header>
@@ -243,7 +247,7 @@
       if (base && !base.endsWith('/')) base += '/';
       if (!base) base = '/';
       var css = document.getElementById('fg-404-css');
-      if (css) css.href = base + 'assets/fg-brand.css';
+      if (css) css.href = base + 'assets/fg-brand.css?v=3';
       document.querySelectorAll('[data-fg-rel]').forEach(function (a) {
         a.setAttribute('href', base + a.getAttribute('data-fg-rel'));
       });

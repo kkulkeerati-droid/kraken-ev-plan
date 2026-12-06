@@ -1,16 +1,15 @@
 /* ==========================================================================
-   FLASH GREEN — Compact Dropdown Language Switcher (🌐 TH ▾ / EN ▾ / 中文 ▾),
-   Scroll-Triggered Interactive Motion & Language-Aware Google Sheets Bridge
-   KRAKEN EV Motorcycle Dealer AI Plan (v2 Multilang Green)
+   KRAKEN EV — Language Switcher (TH | EN | 中文), Google Sheets Bridge,
+   & Studio Contextual '?' Help System (Zero Scroll-Hiding Slop)
    ========================================================================== */
 (function () {
   'use strict';
 
   var STORAGE_KEY = 'fg_ev_lang';
   var LANGS = [
-    { code: 'th', short: 'TH', label: 'ไทย (TH)', title: 'ภาษาไทย' },
-    { code: 'en', short: 'EN', label: 'English (EN)', title: 'English' },
-    { code: 'zh', short: '中文', label: '中文 (简体)', title: '简体中文' }
+    { code: 'th', short: 'TH', label: 'ภาษาไทย' },
+    { code: 'en', short: 'EN', label: 'English' },
+    { code: 'zh', short: '中文', label: '简体中文' }
   ];
 
   // Language-aware Google Sheets mapping (TH source -> EN / ZH Google Sheets + matching tab #gid)
@@ -78,7 +77,6 @@
       if (htmlLang === 'en' && /\/en(\/|$)/i.test(pathname)) pathLang = 'en';
       else if (htmlLang === 'zh' && /\/zh(\/|$)/i.test(pathname)) pathLang = 'zh';
     }
-
     return { lang: pathLang, filename: filename };
   }
 
@@ -96,49 +94,36 @@
   function saveLang(lang) {
     try {
       window.localStorage.setItem(STORAGE_KEY, lang);
-    } catch (_) {
-      // Ignore storage errors in restricted environments
-    }
+    } catch (_) {}
   }
 
-  // Handle ?lang=th|en|zh query parameter on initial load
   var loc = detectLocationInfo();
+
   try {
     var params = new URLSearchParams(window.location.search);
     var reqLang = normalizeLang(params.get('lang'));
     if (reqLang) {
       saveLang(reqLang);
       if (reqLang !== loc.lang) {
-        var redirectUrl = buildTargetUrl(loc.lang, reqLang, loc.filename, window.location.hash);
-        window.location.replace(redirectUrl);
+        window.location.replace(buildTargetUrl(loc.lang, reqLang, loc.filename, window.location.hash));
         return;
       }
     }
-  } catch (_) {
-    // Ignore URLSearchParams errors in legacy browsers
-  }
+  } catch (_) {}
 
-  // --------------------------------------------------------------------------
-  // Shadow DOM Brand CI Bridge (if any page uses open shadow roots)
-  // --------------------------------------------------------------------------
   function resolveBrandCssHref() {
     var link = document.querySelector('link[href*="fg-brand.css"]');
     if (link && link.href) return link.href;
-    return loc.lang === 'th' ? 'assets/fg-brand.css' : '../assets/fg-brand.css';
+    return loc.lang === 'th' ? 'assets/fg-brand.css?v=3' : '../assets/fg-brand.css?v=3';
   }
-
-  var BRAND_CSS_HREF = resolveBrandCssHref();
 
   function injectBrandCssIntoShadow(root) {
     if (!root || typeof root.querySelector !== 'function') return;
     var existing = root.querySelector('link[data-fg-brand-ci="1"]');
-    if (existing) {
-      if (root.lastChild !== existing) root.appendChild(existing);
-      return;
-    }
+    if (existing) return;
     var link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = BRAND_CSS_HREF;
+    link.href = resolveBrandCssHref();
     link.setAttribute('data-fg-brand-ci', '1');
     root.appendChild(link);
   }
@@ -146,20 +131,14 @@
   function scanShadowRoots() {
     var nodes = document.querySelectorAll('*');
     for (var i = 0; i < nodes.length; i++) {
-      if (nodes[i].shadowRoot) {
-        injectBrandCssIntoShadow(nodes[i].shadowRoot);
-      }
+      if (nodes[i].shadowRoot) injectBrandCssIntoShadow(nodes[i].shadowRoot);
     }
   }
 
-  // --------------------------------------------------------------------------
-  // Rewrite Google Sheet links to match active language & tab #gid
-  // --------------------------------------------------------------------------
   function rewriteSheetLinks() {
     if (loc.lang === 'th') return;
     var cfg = SHEET_CONFIG[loc.lang];
     if (!cfg || !cfg.id) return;
-
     var anchors = document.querySelectorAll('a[href*="' + TH_SHEET_ID + '"]');
     for (var i = 0; i < anchors.length; i++) {
       var a = anchors[i];
@@ -173,271 +152,500 @@
     }
   }
 
-  // --------------------------------------------------------------------------
-  // Compact Dropdown Language Switcher (Globe + TH/EN/中文 + Caret)
-  // --------------------------------------------------------------------------
-  function mountSwitcher() {
-    if (document.querySelector('.fg-lang-sw')) return;
-
-    var currentItem = LANGS[0];
-    for (var i = 0; i < LANGS.length; i++) {
-      if (LANGS[i].code === loc.lang) {
-        currentItem = LANGS[i];
-        break;
+  // ==========================================================================
+  // Studio Contextual '?' Help Dictionary (TH / EN / 中文)
+  // ==========================================================================
+  var I18N = {
+    th: {
+      guideBtn: 'คู่มือหน้านี้',
+      guideKicker: 'KRAKEN · EV DEALER NETWORK GUIDE',
+      guideTitle: 'คู่มือการใช้งานหน้านี้',
+      close: 'ปิด',
+      whatLbl: 'คืออะไร',
+      whenLbl: 'ใช้เมื่อไหร่',
+      effectLbl: 'วิธีอ่าน / ผลลัพธ์',
+      legendTitle: 'มาตรฐานสีสถานะข้อมูล (Data Provenance)',
+      legOk: 'ยืนยันหลายแหล่ง (Verified / Official)',
+      legEst: 'ตัวเลขจำลอง / ประมาณการ (Estimate)',
+      legWarn: 'รอบริษัทยืนยัน (Pending Reply)',
+      legErr: 'ยังไม่ยืนยัน / ต้องตรวจเพิ่ม (Unconfirmed)',
+      howTitle: 'วิธีใช้งานเครื่องมือในหน้านี้',
+      pageSummaryTitle: 'บทบาทของหน้านี้ในแผนเครือข่ายดีลเลอร์',
+      pages: {
+        'index.html': 'หน้าศูนย์กลางยุทธศาสตร์ KRAKEN EV 25 จังหวัด · รวมตัวเลขหลัก ตลาด 57 ดีลเลอร์ 150 คัน และทางลัดเข้าสู่เอกสารเสนอราคา ผลสำรวจ สเปกรถ และงบประมาณ',
+        'proposal.html': 'ข้อเสนอความร่วมมือเชิงพาณิชย์ · แสดงแพ็กเกจลงทุน โครงสร้างทีม AI และผลตอบแทนเทียบกับมาตรฐานต้นทุนเอเจนซี',
+        'summary.html': 'สรุปผู้บริหาร 1 หน้า · ย่อตัวเลขตัดสินใจหลัก เหตุผลที่ยอดปิดขาย 150 คันคุ้มค่า และจุดยืนยันข้อมูล 22 ข้อ',
+        'survey-ev.html': 'ผลสำรวจตลาดรถมอเตอร์ไซค์ไฟฟ้า · ข้อมูลผู้ซื้อ กลุ่มอาชีพ ระยะทางใช้งานจริง และช่องว่างราคา 45,000–65,000 บาท',
+        'dealers.html': 'ฐานข้อมูลตัวแทน 25 จังหวัด · รายชื่อดีลเลอร์ แหล่งอ้างอิงจริง และเครื่องมือคัดกรองจังหวัดเป้าหมาย',
+        'product.html': 'ข้อมูลรถ & แบตเตอรี่ LFP/Swap · วิเคราะห์จุดแข็ง ระยะทางวิ่ง เทียบต้นทุนพลังงานต่อ กม. กับรถน้ำมัน',
+        'deck.html': 'สไลด์นำเสนอ 15 หน้า · กดลูกศรซ้าย/ขวาหรือปุ่มสไลด์เพื่ออ่านตามลำดับประชุมบอร์ดบริหาร',
+        'data-request.html': 'เช็กลิสต์ขอข้อมูลบริษัท · รายการเอกสารและตัวเลข 22 ข้อที่ต้องขอจากทีม KRAKEN พร้อมตัวจำลองผลกระทบ',
+        'default': 'เอกสารวิเคราะห์และฐานข้อมูลเชิงลึกในชุดแผนขยายเครือข่ายตัวแทน KRAKEN EV 25 จังหวัด (สลับภาษา TH / EN / 中文 ได้ที่มุมขวาบน)'
+      },
+      howTips: [
+        'กดสลับภาษา TH | EN | 中文 มุมขวาบนได้ทันที โดยลิงก์ Google Sheets จะเปลี่ยนแท็บเป็นภาษาเดียวกันอัตโนมัติ',
+        'มองหาปุ่ม (?) ท้ายหัวข้อหรือตารางเพื่อดูคำอธิบายที่มาตัวเลข 3 บรรทัดโดยไม่ต้องเปิดสไลด์แยก',
+        'หัวข้อที่มีป้ายสีน้ำตาลทองคือค่าประมาณการทางการเงิน ส่วนจุดสีเขียวคือข้อมูลที่มีแหล่งอ้างอิงตรวจสอบได้'
+      ],
+      tips: {
+        hero: {
+          title: 'ตัวชี้วัดหลักเครือข่าย KRAKEN EV',
+          what: 'แถบสรุปขอบเขตโครงการ 150 คัน ในเครือข่าย 57 ดีลเลอร์ 25 จังหวัด เทียบต้นทุนแอดและค่าเช่าบูธ',
+          when: 'ใช้ตรวจภาพรวมก่อนเจาะลึกแต่ละหน้าหรือเตรียมประชุมผู้บริหาร',
+          effect: 'ช่วยให้เห็นสัดส่วนงบการตลาดต่อยอดขายได้ภายใน 10 วินาทีแรก'
+        },
+        calc: {
+          title: 'เครื่องมือจำลองงบและยอดปิดดีลเลอร์',
+          what: 'ตัวคำนวณแบบโต้ตอบที่ใช้ปรับสัดส่วนค่าโฆษณา จำนวนสโตร์ และราคาขายเฉลี่ย',
+          when: 'ใช้ทดสอบสมมติฐานก่อนตกลง KPI หรือคำนวณกรณีดีที่สุด/แย่ที่สุด',
+          effect: 'ตัวเลข Break-even, ROAS และกำไรสุทธิในกรอบสีทอง/เขียวจะปรับตามทันทีแบบเรียลไทม์'
+        },
+        sens: {
+          title: 'ตารางวิเคราะห์ความอ่อนไหว (Sensitivity)',
+          what: 'ตารางเทียบผลลัพธ์ตั้งแต่กรณี保守 (Conservative) จนถึงกรณีเร่งขยาย (Aggressive)',
+          when: 'ใช้ประเมินความเสี่ยงหากอัตราปิดดีลเลอร์หรือต้นทุนต่อ Lead เปลี่ยนแปลง',
+          effect: 'แถวที่ไฮไลต์สีเขียวคือกรณีฐาน (Base Case) ที่ใช้อ้างอิงในข้อเสนอหลัก'
+        },
+        cards: {
+          title: 'ทางลัดเอกสารชุด KRAKEN EV',
+          what: 'รวมรายงานเชิงลึก ข้อเสนอราคา ตารางสเปกรถ ผลสำรวจดีลเลอร์ และบัญชีงบประมาณ',
+          when: 'คลิกเปิดอ่านเฉพาะหัวข้อที่ฝ่ายบริหาร ฝ่ายการตลาด หรือฝ่ายจัดซื้อสนใจ',
+          effect: 'เปิดหน้าย่อยในภาษาเดียวกับที่คุณเลือกใช้อยู่และคงเมนูนำทางด้านบนไว้ตลอด'
+        },
+        section: {
+          title: 'สรุปข้อมูลและการอ้างอิงส่วนนี้',
+          what: 'ตารางและกราฟเชิงเปรียบเทียบพร้อมเครื่องหมายระบุความน่าเชื่อถือของแหล่งที่มา',
+          when: 'ใช้ตรวจว่าข้อมูลใดมาจากสถิติตลาดจริง และข้อมูลใดเป็นสมมติฐานจำลอง',
+          effect: 'คลิกหัวข้อพับเก็บได้ (ถ้ามี) หรือกดเปิด Google Sheets เพื่อดูข้อมูลดิบรายบรรทัด'
+        }
+      }
+    },
+    en: {
+      guideBtn: 'Page Guide',
+      guideKicker: 'KRAKEN · EV DEALER NETWORK GUIDE',
+      guideTitle: 'How to Read This Page',
+      close: 'Close',
+      whatLbl: 'What this is',
+      whenLbl: 'When to use',
+      effectLbl: 'How to read / output',
+      legendTitle: 'Data Provenance Status Indicators',
+      legOk: 'Multi-source verified / Official record',
+      legEst: 'Financial estimate / Scenario model',
+      legWarn: 'Pending company confirmation',
+      legErr: 'Unconfirmed / Requires audit',
+      howTitle: 'Using Interactive Controls',
+      pageSummaryTitle: 'Role in the KRAKEN EV Network Plan',
+      pages: {
+        'index.html': 'Command hub for KRAKEN EV 25-province expansion: 57 target dealers, 150 EV motorcycles, live budget simulator, and links to all field audits.',
+        'proposal.html': 'Commercial agency proposal detailing retainer scope, AI automation modules, and cost-per-unit benchmarks.',
+        'summary.html': '1-page Executive Summary condensing core KPIs, dealer math, and the 22 open verification items.',
+        'survey-ev.html': 'Thailand EV motorcycle buyer survey analyzing price sensitivity, range needs, and the 45k–65k THB sweet spot.',
+        'dealers.html': 'Verified directory of dealer candidates across 25 provinces with provenance dots and filterable province status.',
+        'product.html': 'Vehicle specs, LFP/Swap battery telemetry, and cost-per-km benchmark against ICE motorcycles.',
+        'deck.html': '15-slide executive presentation deck. Use arrow keys or toolbar controls to step through.',
+        'data-request.html': '22-point due-diligence checklist for company onboarding, prioritized by financial impact.',
+        'default': 'Detailed analytical report within the KRAKEN EV 25-province dealer network plan. Switch TH / EN / 中文 anytime from the top bar.'
+      },
+      howTips: [
+        'Use the TH | EN | 中文 switcher at top-right anytime — linked Google Sheets automatically route to the matching language workbook.',
+        'Click any (?) icon beside headings, charts, or calculators for a 3-point methodological breakdown.',
+        'Warm bronze tags indicate modeled financial estimates; green dots indicate verified primary sources.'
+      ],
+      tips: {
+        hero: {
+          title: 'KRAKEN EV Core Telemetry Rail',
+          what: 'Headline scope metrics covering 150 EV units across 57 dealers in 25 Thai provinces.',
+          when: 'Review at a glance before opening detailed field surveys or financial worksheets.',
+          effect: 'Establishes unit-economics scale and marketing budget guardrails in seconds.'
+        },
+        calc: {
+          title: 'Interactive Budget & Dealer Simulator',
+          what: 'Live scenario inputs for ad spend, dealer acquisition rate, and average selling price.',
+          when: 'Test sensitivity before locking KPIs or reviewing conservative vs aggressive targets.',
+          effect: 'Outputs break-even unit volume, ROAS, and net contribution immediately.'
+        },
+        sens: {
+          title: 'Sensitivity Matrix',
+          what: 'Scenario stress-test across lead conversion rates and acquisition cost tiers.',
+          when: 'Evaluate downside resilience when dealer onboarding speed shifts.',
+          effect: 'Green-highlighted row marks the Base Case used in the commercial proposal.'
+        },
+        cards: {
+          title: 'KRAKEN EV Report Modules',
+          what: 'Direct navigation to executive summary, market research, dealer list, and Google Sheets models.',
+          when: 'Jump straight to the worksheet relevant to finance, product, or growth leadership.',
+          effect: 'Preserves your active language (TH / EN / 中文) and sticky workspace bar.'
+        },
+        section: {
+          title: 'Analytical Section & Provenance',
+          what: 'Structured charts and verification tables tagged by source confidence.',
+          when: 'Distinguish verified market records (green dot) from modeled projections (bronze tag).',
+          effect: 'Expand collapsible detail panels or click Sheet links to inspect line-item math.'
+        }
+      }
+    },
+    zh: {
+      guideBtn: '页面指南',
+      guideKicker: 'KRAKEN · EV 经销商网络指南',
+      guideTitle: '本页使用与数据阅读指南',
+      close: '关闭',
+      whatLbl: '这是什么',
+      whenLbl: '何时使用',
+      effectLbl: '阅读方式与结果',
+      legendTitle: '数据来源状态标识（非装饰色）',
+      legOk: '多方核实 / 官方来源（Verified）',
+      legEst: '财务测算 / 情景估算（Estimate）',
+      legWarn: '待公司确认信息（Pending）',
+      legErr: '未核实 / 需补充审计（Unconfirmed）',
+      howTitle: '交互控制使用说明',
+      pageSummaryTitle: '本页在 KRAKEN EV 扩张计划中的定位',
+      pages: {
+        'index.html': 'KRAKEN EV 泰国25府招商总览页：汇总57家经销商、150台电动摩托车目标、实时预算模拟器与全部专题报告入口。',
+        'proposal.html': '商业合作提案：明确代理服务范围、AI 获客体系、预算结构与单车获客成本基准。',
+        'summary.html': '一页高管摘要：浓缩核心 KPI、150台销量测算逻辑及22项待核实清单。',
+        'survey-ev.html': '泰国电动摩托车市场调研：分析骑手画像、续航要求与 4.5万–6.5万泰铢主流价格带。',
+        'dealers.html': '25府经销商名录：按省份筛选目标门店并查看每家门店的核实来源标签。',
+        'product.html': '车型参数与 LFP 换电系统：对比燃油摩托车的每公里能耗与回本周期。',
+        'deck.html': '15页高管汇报幻灯片：支持左右方向键与工具栏翻页切换。',
+        'data-request.html': '22项尽调数据清单：需由 KRAKEN 团队补充核实的财务与产品参数。',
+        'default': 'KRAKEN EV 25府经销商网络扩展专题报告（可随时在右上角切换 TH / EN / 中文）。'
+      },
+      howTips: [
+        '随时点击右上角 TH | EN | 中文 切换语言，页面内 Google Sheets 链接会自动跳转到对应语言的工作簿。',
+        '标题或计算器旁的 (?) 按钮提供三段式口径说明，无需翻找附注即可理解数字来源。',
+        '暖铜色标签代表财务模型估算值，绿色圆点代表已交叉核实的一手来源。'
+      ],
+      tips: {
+        hero: {
+          title: 'KRAKEN EV 核心指标栏',
+          what: '展示泰国25府57家经销商、150台目标及预算规模的核心概况。',
+          when: '深入查阅分项报表前快速校准项目体量。',
+          effect: '在数秒内掌握投入产出比与渠道目标边界。'
+        },
+        calc: {
+          title: '交互式预算与成交模拟器',
+          what: '可实时调节投放预算、转化率与单车均价的测算控件。',
+          when: '锁定 KPI 或对比保守/积极情景前测试边界条件。',
+          effect: '即时更新盈亏平衡销量、ROAS 与预期净贡献。'
+        },
+        sens: {
+          title: '敏感度分析矩阵',
+          what: '对比不同获客成本与转化效率下的利润变化。',
+          when: '评估招商进度波动时的财务抗风险能力。',
+          effect: '绿色高亮行为当前商业提案采用的基础情景（Base Case）。'
+        },
+        cards: {
+          title: '专题模块快速入口',
+          what: '直达高管摘要、市场调研、门店名录及底层 Google Sheets 账本。',
+          when: '按管理、营销或产品职能快速查阅所需资料。',
+          effect: '保持当前所选语言版本与顶部导航一致性。'
+        },
+        section: {
+          title: '章节图表与口径说明',
+          what: '附带可信度状态标记的图表与核实明细表。',
+          when: '区分已核实市场事实（绿点）与模型估算参数（铜色标签）。',
+          effect: '点击可展开明细或跳转工作表查看逐行计算公式。'
+        }
       }
     }
+  };
 
-    var wrap = document.createElement('div');
-    wrap.className = 'fg-lang-sw';
-    wrap.setAttribute('data-lang-current', currentItem.code);
+  function t(key) {
+    return (I18N[loc.lang] || I18N.th)[key];
+  }
 
-    var trigger = document.createElement('button');
-    trigger.type = 'button';
-    trigger.className = 'fg-lang-btn';
-    trigger.setAttribute('aria-haspopup', 'menu');
-    trigger.setAttribute('aria-expanded', 'false');
-    trigger.setAttribute('aria-label', 'Switch language (' + currentItem.label + ')');
-    trigger.title = currentItem.label;
-    trigger.innerHTML =
-      '<svg class="fg-lang-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-      '<circle cx="12" cy="12" r="10"></circle>' +
-      '<path d="M2 12h20"></path>' +
-      '<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>' +
-      '</svg>' +
-      '<span class="fg-lang-cur">' + currentItem.short + '</span>' +
-      '<span class="fg-lang-caret" aria-hidden="true"></span>';
+  function createSvgStar() {
+    return '<svg class="fg-star-ico" width="13" height="13" viewBox="0 0 16 16" aria-hidden="true">' +
+      '<path fill="currentColor" d="M8 1.2l2.1 4.26 4.7.68-3.4 3.31.8 4.68L8 11.92l-4.2 2.21.8-4.68-3.4-3.31 4.7-.68z"/></svg>';
+  }
 
-    var menu = document.createElement('div');
-    menu.className = 'fg-lang-menu';
-    menu.setAttribute('role', 'menu');
-    menu.setAttribute('aria-label', 'Language options');
-    menu.hidden = true;
-
-    function setOpen(open) {
-      menu.hidden = !open;
-      trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
-      if (open) wrap.classList.add('open');
-      else wrap.classList.remove('open');
+  // Replace stray status dots or unicode stars rendered inside text only if missed in static pass
+  function upgradeRightCluster() {
+    var navIn = document.querySelector('#evnav .ux6-in, #evnav .ev-in');
+    var vbar = document.querySelector('.vbar');
+    var target = navIn || vbar || document.querySelector('#evnav');
+    if (!target) {
+      target = document.body;
     }
 
-    LANGS.forEach(function (item) {
-      var opt = document.createElement('button');
-      opt.type = 'button';
-      opt.className = 'fg-lang-opt';
-      opt.setAttribute('role', 'menuitemradio');
-      opt.setAttribute('data-lang', item.code);
-      var isCurrent = item.code === loc.lang;
-      opt.setAttribute('aria-checked', isCurrent ? 'true' : 'false');
-      if (isCurrent) opt.setAttribute('aria-current', 'true');
-      opt.innerHTML =
-        '<span class="fg-lang-opt-label">' + item.label + '</span>' +
-        '<span class="fg-lang-check" aria-hidden="true">' + (isCurrent ? '✓' : '') + '</span>';
+    var cluster = document.querySelector('.fg-nav-right');
+    if (!cluster) {
+      cluster = document.createElement('div');
+      cluster.className = 'fg-nav-right';
+      if (target === document.body) {
+        cluster.style.cssText = 'position:fixed;top:12px;right:12px;z-index:1100;background:#0E1210;padding:4px;border-radius:6px;border:1px solid #27322C;';
+      }
+      target.appendChild(cluster);
+    }
 
-      opt.addEventListener('click', function () {
-        saveLang(item.code);
-        setOpen(false);
-        if (item.code === loc.lang) return;
-        var nextUrl = buildTargetUrl(loc.lang, item.code, loc.filename, window.location.hash);
-        window.location.href = nextUrl;
-      });
-      menu.appendChild(opt);
-    });
+    // Remove legacy .fg-lang-sw if mounted elsewhere before re-mounting inside cluster
+    var oldSw = document.querySelector('.fg-lang-sw');
+    if (oldSw && oldSw.parentNode) oldSw.parentNode.removeChild(oldSw);
 
-    trigger.addEventListener('click', function (e) {
-      e.stopPropagation();
-      setOpen(menu.hidden);
-    });
+    // 1. Mount Page Guide '?' button
+    if (!document.getElementById('fg-guide-btn')) {
+      var gBtn = document.createElement('button');
+      gBtn.type = 'button';
+      gBtn.id = 'fg-guide-btn';
+      gBtn.className = 'fg-guide-btn';
+      gBtn.setAttribute('aria-haspopup', 'dialog');
+      gBtn.setAttribute('aria-expanded', 'false');
+      gBtn.innerHTML = '<span class="fg-q-ring" aria-hidden="true">?</span>' +
+        '<span class="fg-guide-lbl">' + t('guideBtn') + '</span>';
+      gBtn.addEventListener('click', openGuideModal);
+      cluster.appendChild(gBtn);
+    }
+
+    // 2. Mount crisp segmented TH | EN | 中文 links
+    var sw = document.createElement('div');
+    sw.className = 'fg-lang-sw';
+    sw.setAttribute('role', 'navigation');
+    sw.setAttribute('aria-label', 'Language switcher');
+    for (var i = 0; i < LANGS.length; i++) {
+      (function (item) {
+        var a = document.createElement('a');
+        a.href = buildTargetUrl(loc.lang, item.code, loc.filename, window.location.hash);
+        a.textContent = item.short;
+        a.title = item.label;
+        if (item.code === loc.lang) {
+          a.setAttribute('aria-current', 'page');
+        }
+        a.addEventListener('click', function () {
+          saveLang(item.code);
+        });
+        sw.appendChild(a);
+      })(LANGS[i]);
+    }
+    cluster.appendChild(sw);
+  }
+
+  // Shared floating HelpTip popover (single instance, viewport-clamped)
+  var popEl = null;
+  var activeTrigger = null;
+
+  function ensurePopover() {
+    if (popEl) return popEl;
+    popEl = document.createElement('div');
+    popEl.className = 'fg-help-pop';
+    popEl.setAttribute('role', 'dialog');
+    popEl.setAttribute('aria-modal', 'false');
+    document.body.appendChild(popEl);
 
     document.addEventListener('click', function (e) {
-      if (!menu.hidden && !wrap.contains(e.target)) {
-        setOpen(false);
-      }
+      if (!popEl.classList.contains('open')) return;
+      if (popEl.contains(e.target)) return;
+      if (activeTrigger && activeTrigger.contains(e.target)) return;
+      closePopover();
     });
-
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && !menu.hidden) {
-        setOpen(false);
-        trigger.focus();
+      if (e.key === 'Escape') {
+        closePopover();
+        closeGuideModal();
       }
     });
+    window.addEventListener('resize', function () {
+      if (popEl.classList.contains('open') && activeTrigger) positionPopover(activeTrigger);
+    });
+    return popEl;
+  }
 
-    wrap.appendChild(trigger);
-    wrap.appendChild(menu);
-
-    var navInner = document.querySelector('#evnav .ux6-in') || document.querySelector('#evnav .ev-in');
-    if (navInner) {
-      navInner.appendChild(wrap);
-    } else {
-      var nav = document.getElementById('evnav');
-      if (nav) {
-        nav.appendChild(wrap);
-      } else {
-        wrap.classList.add('fg-lang-float');
-        document.body.appendChild(wrap);
-      }
+  function closePopover() {
+    if (popEl) popEl.classList.remove('open');
+    if (activeTrigger) {
+      activeTrigger.setAttribute('aria-expanded', 'false');
+      activeTrigger = null;
     }
   }
 
-  // --------------------------------------------------------------------------
-  // Scroll-Triggered Interactive Motion (Bars, Columns, Cards & KPI Count-Up)
-  // Respects prefers-reduced-motion; never alters model names, dates, or years
-  // --------------------------------------------------------------------------
-  function parseAnimatableNumber(raw) {
-    if (!raw) return null;
-    var text = raw.trim();
-    if (!text || text.length > 26) return null;
-    // Skip dates, years, ranges with slash/dash between numbers, model codes
-    if (/\b(19|20|25)\d{2}\b/.test(text)) return null;
-    if (/[–—\/:]/.test(text)) return null;
-    if (/[A-Za-z]\d|\d[A-Za-z]{2,}/.test(text.replace(/\b(THB|USD|MW|kW|kWh|km|M|K|B)\b/g, ''))) return null;
+  function positionPopover(btn) {
+    if (!popEl || !btn) return;
+    var r = btn.getBoundingClientRect();
+    var vw = document.documentElement.clientWidth || window.innerWidth;
+    var vh = document.documentElement.clientHeight || window.innerHeight;
+    popEl.style.visibility = 'hidden';
+    popEl.classList.add('open');
+    var pw = popEl.offsetWidth || 320;
+    var ph = popEl.offsetHeight || 190;
 
-    var m = text.match(/^([^\d\-+]*)([+-]?\d{1,3}(?:,\d{3})*(?:\.\d+)?|[+-]?\d+(?:\.\d+)?)([^\d]*)$/);
-    if (!m) return null;
-
-    var prefix = m[1];
-    var numStr = m[2];
-    var suffix = m[3];
-    // Reject if prefix/suffix has digits or looks like a version/section number
-    if (/\d/.test(prefix) || /\d/.test(suffix)) return null;
-
-    var clean = numStr.replace(/,/g, '');
-    var val = parseFloat(clean);
-    if (!isFinite(val) || val === 0) return null;
-
-    var decMatch = clean.match(/\.(\d+)/);
-    var decimals = decMatch ? decMatch[1].length : 0;
-    var useComma = numStr.indexOf(',') !== -1;
-
-    return { prefix: prefix, value: val, suffix: suffix, decimals: decimals, useComma: useComma, raw: text };
+    var left = r.left + r.width / 2 - pw / 2;
+    left = Math.max(12, Math.min(vw - pw - 12, left));
+    var top = r.bottom + 8;
+    if (top + ph > vh - 12) {
+      top = Math.max(12, r.top - ph - 8);
+    }
+    popEl.style.left = Math.round(left) + 'px';
+    popEl.style.top = Math.round(top) + 'px';
+    popEl.style.visibility = 'visible';
   }
 
-  function formatNumber(val, decimals, useComma) {
-    var fixed = val.toFixed(decimals);
-    if (!useComma) return fixed;
-    var parts = fixed.split('.');
-    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
-    return parts.length > 1 ? parts[0] + '.' + parts[1] : parts[0];
+  function openTip(btn, tipObj) {
+    ensurePopover();
+    if (activeTrigger === btn && popEl.classList.contains('open')) {
+      closePopover();
+      return;
+    }
+    if (activeTrigger) activeTrigger.setAttribute('aria-expanded', 'false');
+    activeTrigger = btn;
+    btn.setAttribute('aria-expanded', 'true');
+
+    popEl.innerHTML =
+      '<div class="fg-help-pop-hd">' +
+        '<h4 class="fg-help-pop-title">' + escapeHtml(tipObj.title) + '</h4>' +
+        '<button type="button" class="fg-help-pop-close" aria-label="' + t('close') + '">&times;</button>' +
+      '</div>' +
+      '<p class="fg-help-row"><strong>' + t('whatLbl') + '</strong>' + escapeHtml(tipObj.what) + '</p>' +
+      '<p class="fg-help-row"><strong>' + t('whenLbl') + '</strong>' + escapeHtml(tipObj.when) + '</p>' +
+      '<p class="fg-help-row"><strong>' + t('effectLbl') + '</strong>' + escapeHtml(tipObj.effect) + '</p>';
+
+    popEl.querySelector('.fg-help-pop-close').addEventListener('click', closePopover);
+    positionPopover(btn);
   }
 
-  function animateCountUp(el, parsed, delayMs) {
-    if (el.getAttribute('data-fg-counted') === '1') return;
-    el.setAttribute('data-fg-counted', '1');
-    el.classList.add('fg-num');
-
-    var duration = 760;
-    var start = null;
-    function step(ts) {
-      if (start === null) start = ts;
-      var elapsed = ts - start;
-      if (elapsed < delayMs) {
-        requestAnimationFrame(step);
-        return;
-      }
-      var t = Math.min((elapsed - delayMs) / duration, 1);
-      // Smooth ease-out cubic
-      var eased = 1 - Math.pow(1 - t, 3);
-      if (t >= 1) {
-        el.textContent = parsed.raw;
-      } else {
-        el.textContent = parsed.prefix + formatNumber(parsed.value * eased, parsed.decimals, parsed.useComma) + parsed.suffix;
-        requestAnimationFrame(step);
-      }
-    }
-    requestAnimationFrame(step);
+  function escapeHtml(s) {
+    return String(s || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
   }
 
-  function initScrollMotion() {
-    var reduced = false;
-    try {
-      reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    } catch (_) {}
-    if (reduced || typeof IntersectionObserver === 'undefined') return;
+  function attachHelpButton(targetEl, tipKey, customTitle) {
+    if (!targetEl || targetEl.querySelector('.fg-help-tip')) return;
+    var tips = t('tips');
+    var base = tips[tipKey] || tips.section;
+    var tipObj = {
+      title: customTitle || base.title,
+      what: base.what,
+      when: base.when,
+      effect: base.effect
+    };
+    var wrap = document.createElement('span');
+    wrap.className = 'fg-help-wrap';
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'fg-help-tip';
+    btn.textContent = '?';
+    btn.setAttribute('aria-label', tipObj.title);
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      openTip(btn, tipObj);
+    });
+    wrap.appendChild(btn);
+    targetEl.appendChild(wrap);
+  }
 
-    // 1. Horizontal bar lists (.v-bars) & vertical column charts (.v-cols)
-    var barLists = document.querySelectorAll('.v-bars, .v-cols');
-    var chartTargets = [];
-    for (var i = 0; i < barLists.length; i++) {
-      var list = barLists[i];
-      var isCol = list.classList.contains('v-cols');
-      var preCls = isCol ? 'fg-col-pre' : 'fg-bar-pre';
-      var goCls = isCol ? 'fg-col-go' : 'fg-bar-go';
-      var items = list.children;
-      for (var j = 0; j < items.length; j++) {
-        items[j].style.setProperty('--fg-d', Math.min(j * 45, 540) + 'ms');
-      }
-      list.classList.add(preCls);
-      list.setAttribute('data-fg-go', goCls);
-      list.setAttribute('data-fg-pre', preCls);
-      chartTargets.push(list);
+  function mountContextualHelpTips() {
+    // 1. Hero KPI telemetry strip
+    var stats = document.querySelector('.hero .stats, .ev-stats');
+    if (stats && !document.querySelector('.hero .fg-help-tip')) {
+      var heroTitle = document.querySelector('.hero h1');
+      if (heroTitle) attachHelpButton(heroTitle, 'hero');
     }
 
-    if (chartTargets.length) {
-      var chartObs = new IntersectionObserver(function (entries, obs) {
-        for (var k = 0; k < entries.length; k++) {
-          if (!entries[k].isIntersecting) continue;
-          var target = entries[k].target;
-          target.classList.remove(target.getAttribute('data-fg-pre'));
-          target.classList.add(target.getAttribute('data-fg-go'));
-          // Trigger smooth count-up on bar/column values inside this chart
-          var vals = target.querySelectorAll('.v-val, li > b');
-          for (var v = 0; v < vals.length; v++) {
-            var parsed = parseAnimatableNumber(vals[v].textContent);
-            if (parsed) animateCountUp(vals[v], parsed, Math.min(v * 45, 450));
-          }
-          obs.unobserve(target);
-        }
-      }, { threshold: 0.12, rootMargin: '0px 0px -24px 0px' });
+    // 2. Interactive Calculator & Sensitivity tables
+    var ixHead = document.querySelector('#v8-ix h2, #v8-ix h3');
+    if (ixHead) attachHelpButton(ixHead, 'calc');
+    var sensHead = document.querySelector('.r22sens h2, .r22sens h3');
+    if (sensHead) attachHelpButton(sensHead, 'sens');
 
-      for (var c = 0; c < chartTargets.length; c++) {
-        chartObs.observe(chartTargets[c]);
-      }
+    // 3. Up to 4 primary section headers (attach onto inner h2/h3 so '?' sits next to title text, never edge-stranded)
+    var secHeads = document.querySelectorAll('.sec-h, .split h2, .ux7-kf-h');
+    var count = 0;
+    for (var i = 0; i < secHeads.length && count < 4; i++) {
+      var el = secHeads[i];
+      var host = el.querySelector('h2, h3, h4') || el;
+      if (host.querySelector('.fg-help-tip')) continue;
+      var nextEl = el.nextElementSibling;
+      var key = (nextEl && (nextEl.classList.contains('cards') || nextEl.querySelector('.cards'))) ? 'cards' : 'section';
+      attachHelpButton(host, key);
+      count++;
+    }
+  }
+
+  // Page Guide Modal
+  var guideBackdrop = null;
+
+  function openGuideModal() {
+    closePopover();
+    if (!guideBackdrop) {
+      guideBackdrop = document.createElement('div');
+      guideBackdrop.className = 'fg-guide-backdrop';
+      guideBackdrop.setAttribute('role', 'dialog');
+      guideBackdrop.setAttribute('aria-modal', 'true');
+      guideBackdrop.addEventListener('click', function (e) {
+        if (e.target === guideBackdrop) closeGuideModal();
+      });
+      document.body.appendChild(guideBackdrop);
     }
 
-    // 2. KPI / Stat cards stagger reveal & count-up
-    // Skip elements already animated by page-native count-up ([data-count], [data-to], .v8c)
-    var cardSelectors = '.v-card, .v-take > li, .ux7-kf, .v-st';
-    var cards = document.querySelectorAll(cardSelectors);
-    if (cards.length) {
-      var cardObs = new IntersectionObserver(function (entries, obs) {
-        var batchIdx = 0;
-        for (var k = 0; k < entries.length; k++) {
-          if (!entries[k].isIntersecting) continue;
-          var el = entries[k].target;
-          var delay = Math.min(batchIdx * 45, 360);
-          batchIdx++;
-          el.style.setProperty('--fg-d', delay + 'ms');
-          el.classList.remove('fg-rev-pre');
-          el.classList.add('fg-rev-go');
+    var pagesMap = t('pages');
+    var summary = pagesMap[loc.filename] || pagesMap['default'];
+    var howList = t('howTips');
+    var liHtml = '';
+    for (var i = 0; i < howList.length; i++) {
+      liHtml += '<li>' + escapeHtml(howList[i]) + '</li>';
+    }
 
-          // Count-up KPI numbers inside the card (only leaf elements without native data-to/data-count)
-          var nums = el.querySelectorAll('.v-count b, .ux7-kf .v, .v-st b');
-          for (var n = 0; n < nums.length; n++) {
-            var numEl = nums[n];
-            if (numEl.hasAttribute('data-to') || numEl.hasAttribute('data-count') || numEl.children.length > 0) continue;
-            var p = parseAnimatableNumber(numEl.textContent);
-            if (p) animateCountUp(numEl, p, delay);
-          }
-          obs.unobserve(el);
-        }
-      }, { threshold: 0.08, rootMargin: '0px 0px -16px 0px' });
+    guideBackdrop.innerHTML =
+      '<div class="fg-guide-modal">' +
+        '<div class="fg-guide-top">' +
+          '<div>' +
+            '<div class="fg-guide-kicker">' + escapeHtml(t('guideKicker')) + '</div>' +
+            '<h2>' + escapeHtml(t('guideTitle')) + '</h2>' +
+          '</div>' +
+          '<button type="button" class="fg-help-pop-close" id="fg-guide-close" aria-label="' + t('close') + '">&times;</button>' +
+        '</div>' +
+        '<div class="fg-guide-grid">' +
+          '<div class="fg-guide-box">' +
+            '<h3>' + escapeHtml(t('pageSummaryTitle')) + '</h3>' +
+            '<p>' + escapeHtml(summary) + '</p>' +
+          '</div>' +
+          '<div class="fg-guide-box">' +
+            '<h3>' + escapeHtml(t('howTitle')) + '</h3>' +
+            '<ul style="margin:0;padding-left:18px;display:grid;gap:6px;">' + liHtml + '</ul>' +
+          '</div>' +
+        '</div>' +
+        '<div class="fg-guide-legend">' +
+          '<strong style="width:100%;font-size:12px;color:var(--ink);">' + escapeHtml(t('legendTitle')) + '</strong>' +
+          '<span class="fg-guide-legend-item"><span class="fg-dot fg-dot--ok"></span>' + escapeHtml(t('legOk')) + '</span>' +
+          '<span class="fg-guide-legend-item"><span class="fg-dot fg-dot--est"></span>' + escapeHtml(t('legEst')) + '</span>' +
+          '<span class="fg-guide-legend-item"><span class="fg-dot fg-dot--warn"></span>' + escapeHtml(t('legWarn')) + '</span>' +
+          '<span class="fg-guide-legend-item"><span class="fg-dot fg-dot--err"></span>' + escapeHtml(t('legErr')) + '</span>' +
+        '</div>' +
+      '</div>';
 
-      for (var m = 0; m < cards.length; m++) {
-        var card = cards[m];
-        // Only hide cards below the initial fold so above-the-fold renders immediately
-        var rect = card.getBoundingClientRect();
-        if (rect.top > window.innerHeight * 0.92) {
-          card.classList.add('fg-rev-pre');
-        }
-        cardObs.observe(card);
+    guideBackdrop.classList.add('open');
+    var closeBtn = guideBackdrop.querySelector('#fg-guide-close');
+    if (closeBtn) closeBtn.addEventListener('click', closeGuideModal);
+    var gBtn = document.getElementById('fg-guide-btn');
+    if (gBtn) gBtn.setAttribute('aria-expanded', 'true');
+  }
+
+  function closeGuideModal() {
+    if (guideBackdrop) guideBackdrop.classList.remove('open');
+    var gBtn = document.getElementById('fg-guide-btn');
+    if (gBtn) gBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  function markActiveNavLink() {
+    var links = document.querySelectorAll('#evnav .ev-l a');
+    for (var i = 0; i < links.length; i++) {
+      var href = (links[i].getAttribute('href') || '').split('#')[0].split('?')[0];
+      if (href === loc.filename) {
+        links[i].classList.add('on');
+        links[i].setAttribute('aria-current', 'page');
       }
     }
   }
 
   function init() {
-    mountSwitcher();
+    upgradeRightCluster();
+    markActiveNavLink();
     rewriteSheetLinks();
     scanShadowRoots();
-    initScrollMotion();
+    mountContextualHelpTips();
   }
 
   if (document.readyState === 'loading') {
@@ -445,4 +653,11 @@
   } else {
     init();
   }
+
+  // Expose helper for custom scripts if needed
+  window.KrakenUI = {
+    openGuide: openGuideModal,
+    attachTip: attachHelpButton,
+    starSvg: createSvgStar
+  };
 })();

@@ -188,7 +188,7 @@
   
   
   
-  <link rel="stylesheet" href="assets/fg-brand.css?v=3" id="fg-404-css">
+  <link rel="stylesheet" href="assets/fg-brand.css?v=4" id="fg-404-css">
 </head>
 <body>
   <div class="fg-404-wrap">
@@ -247,7 +247,7 @@
       if (base && !base.endsWith('/')) base += '/';
       if (!base) base = '/';
       var css = document.getElementById('fg-404-css');
-      if (css) css.href = base + 'assets/fg-brand.css?v=3';
+      if (css) css.href = base + 'assets/fg-brand.css?v=4';
       document.querySelectorAll('[data-fg-rel]').forEach(function (a) {
         a.setAttribute('href', base + a.getAttribute('data-fg-rel'));
       });

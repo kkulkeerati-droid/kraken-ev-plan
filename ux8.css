@@ -138,20 +138,93 @@
   margin-top: 4px;
 }
 
+/* Jump Pill Bar (<nav class="v-jump"> in survey-ev.html) */
+.v-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 20px;
+  padding: 0;
+  align-items: center;
+}
+
+.v-jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--paper, #FFFFFF);
+  border: 1px solid var(--line, #DDE2DC);
+  color: var(--ink-2, #2C3630);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(17, 22, 19, 0.04);
+  transition: background .15s ease, border-color .15s ease, color .15s ease, transform .15s ease;
+}
+
+.v-jump a:hover,
+.v-jump a:focus-visible {
+  background: var(--g, #0C742C);
+  border-color: var(--g, #0C742C);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+  outline: none;
+}
+
 .v-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 14px;
+  gap: 16px;
   margin: 14px 0;
 }
 
 .v-card {
   background: var(--paper, #FFFFFF);
   color: var(--ink, #111613);
-  border: 1px solid var(--line, #D0D8D1);
-  border-radius: 8px;
-  padding: 16px 18px;
-  box-shadow: var(--sh-sm, 0 1px 2px rgba(14, 18, 16, .05));
+  border: 1px solid var(--line, #DDE2DC);
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: var(--sh-sm, 0 1px 3px rgba(17, 22, 19, .05));
+}
+
+.v-card.v-wide {
+  grid-column: 1 / -1;
+}
+
+.v-ch {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 12px;
+  margin-bottom: 12px;
+}
+
+.v-ch h3 {
+  margin: 0;
+  font-family: var(--f-display, sans-serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink, #111613);
+}
+
+.v-count {
+  margin: 0;
+  font-family: var(--f-mono, monospace);
+  font-size: 12.5px;
+  color: var(--muted, #475569);
+  font-variant-numeric: tabular-nums;
+}
+
+.v-count b {
+  color: var(--g, #0C742C);
+  font-size: 15px;
+}
+
+.v-fig {
+  margin: 0;
 }
 
 .v-card h4 {
@@ -174,9 +247,83 @@
 }
 
 .v-bars {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 11px;
+}
+
+ul.v-bars > li {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: grid;
+  grid-template-columns: minmax(125px, 165px) 1fr auto;
+  gap: 10px 12px;
+  align-items: center;
+  font-size: 13px;
+}
+
+ul.v-bars > li::marker {
+  content: "" !important;
+  display: none !important;
+}
+
+.v-lab {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-weight: 600;
+  color: var(--ink, #111613);
+  line-height: 1.3;
+  min-width: 0;
+}
+
+.v-lab small {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted, #475569);
+}
+
+.v-trk {
+  display: block;
+  width: 100%;
+  height: 11px;
+  border-radius: 4px;
+  background: var(--paper-2, #EDF0EA);
+  overflow: hidden;
+  position: relative;
+}
+
+.v-trk > .v-bar {
+  display: block;
+  height: 100%;
+  width: var(--w, 0%);
+  min-width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #0C742C 0%, #12913A 100%);
+}
+
+.v-val {
+  font-family: var(--f-mono, monospace);
+  font-size: 12.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  text-align: right;
+  color: var(--ink, #111613);
+  min-width: 42px;
+}
+
+@media (max-width: 520px) {
+  ul.v-bars > li {
+    grid-template-columns: minmax(100px, 130px) 1fr auto;
+    gap: 8px;
+    font-size: 12.5px;
+  }
 }
 
 .v-bar-row {
@@ -233,16 +380,93 @@
   font-size: 12.5px;
 }
 
-.v-cols {
+/* Vertical 13-Column Bar Chart (<ol class="v-cols"> in survey-ev.html) */
+ol.v-cols {
+  list-style: none !important;
+  margin: 14px 0 6px !important;
+  padding: 16px 10px 10px !important;
+  display: grid !important;
+  grid-template-columns: repeat(13, minmax(46px, 1fr)) !important;
+  gap: 8px !important;
+  height: 248px !important;
+  background: var(--bg, #F5F6F2);
+  border: 1px solid var(--line, #DDE2DC);
+  border-radius: 10px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  align-items: end;
+}
+
+ol.v-cols > li {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  gap: 6px !important;
+  height: 100% !important;
+  min-width: 0 !important;
+}
+
+ol.v-cols > li::marker {
+  content: "" !important;
+  display: none !important;
+}
+
+ol.v-cols > li > b {
+  display: block;
+  font-family: var(--f-mono, monospace);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink, #111613);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+ol.v-cols > li > span.v-col {
+  display: block !important;
+  flex: none !important;
+  width: 72% !important;
+  max-width: 34px !important;
+  min-width: 18px !important;
+  height: calc(var(--h, 12%) * 0.72) !important;
+  min-height: 6px !important;
+  border-radius: 5px 5px 2px 2px !important;
+  background: linear-gradient(180deg, #108A35 0%, #0C742C 100%) !important;
+  box-shadow: 0 2px 6px rgba(12, 116, 44, 0.18);
+  transition: transform .15s ease, filter .15s ease;
+}
+
+ol.v-cols > li:hover > span.v-col {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+
+ol.v-cols > li > small {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--muted, #475569);
+  text-align: center;
+  white-space: nowrap;
+  padding-top: 2px;
+}
+
+/* Legacy div.v-cols support (if used) */
+div.v-cols {
   display: flex;
   align-items: flex-end;
   gap: 10px;
   height: 135px;
   padding: 10px 4px 0;
-  border-bottom: 1px solid var(--line, #D5DCD6);
+  border-bottom: 1px solid var(--line, #DDE2DC);
 }
 
-.v-col {
+div.v-cols > .v-col {
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -347,19 +571,116 @@
   flex-shrink: 0;
 }
 
-.v-take {
-  background: var(--g-tint, #EAF4EC);
+/* Executive Insight Card Grid (<ol class="v-take"> in survey-ev.html) */
+ol.v-take {
+  list-style: none !important;
+  counter-reset: vtake;
+  margin: 14px 0 8px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important;
+  gap: 14px !important;
+}
+
+ol.v-take > li {
+  counter-increment: vtake;
+  list-style: none !important;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #FFFFFF;
+  color: var(--ink, #111613);
+  border: 1px solid var(--line, #DDE2DC);
+  border-top: 3px solid var(--g, #0C742C);
+  border-radius: 10px;
+  padding: 16px 18px 18px;
+  box-shadow: 0 2px 8px rgba(17, 22, 19, 0.04);
+  transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+
+ol.v-take > li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(17, 22, 19, 0.08);
+}
+
+ol.v-take > li::before {
+  content: "0" counter(vtake);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  font-family: var(--f-mono, monospace);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--g, #0C742C);
+  background: var(--g-tint, #F0F7F2);
+  border: 1px solid var(--g-border, #B8DBBF);
+  border-radius: 5px;
+  padding: 2px 8px;
+  line-height: 1.4;
+}
+
+ol.v-take > li > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+ol.v-take > li strong {
+  display: block;
+  font-family: var(--f-display, sans-serif);
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--ink, #111613);
+}
+
+ol.v-take > li p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.58;
+  color: var(--muted, #475569);
+}
+
+ol.v-take > li.warn {
+  background: #FEF7EC;
+  border-color: #EBCB8B;
+  border-top-color: #B45309;
+}
+
+ol.v-take > li.warn::before {
+  color: #9A4400;
+  background: #FDE9C6;
+  border-color: #E6C17A;
+}
+
+ol.v-take > li.warn strong {
+  color: #7C2D12;
+}
+
+ol.v-take > li.warn p {
+  color: #5C3D1E;
+}
+
+/* Non-list .v-take callout fallback */
+.v-take:not(ol) {
+  background: var(--g-tint, #F0F7F2);
   border-left: 3px solid var(--g, #0C742C);
-  border-radius: 0 6px 6px 0;
-  padding: 12px 15px;
+  border-radius: 0 8px 8px 0;
+  padding: 13px 16px;
   margin: 12px 0;
   font-size: 14px;
   line-height: 1.55;
   color: var(--ink, #111613);
 }
 
-.v-take b {
-  color: var(--g3, #085620);
+.v-take:not(ol) b {
+  color: var(--g3, #074D1C);
 }
 
 .v-flow {

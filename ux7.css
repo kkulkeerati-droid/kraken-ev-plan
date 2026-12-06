@@ -1,16 +1,16 @@
-/* UX7 Shared Executive Readability System (v3 — Carbon Mineral & Signal Emerald) */
+/* UX7 Shared Executive Readability System (v4 — Warm-Stone Editorial & Signal Emerald) */
 :root {
-  --u7-g: var(--g, #0A6626);
-  --u7-g2: var(--g2, #0D7A2F);
-  --u7-g-btn: var(--g-btn, #0A6626);
-  --u7-bg: var(--bg, #F3F4F0);
+  --u7-g: var(--g, #0C742C);
+  --u7-g2: var(--g2, #0F8A35);
+  --u7-g-btn: var(--g-btn, #0C742C);
+  --u7-bg: var(--bg, #F5F6F2);
   --u7-paper: var(--paper, #FFFFFF);
   --u7-ink: var(--ink, #111613);
-  --u7-muted: var(--muted, #4B5850);
-  --u7-line: var(--line, #D0D8D1);
-  --u7-ok: var(--src, #0A6626);
-  --u7-est: var(--est, #8A4E00);
-  --u7-ask: var(--warn, #9A4400);
+  --u7-muted: var(--muted, #475569);
+  --u7-line: var(--line, #DDE2DC);
+  --u7-ok: var(--src, #0C742C);
+  --u7-est: var(--est, #9A5B00);
+  --u7-ask: var(--warn, #B45309);
   --u7-dark: #0E1210;
 }
 
@@ -34,23 +34,207 @@
   color: #D2DDD6;
 }
 
-/* Top location & reading time ribbon */
+/* Top Proposal Context Bar — Sleek Single-Row 48px Breadcrumb + Dropdown */
 .ux7-loc {
+  position: relative;
+  z-index: 80;
   background: var(--paper, #FFFFFF);
-  border-bottom: 1px solid var(--u7-line);
-  padding: 11px 18px;
+  border-bottom: 1px solid var(--u7-line, #DDE2DC);
+  min-height: 48px;
+  padding: 6px 18px;
   font-size: 13px;
-  color: var(--u7-muted);
+  color: var(--u7-muted, #475569);
+  box-shadow: 0 1px 2px rgba(17, 22, 19, 0.04);
 }
 
 .ux7-loc-in {
-  max-width: 1180px;
+  max-width: 1240px;
   margin: 0 auto;
+  min-height: 36px;
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px 14px;
+  flex-wrap: nowrap;
+  gap: 10px 16px;
   align-items: center;
   justify-content: space-between;
+}
+
+.ux7-bc-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.ux7-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--u7-g, #0C742C);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background .15s ease, color .15s ease;
+}
+
+.ux7-home:hover {
+  background: var(--g-tint, #F0F7F2);
+  color: var(--g3, #074D1C);
+}
+
+.ux7-home[aria-current="page"] {
+  color: var(--u7-ink, #111613);
+  background: var(--paper-2, #EDF0EA);
+}
+
+.ux7-sep {
+  color: var(--line-strong, #BCC6BD);
+  font-weight: 400;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.ux7-cur {
+  color: var(--u7-ink, #111613);
+  font-weight: 600;
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Proposal Section Dropdown (<details class="fg-prop-dd">) */
+.fg-prop-dd {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.fg-prop-dd > summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: var(--bg, #F5F6F2);
+  border: 1px solid var(--u7-line, #DDE2DC);
+  color: var(--u7-ink, #111613);
+  font-family: var(--f-body, system-ui, sans-serif);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: border-color .15s ease, background .15s ease, color .15s ease;
+}
+
+.fg-prop-dd > summary::-webkit-details-marker {
+  display: none;
+}
+
+.fg-prop-dd > summary:hover {
+  border-color: var(--u7-g, #0C742C);
+  background: var(--g-tint, #F0F7F2);
+  color: var(--u7-g, #0C742C);
+}
+
+.fg-prop-dd[open] > summary {
+  background: var(--u7-g, #0C742C);
+  border-color: var(--u7-g, #0C742C);
+  color: #FFFFFF;
+}
+
+.fg-prop-dd > summary .fg-dd-caret {
+  display: inline-block;
+  font-size: 11px;
+  line-height: 1;
+  transition: transform .15s ease;
+}
+
+.fg-prop-dd[open] > summary .fg-dd-caret {
+  transform: rotate(180deg);
+}
+
+.fg-prop-panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 200;
+  width: min(620px, calc(100vw - 24px));
+  background: #FFFFFF;
+  border: 1px solid var(--line-strong, #C5CFC6);
+  border-top: 3px solid var(--u7-g, #0C742C);
+  border-radius: 10px;
+  box-shadow: 0 14px 36px rgba(17, 22, 19, 0.14), 0 2px 6px rgba(17, 22, 19, 0.06);
+  padding: 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.fg-prop-panel a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 11px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--u7-ink, #111613);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+  transition: background .12s ease, border-color .12s ease, color .12s ease;
+}
+
+.fg-prop-panel a:hover {
+  background: var(--g-tint, #F0F7F2);
+  border-color: var(--g-border, #B8DBBF);
+  color: var(--u7-g, #0C742C);
+}
+
+.fg-prop-panel a[aria-current="page"],
+.fg-prop-panel a.on {
+  background: var(--g-tint, #F0F7F2);
+  border-color: var(--u7-g, #0C742C);
+  color: var(--u7-g, #0C742C);
+  font-weight: 700;
+}
+
+.fg-prop-panel a[aria-current="page"]::after,
+.fg-prop-panel a.on::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--u7-g, #0C742C);
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .ux7-loc {
+    padding: 6px 12px;
+  }
+  .ux7-loc-in {
+    gap: 8px;
+  }
+  .ux7-cur,
+  .ux7-sep {
+    display: none;
+  }
+  .fg-prop-panel {
+    grid-template-columns: 1fr;
+    width: calc(100vw - 24px);
+    max-height: 70vh;
+    overflow-y: auto;
+  }
 }
 
 .ux7-bc {

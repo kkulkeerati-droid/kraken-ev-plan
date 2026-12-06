@@ -114,7 +114,7 @@
   function resolveBrandCssHref() {
     var link = document.querySelector('link[href*="fg-brand.css"]');
     if (link && link.href) return link.href;
-    return loc.lang === 'th' ? 'assets/fg-brand.css?v=3' : '../assets/fg-brand.css?v=3';
+    return loc.lang === 'th' ? 'assets/fg-brand.css?v=4' : '../assets/fg-brand.css?v=4';
   }
 
   function injectBrandCssIntoShadow(root) {
@@ -640,12 +640,35 @@
     }
   }
 
+  function initProposalDropdowns() {
+    var dds = document.querySelectorAll('details.fg-prop-dd');
+    if (!dds || !dds.length) return;
+    document.addEventListener('click', function (e) {
+      for (var i = 0; i < dds.length; i++) {
+        if (dds[i].open && !dds[i].contains(e.target)) {
+          dds[i].open = false;
+        }
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      for (var i = 0; i < dds.length; i++) {
+        if (dds[i].open) {
+          dds[i].open = false;
+          var sum = dds[i].querySelector('summary');
+          if (sum && typeof sum.focus === 'function') sum.focus();
+        }
+      }
+    });
+  }
+
   function init() {
     upgradeRightCluster();
     markActiveNavLink();
     rewriteSheetLinks();
     scanShadowRoots();
     mountContextualHelpTips();
+    initProposalDropdowns();
   }
 
   if (document.readyState === 'loading') {
